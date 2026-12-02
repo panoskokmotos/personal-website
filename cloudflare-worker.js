@@ -24,7 +24,7 @@ KEY FACTS ABOUT PANOS:
 
 GIVELINK (Co-Founder & COO, 2022–present):
 - In-kind donation platform for nonprofits — donors shop the goods charities need most
-- 150+ nonprofit partners, 8,900+ donations delivered, 130,000+ people helped; raised a €450K pre-seed (investors include LATSCO Family Office & V Group)
+- 170+ nonprofits on Givelink, 8,900+ donations delivered, 130,000+ people helped; raised a €450K pre-seed (investors include LATSCO Family Office & V Group)
 - US launch Sept 2025 (San Francisco Bay Area); 100+ US nonprofits live as of Nov 2026
 - Panos runs US sales, operations and much of product; builds AI agents and automations (CRM sync, nonprofit scoring, catalog checks, invoicing) so a small team runs like a big one
 - Forbes 30 Under 30 Greece · Top 4 Europe GSEA 2023 · 2× Best University Startup Greece
@@ -133,6 +133,35 @@ const ALLOWED_ORIGINS = new Set([
   'https://www.panoskokmotos.com',
   'https://tools.panoskokmotos.com',
 ]);
+
+
+// ── LLM shim (Dec 2026): answers come from a free open-source model on Cloudflare Workers AI
+// (env.AI binding, no API key or credits). Returns an Anthropic-shaped Response so the routes
+// below stay unchanged. Set USE_ANTHROPIC=1 as a var to go back to Claude.
+const OPEN_MODEL = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
+async function llmFetch(env, url, init) {
+  if (env.USE_ANTHROPIC === '1' || !env.AI) return fetch(url, init);
+  const body = JSON.parse(init.body);
+  const messages = [];
+  if (body.system) messages.push({ role: 'system', content: body.system });
+  for (const m of body.messages || []) {
+    const content = typeof m.content === 'string' ? m.content : (m.content || []).map((c) => c.text || '').join('\n');
+    messages.push({ role: m.role === 'assistant' ? 'assistant' : 'user', content });
+  }
+  let text = '';
+  try {
+    const out = await env.AI.run(OPEN_MODEL, { messages, max_tokens: body.max_tokens || 512 });
+    text = (out && (out.response ?? out.result?.response)) || '';
+  } catch (err) {
+    console.error('workers_ai_error', String(err).slice(0, 300));
+    return new Response(JSON.stringify({ error: { message: 'Model unavailable' } }), { status: 502, headers: { 'Content-Type': 'application/json' } });
+  }
+  if (body.stream) {
+    const evt = JSON.stringify({ type: 'content_block_delta', delta: { type: 'text_delta', text } });
+    return new Response(`event: content_block_delta\ndata: ${evt}\n\nevent: message_stop\ndata: {"type":"message_stop"}\n\n`, { status: 200, headers: { 'Content-Type': 'text/event-stream' } });
+  }
+  return new Response(JSON.stringify({ content: [{ type: 'text', text }] }), { status: 200, headers: { 'Content-Type': 'application/json' } });
+}
 
 export default {
   async fetch(request, env) {
@@ -313,7 +342,7 @@ export default {
           });
         }
 
-        const anthropicRes = await fetch('https://api.anthropic.com/v1/messages', {
+        const anthropicRes = await llmFetch(env, 'https://api.anthropic.com/v1/messages', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -393,7 +422,7 @@ export default {
           });
         }
 
-        const response = await fetch('https://api.anthropic.com/v1/messages', {
+        const response = await llmFetch(env, 'https://api.anthropic.com/v1/messages', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -448,7 +477,7 @@ export default {
           }
         }
 
-        const response = await fetch('https://api.anthropic.com/v1/messages', {
+        const response = await llmFetch(env, 'https://api.anthropic.com/v1/messages', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -492,7 +521,7 @@ export default {
           });
         }
 
-        const response = await fetch('https://api.anthropic.com/v1/messages', {
+        const response = await llmFetch(env, 'https://api.anthropic.com/v1/messages', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -528,7 +557,7 @@ export default {
       // Guard: max 10 messages in context to prevent prompt injection via long histories
       const recentMessages = messages.slice(-10);
 
-      const response = await fetch('https://api.anthropic.com/v1/messages', {
+      const response = await llmFetch(env, 'https://api.anthropic.com/v1/messages', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
