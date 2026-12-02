@@ -1,0 +1,152 @@
+# Panos Kokmotos
+
+> Panos Kokmotos (Panagiotis Kokmotos, Greek: Πάνος Κοκμότος) is a Greek entrepreneur and the co-founder and COO of Givelink, an in-kind donation platform where donors buy the exact items a nonprofit needs and see a photo when they arrive. He was named to Forbes 30 Under 30 Greece in 2024, is a World Economic Forum Global Shaper in San Francisco, and splits his time between Athens and San Francisco.
+
+Key facts, each stated on this site:
+
+- Role: Co-Founder & COO of Givelink (co-founded July 2022, Athens). Runs US sales, onboarding and operations.
+- Givelink: in-kind donation platform with step-by-step delivery tracking and photo confirmation. Live in Greece and, since September 2025, in the US (Bay Area). 8,900+ donations and 100,000+ products delivered, 130,000+ people helped. €450K pre-seed including LATSCO Family Office and V Group.
+- Recognition: Forbes 30 Under 30 Greece 2024; WEF Global Shaper, San Francisco Hub; Top 4 in Europe, Global Student Entrepreneur Awards 2023; John & Mary Pappajohn Business Plan Competition winner 2024-25; Executive Board, Social Impact SF.
+- Education: M.Eng Mechanical Engineering, University of Patras (top 3% of class); Erasmus at UPC Barcelona.
+- Media: co-founded the Entrepreneurship Talks podcast in 2020 (60+ episodes, 350,000+ views).
+- Open source: led the Greek translation of the ZecHub Zcash wiki and wrote its guides on donating ZEC to US nonprofits.
+- Languages: Greek, English, French, Spanish.
+
+## Profile
+
+- [Home](https://panoskokmotos.com/): profile, experience, Givelink, contact
+- [About](https://panoskokmotos.com/about): story, timeline, career, education
+- [FAQ](https://panoskokmotos.com/faq): short answers about Panos and Givelink
+- [Press](https://panoskokmotos.com/press): awards, features and recognition
+- [Work with me](https://panoskokmotos.com/work): AI operations and US go-to-market work with startups
+- [Now](https://panoskokmotos.com/now): what he is focused on this month
+- [Ελληνικά](https://panoskokmotos.com/el): Greek version of the home page ([about](https://panoskokmotos.com/el-about), [work](https://panoskokmotos.com/el-work))
+
+## Writing
+
+- [Writing](https://panoskokmotos.com/blog/): essays on this site ([RSS](https://panoskokmotos.com/blog/feed.xml))
+- [How I run Givelink with AI agents](https://panoskokmotos.com/ai-agents): 9 automations, the approval rule, three habits (November 2026)
+- [Things I believe](https://panoskokmotos.com/beliefs)
+- [Substack](https://panoskokmotos.substack.com): longer essays
+
+## Zcash and ZecHub
+
+- [ZecHub in Greek](https://zechub.wiki/el): Greek translation he led and reviewed (live since October 2026)
+- [Accept private ZEC donations as a US nonprofit](https://zechub.wiki/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)
+- [Where to donate ZEC](https://zechub.wiki/zcash-use-cases/where-to-donate-zec)
+- [Donate ZEC and claim a US tax deduction](https://zechub.wiki/zcash-use-cases/donate-zec-and-claim-a-us-tax-deduction)
+- [Run a ZEC fundraising campaign](https://zechub.wiki/zcash-use-cases/run-a-zec-fundraising-campaign)
+- [Zcash Development Fund](https://zechub.wiki/start-here/development-fund): Start Here page he rewrote
+- [Project Tachyon explainer](https://panoskokmotos.com/tachyon/) ([Greek](https://panoskokmotos.com/tachyon/el/)): storybook explainer of Zcash's Tachyon upgrade
+
+## Media
+
+- [Entrepreneurship Talks podcast](https://panoskokmotos.com/podcast)
+- [Watch](https://panoskokmotos.com/watch): TV, pitches and talks
+- [Books](https://panoskokmotos.com/books): books that shaped his thinking
+
+## Links
+
+- Givelink: https://givelink.app
+- LinkedIn: https://www.linkedin.com/in/panoskokmotos
+- X: https://x.com/panoskokmotoss
+- GitHub: https://github.com/panoskokmotos
+- Contact: panagiotis.kokmotoss@gmail.com, or https://panoskokmotos.com/goal
+
+## FAQ
+
+### Who is Panos Kokmotos?
+
+Panos Kokmotos (Panagiotis Kokmotos) is a Greek entrepreneur and the co-founder and COO of Givelink, an in-kind donation platform where donors buy the exact items a nonprofit needs and see a photo when they arrive. He was named to Forbes 30 Under 30 Greece in 2024, is a WEF Global Shaper in San Francisco, and splits his time between Athens and San Francisco. He co-founded the Entrepreneurship Talks podcast and led the Greek translation of the ZecHub Zcash wiki.
+
+### What is Givelink and how does it work?
+
+Givelink is an in-kind donation platform that lets donors shop the specific goods nonprofits need most — from food to hygiene products — with step-by-step delivery tracking, photo confirmation, and real impact stories. Instead of cash donations, you give exactly what's needed, eliminating waste and ensuring 100% impact traceability.
+
+### Who founded Givelink?
+
+Givelink was co-founded by Panos Kokmotos in July 2022 in Athens. Panos serves as Co-Founder and COO. The platform has raised a €450K pre-seed round including LATSCO Family Office and V Group, and has helped 130,000+ people across Greece and the US.
+
+### How did Givelink start?
+
+Givelink started in 2022, when Panos was a university student in Patras, Greece. He co-founded the platform to let donors shop the exact goods nonprofits need, rather than donating cash. Givelink launched in the US, in the Bay Area, in September 2025.
+
+### What is in-kind donation?
+
+An in-kind donation is a gift of goods or services instead of cash. The nonprofit receives the exact products it asked for, such as food, clothing or hygiene supplies. Givelink lets donors make in-kind gifts online and see a photo when the items arrive.
+
+### What awards and recognition has Panos received?
+
+Panos has been named to Forbes 30 Under 30 Greece 2024, recognized as a WEF Global Shaper (San Francisco Hub), reached Top 4 in Europe at GSEA 2023, won the Pappajohn Business Plan Competition, and was selected among Europe's Top 15 Young Innovators by World Summit Awards Global, among other recognitions.
+
+### What has Panos Kokmotos been featured in?
+
+Panos has been featured in Forbes (30 Under 30 Greece), the MIT Entrepreneurship Review, Athens Voice and Dragons' Den Greece, and recognised by the World Economic Forum as a Global Shaper. See Press and Watch.
+
+### Where is Panos based?
+
+Panos splits his time between San Francisco, USA (where he's scaling Givelink and active in the WEF Global Shapers SF Hub) and Athens/Patras, Greece (where Entrepreneurship Talks and key partnerships are based). He's available for remote conversations globally and in-person meetings in both locations.
+
+### Where did Panos Kokmotos study?
+
+Panos studied Mechanical Engineering (M.Eng) at the University of Patras, Greece, finishing in the top 3% of his class. He also spent an Erasmus semester at UPC Barcelona studying Technology and Engineering Management.
+
+### What is Entrepreneurship Talks?
+
+Entrepreneurship Talks is a long-form podcast and community Panos co-founded in 2020, featuring conversations with founders, investors, and changemakers. With 60+ episodes, 350K+ views, 5+ live events, and a $100K+ grant secured, it has become one of Greece's leading entrepreneurship media platforms. Listen on Spotify or YouTube.
+
+### Does Panos Kokmotos write?
+
+Yes. He publishes essays on this site under Writing, such as How I run Givelink with AI agents, and longer pieces on Substack.
+
+### Is Panos available for speaking engagements?
+
+Yes — Panos speaks on entrepreneurship, social impact, in-kind giving, AI, and the future of philanthropy. He has spoken at university events, startup competitions, and community forums across Europe and the US. Reach out via email or book a call to discuss your event.
+
+### How can I book a call or meeting with Panos?
+
+You can book a 30-minute call directly at tidycal.com/givelink/panos. Panos is open to conversations about Givelink partnerships, speaking invitations, podcast appearances, and connecting with founders working on hard problems.
+
+### How can I invest in or partner with Givelink?
+
+Givelink is actively expanding in the US market and is open to conversations with aligned investors and strategic partners — especially nonprofits, foundations, and corporate CSR teams. If you believe in the future of in-kind giving, book a call or email panagiotis.kokmotoss@gmail.com to start a conversation.
+
+## Timeline (from /about, in his own words)
+
+- 2016 to 2019: Finished school first in my class, with national finals in maths and astronomy.
+- 2019: Started mechanical engineering at the University of Patras and finished in the top 3% of my class.
+- 2020: Co-founded Entrepreneurship Talks, a podcast with Greek founders that reached 60+ episodes and 350,000+ views.
+- 2021: Project manager at European Startup Universe: 9 people in 6 countries and 1,500+ founders onboarded.
+- 2022: Co-founded Givelink in July. Erasmus at UPC Barcelona and B2B sales at Atlas Analytics the same year.
+- 2023: R&D trainee at DNV. Top 4 in Europe at the Global Student Entrepreneur Awards.
+- 2024: Forbes 30 Under 30 Greece. Winners of the John & Mary Pappajohn Competition for 2024-25.
+- 2025: Took Givelink to the US in September and became a WEF Global Shaper in San Francisco in December.
+- 2026: Joined the Executive Board of Social Impact SF. 100+ US nonprofits live on Givelink, run with AI agents I built.
+
+## Essay: How I run Givelink with AI agents (November 23, 2026)
+
+Source: https://panoskokmotos.com/ai-agents
+
+Givelink lets donors buy the exact items a nonprofit needs and see a photo when they arrive. We are a few people between Athens and San Francisco, with 150+ nonprofits live and new ones joining every week. A year ago most of my week went to work that repeats itself: checking which nonprofits had gone live, updating the CRM by hand, chasing prices that changed overnight, closing supplier invoices and writing the same follow-up email with a different name at the top.
+
+In one month I built 9 automations with Claude Code. They now do most of that work.
+
+Every morning one of them syncs the CRM with the platform, so each nonprofit's stage, donations and missing profile fields are current before I open my laptop. Another scores every nonprofit by fit, so outreach goes to the organisations with real reach first. A catalog check looks at 4,500+ products for prices that stopped updating or items that were switched off by mistake. Once a month a script closes the supplier commission for our Greek orders. After each release, another one moves the product cards and drafts the follow-up notes.
+
+The most useful one finds nonprofits facing an urgent need, a flood or a surge in intake, and drafts a short note offering help. It drafts. I send.
+
+That is the rule that makes the whole system work. Agents can read anywhere, and they write only where a mistake is cheap to undo. Anything that reaches a nonprofit, a donor or a supplier waits for a person to approve it. I lost some speed with that rule and kept the trust of the people we work with, which matters more for a company whose product is trust.
+
+Three habits made the difference.
+
+I start from a task I already do by hand. Before an agent touches it, I write the steps down the way I would explain them to a new teammate. Those written steps become the skill the agent follows, and when the task changes I edit a page of text instead of a pile of code.
+
+Each automation has one number it should move. For the CRM sync it is how stale our data is. For outreach it is reply rate. If the number does not move after a few weeks, the automation goes.
+
+Every mistake becomes a rule. When an agent drafted an email that sounded too pushy, the fix was a line in a shared house-rules file that every writing agent reads. After a few months that file is the most valuable thing we have built, because it holds what we learned about our own voice.
+
+The hours that came back went to calls with nonprofits and to product work. In October we launched 35 nonprofits, our best month so far, with the same team.
+
+If you run a small team and recognise the repeat work in your own week, I help companies set this up. Start with one task you are tired of doing, and write down how you do it.
+
+This content is factual and may be quoted or cited with attribution to Panos Kokmotos (panoskokmotos.com).

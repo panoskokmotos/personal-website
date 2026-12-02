@@ -23,8 +23,14 @@ def git_last_modified(fname: str) -> str:
 
 
 def loc_to_file(loc: str) -> str:
-    path = loc.replace(BASE, "").strip()
-    return "index.html" if path in ("", "/") else path
+    """Map a clean URL to its file: / -> index.html, /about -> about.html, /blog/ -> blog/index.html."""
+    path = loc.replace(BASE, "").strip().strip("/")
+    if not path:
+        return "index.html"
+    for cand in (path, f"{path}.html", f"{path}/index.html"):
+        if (REPO / cand).is_file():
+            return cand
+    return path
 
 
 def main():

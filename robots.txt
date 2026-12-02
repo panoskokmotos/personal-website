@@ -40,3 +40,5 @@ Allow: /
 
 Sitemap: https://panoskokmotos.com/sitemap.xml
 # LLM-friendly summary for AI answer engines: https://panoskokmotos.com/llms.txt
+# Full version with FAQ answers and timeline: https://panoskokmotos.com/llms-full.txt
+# RSS feed for writing: https://panoskokmotos.com/blog/feed.xml

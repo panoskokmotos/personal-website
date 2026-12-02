@@ -292,5 +292,19 @@
     "snippet": "Entrepreneurship Talks is a long-form podcast and community Panos co-founded in 2020. 60+ episodes, 350K+ views, 5+ live events, $100K+ grant secured. Listen on Spotify or YouTube.",
     "url": "/faq",
     "category": "FAQ"
+  },
+  {
+    "id": "ai-agents",
+    "title": "How I run Givelink with AI agents",
+    "snippet": "A small team, a lot of repeat work, and the 9 automations that now do most of it: CRM sync, nonprofit scoring, catalog checks, and the approval rule that keeps them safe.",
+    "url": "/ai-agents",
+    "category": "Writing"
+  },
+  {
+    "id": "blog",
+    "title": "Writing",
+    "snippet": "Essays by Panos Kokmotos on in-kind giving, running a small team with AI agents, and open source.",
+    "url": "/blog/",
+    "category": "Writing"
   }
 ]
