@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<!-- DRAFT: awaiting Panos -->
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+<!-- include:gtag -->
+  <!-- Analytics (Google Analytics & PostHog) — both loaded only after cookie consent -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',wait_for_update:500});
+    function _loadGA(){
+      var s=document.createElement('script');
+      s.async=true;
+      s.src='https://www.googletagmanager.com/gtag/js?id=G-790ERKMVS5';
+      document.head.appendChild(s);
+      gtag('js',new Date());
+      gtag('config','G-790ERKMVS5');
+    }
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+" (stub)"},o="init capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures getActiveMatchingSurveys getSurveys getNextSurveyStep onSessionId setPersonPropertiesForFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||(window.posthog=[]));
+    function _loadPostHog(){
+      posthog.init("phc_BJBQFh9hadJS3u6CzBUa8KY3kxveMeuXVfGGZVm4N34n", {
+        api_host: "https://t.panoskokmotos.com",
+        ui_host: "https://us.posthog.com",
+        person_profiles: "identified_only"
+      });
+    }
+    (function(){
+      var consent=localStorage.getItem('cookie_consent');
+      if(consent==='accepted'){gtag('consent','update',{analytics_storage:'granted'});_loadGA();_loadPostHog();}
+    })();
+  </script>
+<!-- /include:gtag -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The US rules for giving ZEC to a nonprofit: holding period, receipts, Form 8283 and appraisals, summarized from the ZecHub guides I wrote." />
+  <meta name="robots" content="noindex" />
+  <meta name="author" content="Panos Kokmotos" />
+  <title>Donate Zcash to a US nonprofit and claim a deduction</title>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Donate Zcash to a US nonprofit and claim a deduction" />
+  <meta property="og:description" content="The US rules for giving ZEC to a nonprofit: holding period, receipts, Form 8283 and appraisals, summarized from the ZecHub guides I wrote." />
+  <meta property="og:image" content="https://panoskokmotos.com/assets/og/essay.jpg" />
+  <meta property="og:url" content="https://panoskokmotos.com/blog/donate-zcash-us-tax-deduction" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Panos Kokmotos" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Donate Zcash to a US nonprofit and claim a deduction" />
+  <meta name="twitter:description" content="The US rules for giving ZEC to a nonprofit: holding period, receipts, Form 8283 and appraisals, summarized from the ZecHub guides I wrote." />
+  <meta name="twitter:image" content="https://panoskokmotos.com/assets/og/essay.jpg" />
+  <meta name="twitter:creator" content="@panoskokmotoss" />
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="/style.min.css?v=20261134" />
+<!-- include:theme -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" />
+  <link rel="stylesheet" href="/assets/theme.css?v=20261134" />
+  <script src="/assets/theme.js?v=20261134" defer></script>
+<!-- /include:theme -->
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="180x180" href="/assets/favicon-180.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon-180.png" />
+  <link rel="canonical" href="https://panoskokmotos.com/blog/donate-zcash-us-tax-deduction" />
+  <link rel="alternate" type="application/rss+xml" title="Panos Kokmotos: Writing" href="https://panoskokmotos.com/blog/feed.xml" />
+  <link rel="manifest" href="/manifest.json" />
+  <meta name="theme-color" content="#3b6ef8" />
+  <meta property="article:published_time" content="2026-12-03" />
+  <meta property="article:modified_time" content="2026-12-03" />
+  <meta property="article:author" content="https://panoskokmotos.com/about" />
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://panoskokmotos.com/blog/donate-zcash-us-tax-deduction#post",
+   "headline": "How to donate Zcash to a US nonprofit and claim a deduction",
+   "description": "The US rules for giving ZEC to a nonprofit: holding period, receipts, Form 8283 and appraisals, summarized from the ZecHub guides I wrote.",
+   "datePublished": "2026-12-03",
+   "dateModified": "2026-12-03",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://panoskokmotos.com/#person",
+    "name": "Panos Kokmotos",
+    "url": "https://panoskokmotos.com/",
+    "jobTitle": "Co-Founder & COO, Givelink",
+    "sameAs": [
+     "https://www.linkedin.com/in/panoskokmotos",
+     "https://x.com/panoskokmotoss",
+     "https://github.com/panoskokmotos",
+     "https://panoskokmotos.substack.com"
+    ]
+   },
+   "publisher": {
+    "@id": "https://panoskokmotos.com/#person"
+   },
+   "mainEntityOfPage": "https://panoskokmotos.com/blog/donate-zcash-us-tax-deduction",
+   "url": "https://panoskokmotos.com/blog/donate-zcash-us-tax-deduction",
+   "image": "https://panoskokmotos.com/assets/og/essay.jpg",
+   "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://panoskokmotos.com/blog/#blog",
+    "name": "Writing by Panos Kokmotos",
+    "url": "https://panoskokmotos.com/blog/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://panoskokmotos.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Writing",
+     "item": "https://panoskokmotos.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Donate Zcash to a US nonprofit and claim a deduction",
+     "item": "https://panoskokmotos.com/blog/donate-zcash-us-tax-deduction"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <style>
+    .post-meta { font-size: .95rem; color: var(--text-muted); margin: -20px 0 32px; }
+    .post-meta a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+    .essay h2 { font-size: 1.5rem; line-height: 1.3; margin: 40px 0 14px; }
+    .essay ul, .essay ol { margin: 0 0 22px 1.2em; padding: 0; }
+    .essay li { font-size: 1.08rem; line-height: 1.7; margin: 0 0 8px; color: var(--text); }
+    .essay li a { color: var(--blue); }
+    .essay .post-note { font-size: .98rem; color: var(--text-muted); border-left: 3px solid var(--border); padding-left: 14px; }
+    .essay .blog-list { list-style: none; margin: 8px 0 0; padding: 0; }
+    .essay .blog-list li { padding: 22px 0; margin: 0; border-top: 1px solid var(--border); }
+    .blog-list time { font-size: .9rem; color: var(--text-muted); }
+    .essay .blog-list h2 { font-size: 1.4rem; margin: 4px 0 6px; }
+    .blog-list h2 a { color: var(--text); text-decoration: none; }
+    .blog-list h2 a:hover { color: var(--blue); }
+    .essay .blog-list p { margin: 0; font-size: 1.02rem; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+<!-- include:cookie-banner -->
+  <!-- ── GDPR Cookie Consent Banner ── -->
+  <div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="Cookie consent" style="display:none">
+    <div class="cookie-banner-inner">
+      <div class="cookie-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10c0-.34-.02-.67-.05-1a3 3 0 01-3.45-3.45A3 3 0 0115 4.05 9.97 9.97 0 0012 2z"/>
+          <circle cx="8.5" cy="10" r="1" fill="currentColor" stroke="none"/>
+          <circle cx="13" cy="15" r="1" fill="currentColor" stroke="none"/>
+          <circle cx="15" cy="9" r="0.7" fill="currentColor" stroke="none"/>
+        </svg>
+      </div>
+      <div class="cookie-content">
+        <p class="cookie-title">Cookies?</p>
+        <p class="cookie-text">
+          Analytics cookies (Google Analytics &amp; PostHog) show me what's useful. Nothing is sold or shared with advertisers.
+          <a href="/privacy" class="cookie-link">Privacy</a> · <a href="/terms" class="cookie-link">Terms</a>
+        </p>
+      </div>
+      <div class="cookie-actions">
+        <button class="cookie-btn cookie-btn-decline" id="cookieDecline">Decline</button>
+        <button class="cookie-btn cookie-btn-accept" id="cookieAccept">Accept All</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function(){
+      var b=document.getElementById('cookieBanner');
+      if(!localStorage.getItem('cookie_consent')){
+        b.style.display='';
+        document.getElementById('cookieAccept').onclick=function(){
+          localStorage.setItem('cookie_consent','accepted');
+          b.style.display='none';
+          gtag('consent','update',{analytics_storage:'granted'});
+          _loadGA();
+          if (typeof _loadPostHog === 'function') _loadPostHog();
+        };
+        document.getElementById('cookieDecline').onclick=function(){
+          localStorage.setItem('cookie_consent','declined');
+          b.style.display='none';
+        };
+      }
+    })();
+  </script>
+<!-- /include:cookie-banner -->
+
+  <!-- Page Loader -->
+  <div id="page-loader" aria-hidden="true">
+    <div class="loader-inner">
+      <img src="/assets/pk-coin.webp" width="88" height="88" alt="" style="display:block;width:88px;height:88px" />
+    </div>
+    <p class="loader-tagline">panoskokmotos.com</p>
+  </div>
+
+  <a href="#main" class="skip-to-content">Skip to content</a>
+
+  <!-- Progress Bar -->
+  <div id="progress-bar"></div>
+
+<!-- include:nav -->
+  <!-- ── Navbar ── -->
+  <header>
+  <nav id="navbar" aria-label="Main">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">
+        <span class="nav-avatar">
+          <picture>
+            <img src="/assets/avatar.jpg" alt="Panos Kokmotos" width="38" height="38" />
+          </picture>
+        </span>
+        <span class="nav-logo-name">Panos Kokmotos</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="/about" class="nav-link">About</a></li>
+        <li><a href="/work" class="nav-link">Work with me</a></li>
+        <li><a href="/press" class="nav-link">Press</a></li>
+        <li><a href="/blog/" class="nav-link">Writing</a></li>
+        <li class="nav-more"><button type="button" class="nav-more-btn" aria-expanded="false" aria-haspopup="true">More <span aria-hidden="true">▾</span></button>
+          <ul class="nav-more-menu">
+            <li><a href="/now">Now</a></li>
+            <li><a href="/books">Books</a></li>
+            <li><a href="/watch">Watch</a></li>
+            <li><a href="/beliefs">Beliefs</a></li>
+            <li><a href="https://tools.panoskokmotos.com/compass/#/">AI Tools</a></li>
+          </ul>
+        </li>
+        <li><a href="/goal" class="nav-cta">Let's Talk →</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="nav-mobile-wrap" id="nav-mobile">
+      <div class="nav-mobile-inner">
+        <div class="nav-mobile-header">
+          <span class="nav-mobile-title">Menu</span>
+          <button class="nav-mobile-close" id="navMobileClose" aria-label="Close menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+        <ul class="nav-mobile-links">
+          <li><a href="/about">About</a></li>
+          <li><a href="/work">Work with me</a></li>
+          <li><a href="/press">Press</a></li>
+          <li><a href="/blog/">Writing</a></li>
+          <li><a href="/watch">Watch</a></li>
+          <li><a href="/books">Books</a></li>
+          <li><a href="/now">Now</a></li>
+          <li><a href="/beliefs">Beliefs</a></li>
+          <li><a href="https://tools.panoskokmotos.com/compass/#/">AI Tools</a></li>
+          <li><a href="/goal">Let's Talk</a></li>
+        </ul>
+        <div class="nav-mobile-socials">
+          <a href="https://www.linkedin.com/in/panoskokmotos/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          <a href="https://x.com/panoskokmotoss" target="_blank" rel="noopener" aria-label="X / Twitter"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="https://www.instagram.com/p.kokmotos/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5z"/><path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4z"/><circle cx="17.25" cy="6.75" r="1.2"/></svg></a>
+        </div>
+        <a href="/goal" class="nav-mobile-cta">📅 Let's Talk</a>
+      </div>
+    </div>
+  </nav>
+  </header>
+<!-- /include:nav -->
+
+  <main id="main" role="main">
+  <article class="essay">
+    <div class="container essay-wrap">
+      <p class="section-eyebrow"><a href="/blog/" style="color:inherit">Writing</a></p>
+      <h1 class="section-heading">How to donate Zcash to a US nonprofit and claim a deduction</h1>
+      <p class="essay-dek">The rules for US donors, summarized from the ZecHub pages I wrote in October 2026.</p>
+      <p class="post-meta">By <a href="/about" rel="author">Panos Kokmotos</a> · <time datetime="2026-12-03">December 3, 2026</time> · 4 min read</p>
+
+      <p>In October 2026 I wrote four pages for <a href="https://zechub.wiki">ZecHub</a>, the Zcash community wiki, on giving ZEC to nonprofits. The donor side fits on one page. Every rule below comes from IRS sources, mainly <a href="https://www.irs.gov/pub/irs-pdf/p526.pdf" target="_blank" rel="noopener">IRS Publication 526</a> and the <a href="https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions" target="_blank" rel="noopener">IRS virtual currency FAQ</a>, checked in October 2026.</p>
+      <p class="post-note">General information, not tax advice. US tax rules change. Check your own situation with a tax adviser.</p>
+
+      <h2>Is a Zcash donation tax-deductible in the US?</h2>
+      <p>Yes, if you itemize and the charity is a qualified organization. The IRS treats ZEC as property. A ZEC gift is a noncash contribution, so it follows the rules for donated property.</p>
+      <p>Check the charity on the <a href="https://apps.irs.gov/app/eos/" target="_blank" rel="noopener">IRS Tax Exempt Organization Search</a> before you send anything.</p>
+
+      <h2>Does it matter how long I held the ZEC?</h2>
+      <p>It decides how much you can deduct.</p>
+      <ul>
+        <li>Held more than a year: you can generally deduct the fair market value on the day you give. You pay no capital gains tax on the increase.</li>
+        <li>Held a year or less: you deduct the lower of what you paid and the market value that day.</li>
+      </ul>
+      <p>If you bought ZEC at different times, give from a lot you have held more than a year. Write down which lot you used.</p>
+
+      <h2>Which nonprofits accept ZEC?</h2>
+      <p>When I checked on October 27, 2026, nine nonprofits published a ZEC address. Five of them use a shielded address. The list, with what each one says about receipts, is on <a href="https://zechub.wiki/zcash-use-cases/where-to-donate-zec">Where to donate ZEC</a>.</p>
+      <p>Copy the address from the charity's own donate page, never from a list. Addresses change.</p>
+
+      <h2>Can my gift stay private and still count?</h2>
+      <p>A shielded gift keeps the amount and your address off the public record. The charity is different. For any gift of $250 or more, it has to know who you are to send you an acknowledgment.</p>
+      <p>So send from a shielded wallet, and put your name and email in the <a href="https://zechub.wiki/using-zcash/memos">memo</a>. You stay private from the public and known to the charity. A fully anonymous gift of $250 or more can't be deducted.</p>
+
+      <h2>What records and forms do I need?</h2>
+      <ol>
+        <li>On the day you give, record the date and time, the amount of ZEC, its dollar value, where you got the price, and the transaction ID.</li>
+        <li>For a single gift of $250 or more, get a written acknowledgment from the charity. It describes the ZEC but puts no value on it. You need it by the time you file.</li>
+        <li>Over $500, fill in <a href="https://www.irs.gov/pub/irs-pdf/f8283.pdf" target="_blank" rel="noopener">Form 8283</a>, Section A.</li>
+        <li>Over $5,000, fill in Section B. You need a qualified appraisal, and the charity signs the form. ZEC has a market price, but the appraisal rule still applies to crypto.</li>
+        <li>Claim the deduction on Schedule A. Gifts of capital gain property to most public charities are generally capped at 30% of your adjusted gross income. The excess carries forward.</li>
+      </ol>
+
+      <h2>What if I don't itemize?</h2>
+      <p>From tax year 2026, people who don't itemize can deduct up to $1,000 of charitable gifts, or $2,000 for married couples filing jointly. That deduction covers cash only. A ZEC gift still helps the charity, but it won't lower your taxes.</p>
+
+      <h2>What are the common mistakes?</h2>
+      <ul>
+        <li>Selling ZEC first and donating the dollars, which can mean capital gains tax you didn't need to pay.</li>
+        <li>Deducting the full market value of ZEC held for a year or less.</li>
+        <li>Giving anonymously and then asking for a receipt.</li>
+        <li>Skipping the appraisal on a gift over $5,000.</li>
+        <li>Losing the record of when you bought the ZEC.</li>
+      </ul>
+
+      <h2>I run a nonprofit. Where do I start?</h2>
+      <p>Read <a href="https://zechub.wiki/zcash-use-cases/accept-private-donations-as-a-us-nonprofit">Accept private ZEC donations as a US nonprofit</a>. It covers the wallet your organization should control, the acknowledgment you send, and when you sign a donor's Form 8283. For a year-end or emergency appeal, <a href="https://zechub.wiki/zcash-use-cases/run-a-zec-fundraising-campaign">Run a ZEC fundraising campaign</a> shows how to report progress without exposing donors.</p>
+      <p>The full donor guide, with every IRS source linked, is <a href="https://zechub.wiki/zcash-use-cases/donate-zec-and-claim-a-us-tax-deduction">Donate ZEC and claim a US tax deduction</a>.</p>
+
+      <div class="essay-end"><a class="btn btn-primary" href="/blog/">More writing</a><a class="btn btn-secondary" href="/about">About Panos</a></div>
+    </div>
+  </article>
+  </main>
+
+<!-- include:footer -->
+  <!-- ── Footer ── -->
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <a href="/" class="footer-logo">
+        <picture>
+          <img src="/assets/avatar.jpg" alt="Panos Kokmotos" loading="lazy" />
+        </picture>
+      </a>
+      <p>© 2026 Panos Kokmotos · Athens and San Francisco</p>
+      <p style="margin:0;font-size:.85rem"><a href="/about" style="color:inherit">About</a> · <a href="/press" style="color:inherit">Press</a> · <a href="/faq" style="color:inherit">FAQ</a> · <a href="/blog/" style="color:inherit">Writing</a></p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/panoskokmotos/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+        <a href="https://www.instagram.com/p.kokmotos/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5z"/><path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4z"/><circle cx="17.25" cy="6.75" r="1.2"/></svg></a>
+        <a href="https://x.com/panoskokmotoss" target="_blank" rel="noopener" aria-label="Twitter / X" title="Twitter / X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2H21l-6.56 7.497L22.5 22h-6.31l-4.94-6.46L5.6 22H2.84l7.02-8.02L1.5 2h6.47l4.46 5.89L18.244 2zm-2.21 18h1.75L6.98 3.9H5.1L16.034 20z"/></svg></a>
+        <a href="https://panoskokmotos.substack.com" target="_blank" rel="noopener" aria-label="Substack" title="Substack"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.539 24V10.812H1.46zM22.539 0H1.46v2.836h21.08V0z"/></svg></a>
+        <a href="https://github.com/panoskokmotos" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.75 5.48.75 11.75c0 5.02 3.25 9.27 7.76 10.78.57.1.78-.25.78-.56 0-.28-.01-1.02-.02-2-3.15.68-3.81-1.52-3.81-1.52-.52-1.3-1.26-1.64-1.26-1.64-1.03-.7.08-.69.08-.69 1.13.08 1.73 1.17 1.73 1.17 1.01 1.72 2.65 1.22 3.3.94.1-.73.4-1.22.72-1.5-2.52-.29-5.16-1.26-5.16-5.6 0-1.24.45-2.25 1.17-3.05-.12-.29-.5-1.46.11-3.04 0 0 .96-.31 3.14 1.16a10.86 10.86 0 015.72 0c2.18-1.47 3.14-1.16 3.14-1.16.61 1.58.23 2.75.11 3.04.73.8 1.17 1.81 1.17 3.05 0 4.35-2.65 5.31-5.18 5.59.41.35.77 1.03.77 2.08 0 1.5-.01 2.7-.01 3.07 0 .31.21.67.79.56a11.26 11.26 0 007.75-10.78C23.25 5.48 18.27.5 12 .5z"/></svg></a>
+        <a href="mailto:panagiotis.kokmotoss@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="m4 7 8 6 8-6"/></svg></a>
+      </div>
+    </div>
+  </footer>
+<!-- /include:footer -->
+
+  <!-- ── Back to Top ── -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+<!-- include:chat -->
+  <!-- ── AI Chat Widget ── -->
+  <div class="chat-widget" id="chatWidget">
+    <div class="chat-nudge" id="chatNudge">Ask me anything! ✦</div>
+    <button class="chat-toggle" id="chatToggle" aria-label="Chat with Panos AI">
+      <svg class="chat-icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <svg class="chat-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      <span class="chat-badge">AI</span>
+    </button>
+    <div class="chat-panel" id="chatPanel">
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <picture>
+            <img src="/assets/avatar.jpg" alt="Panos Kokmotos" class="chat-avatar" />
+          </picture>
+          <div class="chat-header-text">
+            <strong>Ask Panos</strong>
+            <span><span class="chat-status-dot"></span>AI · Usually replies instantly</span>
+          </div>
+        </div>
+        <div class="chat-header-actions">
+          <button class="chat-new-btn" id="chatNewChat" title="New conversation" aria-label="Start new conversation">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" width="15" height="15"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+          </button>
+          <button class="chat-size-btn" id="chatSizeToggle" title="Make button bigger" aria-label="Toggle AI button size" aria-pressed="false">
+            <svg class="size-icon-expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+            <svg class="size-icon-shrink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13" style="display:none"><path d="M4 14h6v6M14 4h6v6M10 14l-7 7M21 3l-7 7"/></svg>
+          </button>
+          <button class="chat-close-btn" id="chatClose" aria-label="Close chat">✕</button>
+        </div>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="chat-msg bot">
+          <p>👋 Hi! I'm Panos's AI assistant. Ask me anything about his work, Givelink, the podcast, or how to get in touch!</p>
+        </div>
+      </div>
+      <div class="chat-starters" id="chatStarters">
+        <p class="chat-starters-label">Ask me anything</p>
+        <button class="chat-starter-chip" onclick="useChatStarter(this)">
+          <span class="csc-icon">🚀</span>
+          <span class="csc-text">How does Givelink work?</span>
+          <svg class="csc-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </button>
+        <button class="chat-starter-chip" onclick="useChatStarter(this)">
+          <span class="csc-icon">🤝</span>
+          <span class="csc-text">Can I partner or invest?</span>
+          <svg class="csc-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </button>
+        <button class="chat-starter-chip" onclick="useChatStarter(this)">
+          <span class="csc-icon">🎙️</span>
+          <span class="csc-text">Tell me about the podcast</span>
+          <svg class="csc-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </button>
+        <button class="chat-starter-chip" onclick="useChatStarter(this)">
+          <span class="csc-icon">📅</span>
+          <span class="csc-text">How can I book a call?</span>
+          <svg class="csc-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </button>
+      </div>
+      <div class="chat-input-wrap">
+        <input type="text" id="chatInput" placeholder="Ask about Givelink, my journey, speaking…" autocomplete="off" />
+        <button id="chatMic" aria-label="Voice input" title="Speak your question" style="display:none">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+        </button>
+        <button id="chatSend" aria-label="Send">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+        </button>
+      </div>
+      <p class="chat-note">Powered by <a href="https://anthropic.com" target="_blank" rel="noopener">Claude AI</a></p>
+    </div>
+  </div>
+<!-- /include:chat -->
+  <script src="/shared.js?v=20261134"></script>
+  <script src="/script.min.js?v=20261134"></script>
+  <script>window.__lazyChat="/chat.min.js?v=20261134";</script>
+</body>
+</html>

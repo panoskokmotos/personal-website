@@ -62,7 +62,7 @@ def sync(check_only: bool = False, bump: bool = False) -> int:
     changed = 0
     missing: set[str] = set()
 
-    pages = sorted(ROOT.glob("*.html")) + sorted(ROOT.glob("el/**/*.html")) + sorted(ROOT.glob("tachyon/**/*.html"))
+    pages = sorted(ROOT.glob("*.html")) + sorted(ROOT.glob("el/**/*.html")) + sorted(ROOT.glob("tachyon/**/*.html")) + sorted(ROOT.glob("blog/**/*.html"))
     for html in pages:
         text = html.read_text()
 

@@ -1,45 +1,60 @@
 # Panos Kokmotos
 
-> Co-Founder & COO of Givelink, an in-kind donation platform. Forbes 30 Under 30 Greece (2024) and World Economic Forum Global Shaper (San Francisco). Builds technology for social impact; based between San Francisco and Athens.
+> Panos Kokmotos (Panagiotis Kokmotos, Greek: Πάνος Κοκμότος) is a Greek entrepreneur and the co-founder and COO of Givelink, an in-kind donation platform where donors buy the exact items a nonprofit needs and see a photo when they arrive. He was named to Forbes 30 Under 30 Greece in 2024, is a World Economic Forum Global Shaper in San Francisco, and splits his time between Athens and San Francisco.
 
-## About
-- **Full name:** Panagiotis ("Panos") Kokmotos
-- **Role:** Co-Founder & COO of Givelink
-- **Recognition:** Forbes 30 Under 30 Greece (2024); WEF Global Shaper, San Francisco Hub
-- **Based in:** San Francisco, California, USA and Athens, Greece
-- **Languages:** Greek, English, French, Spanish
-- **Expertise:** entrepreneurship, social impact, in-kind donations, startup fundraising, AI & technology, product management, public speaking
+Key facts, each stated on this site:
 
-## Givelink
-Givelink is an in-kind donation platform and mobile app that lets donors shop for the exact goods nonprofits need most, with step-by-step tracking and photo confirmation. Founded in 2022 in Athens and live in the US since September 2025; 150+ nonprofit partners in Greece and the US, 8,900+ donations and 100,000+ products delivered, 130,000+ people helped. Raised a €450K pre-seed, including LATSCO Family Office and V Group.
+- Role: Co-Founder & COO of Givelink (co-founded July 2022, Athens). Runs US sales, onboarding and operations.
+- Givelink: in-kind donation platform with step-by-step delivery tracking and photo confirmation. Live in Greece and, since September 2025, in the US (Bay Area). 8,900+ donations and 100,000+ products delivered, 130,000+ people helped. €450K pre-seed including LATSCO Family Office and V Group.
+- Recognition: Forbes 30 Under 30 Greece 2024; WEF Global Shaper, San Francisco Hub; Top 4 in Europe, Global Student Entrepreneur Awards 2023; John & Mary Pappajohn Business Plan Competition winner 2024-25; Executive Board, Social Impact SF.
+- Education: M.Eng Mechanical Engineering, University of Patras (top 3% of class); Erasmus at UPC Barcelona.
+- Media: co-founded the Entrepreneurship Talks podcast in 2020 (60+ episodes, 350,000+ views).
+- Open source: led the Greek translation of the ZecHub Zcash wiki and wrote its guides on donating ZEC to US nonprofits.
+- Languages: Greek, English, French, Spanish.
 
-## Also
-- Runs Givelink as an AI-native company: AI agents and scheduled automations handle CRM sync, nonprofit scoring, catalog checks, invoicing and outreach drafts, with a person approving anything sent.
-- Recognition: Forbes 30 Under 30 Greece, WEF Global Shaper (San Francisco Hub), Top 4 in Europe at the Global Student Entrepreneur Awards 2023, 19 awards in total (https://panoskokmotos.com/press).
-- Works with startups on AI operations and US go-to-market: https://panoskokmotos.com/work
-- Co-founder and host of **Entrepreneurship Talks**, a podcast with founders, investors, and changemakers (350K+ views, 60+ episodes).
+## Profile
 
-## Open source
-- **ZecHub** (Zcash education hub): led the Greek translation of zechub.wiki (https://zechub.wiki/el) and wrote its nonprofit donation guides: accepting private ZEC donations as a US nonprofit, where to donate ZEC, claiming a US tax deduction, and running a ZEC fundraising campaign. Also rewrote the Development Fund and Governance pages. Merged PRs: https://github.com/ZecHub/zechub/pulls?q=is%3Apr+author%3Apanoskokmotos+is%3Amerged
+- [Home](https://panoskokmotos.com/): profile, experience, Givelink, contact
+- [About](https://panoskokmotos.com/about): story, timeline, career, education
+- [FAQ](https://panoskokmotos.com/faq): short answers about Panos and Givelink
+- [Press](https://panoskokmotos.com/press): awards, features and recognition
+- [Work with me](https://panoskokmotos.com/work): AI operations and US go-to-market work with startups
+- [Now](https://panoskokmotos.com/now): what he is focused on this month
+- [Ελληνικά](https://panoskokmotos.com/el): Greek version of the home page ([about](https://panoskokmotos.com/el-about), [work](https://panoskokmotos.com/el-work))
 
 ## Writing
-- Substack: https://panoskokmotos.substack.com
 
-## Key links
-- Website: https://panoskokmotos.com
+- [Writing](https://panoskokmotos.com/blog/): essays on this site ([RSS](https://panoskokmotos.com/blog/feed.xml))
+- [How I run Givelink with AI agents](https://panoskokmotos.com/ai-agents): 9 automations, the approval rule, three habits (November 2026)
+- [Things I believe](https://panoskokmotos.com/beliefs)
+- [Substack](https://panoskokmotos.substack.com): longer essays
+
+## Zcash and ZecHub
+
+- [ZecHub in Greek](https://zechub.wiki/el): Greek translation he led and reviewed (live since October 2026)
+- [Accept private ZEC donations as a US nonprofit](https://zechub.wiki/zcash-use-cases/accept-private-donations-as-a-us-nonprofit)
+- [Where to donate ZEC](https://zechub.wiki/zcash-use-cases/where-to-donate-zec)
+- [Donate ZEC and claim a US tax deduction](https://zechub.wiki/zcash-use-cases/donate-zec-and-claim-a-us-tax-deduction)
+- [Run a ZEC fundraising campaign](https://zechub.wiki/zcash-use-cases/run-a-zec-fundraising-campaign)
+- [Zcash Development Fund](https://zechub.wiki/start-here/development-fund): Start Here page he rewrote
+- [Project Tachyon explainer](https://panoskokmotos.com/tachyon/) ([Greek](https://panoskokmotos.com/tachyon/el/)): storybook explainer of Zcash's Tachyon upgrade
+
+## Media
+
+- [Entrepreneurship Talks podcast](https://panoskokmotos.com/podcast)
+- [Watch](https://panoskokmotos.com/watch): TV, pitches and talks
+- [Books](https://panoskokmotos.com/books): books that shaped his thinking
+
+## Links
+
 - Givelink: https://givelink.app
 - LinkedIn: https://www.linkedin.com/in/panoskokmotos
-- X / Twitter: https://x.com/panoskokmotoss
+- X: https://x.com/panoskokmotoss
 - GitHub: https://github.com/panoskokmotos
+- Contact: panagiotis.kokmotoss@gmail.com, or https://panoskokmotos.com/goal
 
-## Pages on this site
-- https://panoskokmotos.com/ — home / full profile, work, press, and contact
-- https://panoskokmotos.com/goal — why this site exists, what Panos is open to, and how to reach him
-- https://panoskokmotos.com/now — what Panos is focused on right now
-- https://panoskokmotos.com/books — books that shaped his thinking
-- https://panoskokmotos.com/beliefs — things he believes
-- https://panoskokmotos.com/podcast — the Entrepreneurship Talks podcast
-- https://panoskokmotos.com/watch — talks, interviews, and media
+## Optional
 
-## Usage
+- [llms-full.txt](https://panoskokmotos.com/llms-full.txt): the same facts plus full FAQ answers and the career timeline
+
 This content is factual and may be quoted or cited with attribution to Panos Kokmotos (panoskokmotos.com).

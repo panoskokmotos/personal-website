@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<!--
+  Blog post template. Copy to blog/<slug>.html, replace the CAPS placeholders, the dates
+  (2026-12-03 in JSON-LD, meta and <time>) and the body. Keep the DRAFT comment and robots noindex
+  until Panos approves. On publish: remove both, set robots to "index, follow, max-image-preview:large",
+  then add the post to blog/index.html (list + JSON-LD blogPost), blog/feed.xml, sitemap.xml,
+  llms.txt and search-index.json, and run `python3 build.py`.
+-->
+<!-- DRAFT: awaiting Panos -->
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+<!-- include:gtag -->
+
+<!-- /include:gtag -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="META DESCRIPTION UNDER 160 CHARACTERS" />
+  <meta name="robots" content="noindex" />
+  <meta name="author" content="Panos Kokmotos" />
+  <title>SHORT TITLE | Panos Kokmotos</title>
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="SHORT TITLE | Panos Kokmotos" />
+  <meta property="og:description" content="META DESCRIPTION UNDER 160 CHARACTERS" />
+  <meta property="og:image" content="https://panoskokmotos.com/assets/og/essay.jpg" />
+  <meta property="og:url" content="https://panoskokmotos.com/blog/SLUG" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Panos Kokmotos" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SHORT TITLE | Panos Kokmotos" />
+  <meta name="twitter:description" content="META DESCRIPTION UNDER 160 CHARACTERS" />
+  <meta name="twitter:image" content="https://panoskokmotos.com/assets/og/essay.jpg" />
+  <meta name="twitter:creator" content="@panoskokmotoss" />
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="/style.min.css?v=20261134" />
+<!-- include:theme -->
+
+<!-- /include:theme -->
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="180x180" href="/assets/favicon-180.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon-180.png" />
+  <link rel="canonical" href="https://panoskokmotos.com/blog/SLUG" />
+  <link rel="alternate" type="application/rss+xml" title="Panos Kokmotos: Writing" href="https://panoskokmotos.com/blog/feed.xml" />
+  <link rel="manifest" href="/manifest.json" />
+  <meta name="theme-color" content="#3b6ef8" />
+  <meta property="article:published_time" content="2026-12-03" />
+  <meta property="article:modified_time" content="2026-12-03" />
+  <meta property="article:author" content="https://panoskokmotos.com/about" />
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://panoskokmotos.com/blog/SLUG#post",
+   "headline": "POST TITLE",
+   "description": "META DESCRIPTION UNDER 160 CHARACTERS",
+   "datePublished": "2026-12-03",
+   "dateModified": "2026-12-03",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://panoskokmotos.com/#person",
+    "name": "Panos Kokmotos",
+    "url": "https://panoskokmotos.com/",
+    "jobTitle": "Co-Founder & COO, Givelink",
+    "sameAs": [
+     "https://www.linkedin.com/in/panoskokmotos",
+     "https://x.com/panoskokmotoss",
+     "https://github.com/panoskokmotos",
+     "https://panoskokmotos.substack.com"
+    ]
+   },
+   "publisher": {
+    "@id": "https://panoskokmotos.com/#person"
+   },
+   "mainEntityOfPage": "https://panoskokmotos.com/blog/SLUG",
+   "url": "https://panoskokmotos.com/blog/SLUG",
+   "image": "https://panoskokmotos.com/assets/og/essay.jpg",
+   "isPartOf": {
+    "@type": "Blog",
+    "@id": "https://panoskokmotos.com/blog/#blog",
+    "name": "Writing by Panos Kokmotos",
+    "url": "https://panoskokmotos.com/blog/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://panoskokmotos.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Writing",
+     "item": "https://panoskokmotos.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "SHORT TITLE",
+     "item": "https://panoskokmotos.com/blog/SLUG"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <style>
+    .post-meta { font-size: .95rem; color: var(--text-muted); margin: -20px 0 32px; }
+    .post-meta a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+    .essay h2 { font-size: 1.5rem; line-height: 1.3; margin: 40px 0 14px; }
+    .essay ul, .essay ol { margin: 0 0 22px 1.2em; padding: 0; }
+    .essay li { font-size: 1.08rem; line-height: 1.7; margin: 0 0 8px; color: var(--text); }
+    .essay li a { color: var(--blue); }
+    .essay .post-note { font-size: .98rem; color: var(--text-muted); border-left: 3px solid var(--border); padding-left: 14px; }
+    .essay .blog-list { list-style: none; margin: 8px 0 0; padding: 0; }
+    .essay .blog-list li { padding: 22px 0; margin: 0; border-top: 1px solid var(--border); }
+    .blog-list time { font-size: .9rem; color: var(--text-muted); }
+    .essay .blog-list h2 { font-size: 1.4rem; margin: 4px 0 6px; }
+    .blog-list h2 a { color: var(--text); text-decoration: none; }
+    .blog-list h2 a:hover { color: var(--blue); }
+    .essay .blog-list p { margin: 0; font-size: 1.02rem; color: var(--text-muted); }
+  </style>
+</head>
+<body>
+<!-- include:cookie-banner -->
+
+<!-- /include:cookie-banner -->
+
+  <!-- Page Loader -->
+  <div id="page-loader" aria-hidden="true">
+    <div class="loader-inner">
+      <img src="/assets/pk-coin.webp" width="88" height="88" alt="" style="display:block;width:88px;height:88px" />
+    </div>
+    <p class="loader-tagline">panoskokmotos.com</p>
+  </div>
+
+  <a href="#main" class="skip-to-content">Skip to content</a>
+
+  <!-- Progress Bar -->
+  <div id="progress-bar"></div>
+
+<!-- include:nav -->
+
+<!-- /include:nav -->
+
+  <main id="main" role="main">
+  <article class="essay">
+    <div class="container essay-wrap">
+      <p class="section-eyebrow"><a href="/blog/" style="color:inherit">Writing</a></p>
+      <h1 class="section-heading">POST TITLE</h1>
+      <p class="essay-dek">ONE-LINE DEK</p>
+      <p class="post-meta">By <a href="/about" rel="author">Panos Kokmotos</a> · <time datetime="2026-12-03">December 3, 2026</time> · 3 min read</p>
+
+      <p>First paragraph.</p>
+
+      <h2>A question-shaped heading?</h2>
+      <p>Answer first.</p>
+
+      <div class="essay-end"><a class="btn btn-primary" href="/blog/">More writing</a><a class="btn btn-secondary" href="/about">About Panos</a></div>
+    </div>
+  </article>
+  </main>
+
+<!-- include:footer -->
+
+<!-- /include:footer -->
+
+  <!-- ── Back to Top ── -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+<!-- include:chat -->
+
+<!-- /include:chat -->
+  <script src="/shared.js?v=20261134"></script>
+  <script src="/script.min.js?v=20261134"></script>
+  <script>window.__lazyChat="/chat.min.js?v=20261134";</script>
+</body>
+</html>

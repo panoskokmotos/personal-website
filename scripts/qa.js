@@ -3,7 +3,7 @@
 // Usage: node scripts/qa.js http://127.0.0.1:4173
 const { chromium } = require('playwright');
 const BASE = process.argv[2] || 'http://127.0.0.1:4173';
-const PAGES = ['/', '/about', '/work', '/press', '/now', '/faq', '/goal', '/books', '/podcast', '/beliefs', '/watch', '/el', '/el-work', '/el-about', '/ai-agents'];
+const PAGES = ['/', '/about', '/work', '/press', '/now', '/faq', '/goal', '/books', '/podcast', '/beliefs', '/watch', '/el', '/el-work', '/el-about', '/ai-agents', '/blog/'];
 (async () => {
   const b = await chromium.launch(process.env.QA_CHANNEL ? { channel: process.env.QA_CHANNEL } : {});
   let failed = 0;
