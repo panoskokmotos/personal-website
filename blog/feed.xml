@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Panos Kokmotos: Writing</title>
+    <link>https://panoskokmotos.com/blog/</link>
+    <atom:link href="https://panoskokmotos.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Essays by Panos Kokmotos, co-founder and COO of Givelink.</description>
+    <language>en</language>
+    <lastBuildDate>Mon, 23 Nov 2026 09:00:00 +0000</lastBuildDate>
+    <item>
+      <title>How I run Givelink with AI agents</title>
+      <link>https://panoskokmotos.com/ai-agents</link>
+      <guid isPermaLink="true">https://panoskokmotos.com/ai-agents</guid>
+      <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
+      <dc:creator>Panos Kokmotos</dc:creator>
+      <description>A small team, a lot of repeat work, and the automations that now do most of it.</description>
+    </item>
+  </channel>
+</rss>
