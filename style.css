@@ -4861,3 +4861,6 @@ html[data-theme="light"] .ss-result.ss-active { background: rgba(59,110,248,0.08
 }
 .faq-followup-btn svg { transition: transform 0.18s; }
 .faq-followup-btn:hover svg { transform: translateX(3px); }
+
+/* PK monogram (replaces the photo avatar, Dec 2026) */
+.nav-mark{width:34px;height:34px;border-radius:9px;background:var(--navy);color:var(--bg);display:grid;place-items:center;font:400 21px/1 "Instrument Serif",Georgia,serif;letter-spacing:-0.5px;padding-top:2px;flex-shrink:0}

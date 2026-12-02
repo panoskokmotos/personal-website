@@ -305,3 +305,16 @@ html:root, html:root[data-theme="light"], html:root[data-theme="dark"] { --serif
 .cookie-banner .cookie-btn { padding: 7px 14px; font-size: .85rem; }
 .cookie-banner .cookie-btn-decline { background: transparent; color: var(--text); border: 1px solid var(--border); }
 @media (max-width: 600px) { .cookie-banner { left: 12px; right: 12px; max-width: none; } }
+
+/* Cookie banner on phones: one slim bar that leaves the hero buttons visible (Dec 2026) */
+@media (max-width: 600px) {
+  .cookie-banner { left: 8px; right: 8px; bottom: 8px; max-width: none; padding: 10px 12px; }
+  .cookie-banner .cookie-banner-inner { flex-direction: row; align-items: center; gap: 10px; }
+  .cookie-banner .cookie-title { display: none; }
+  .cookie-banner .cookie-content { flex: 1; }
+  .cookie-banner .cookie-text { font-size: .76rem; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .cookie-banner .cookie-actions { flex-shrink: 0; gap: 6px; }
+  .cookie-banner .cookie-btn { padding: 8px 10px; font-size: .78rem; min-height: 36px; }
+  .cookie-banner .cookie-btn-accept { font-size: 0; }
+  .cookie-banner .cookie-btn-accept::after { content: "Accept"; font-size: .78rem; }
+}
