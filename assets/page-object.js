@@ -16,10 +16,26 @@
     .then(() => load('https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js'))
     .then(() => load('https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/libs/meshopt_decoder.js')));
 
+  // Keep the 3D off the critical path: nothing starts until the page has loaded and the main thread is idle
+  // (phones: only at the first touch, scroll or key press). Save-Data and 2G visitors only get it after a tap or key press.
+  const conn = navigator.connection || {};
+  const lean = conn.saveData || /(^|-)2g$/.test(conn.effectiveType || '');
+  const phone = matchMedia('(max-width: 860px)').matches;
   const io = new IntersectionObserver((entries) => {
     entries.forEach(e => { if (e.isIntersecting) { io.unobserve(e.target); three().then(() => mount(e.target)).catch(() => {}); } });
   }, { rootMargin: '400px 0px' });
-  els.forEach(el => io.observe(el));
+  let started = false;
+  function start() {
+    if (started) return; started = true;
+    ['pointerdown', 'touchstart', 'wheel', 'keydown', 'scroll'].forEach(ev => removeEventListener(ev, start));
+    els.forEach(el => io.observe(el));
+  }
+  (lean ? ['pointerdown', 'keydown'] : ['pointerdown', 'touchstart', 'wheel', 'keydown', 'scroll']).forEach(ev => addEventListener(ev, start, { passive: true, once: true }));
+  if (!lean && !phone) {
+    const idle = window.requestIdleCallback || (cb => setTimeout(cb, 400));
+    const afterLoad = () => idle(start, { timeout: 2500 });
+    if (document.readyState === 'complete') afterLoad(); else addEventListener('load', afterLoad);
+  }
 
   function mount(el) {
     const canvas = document.createElement('canvas');
