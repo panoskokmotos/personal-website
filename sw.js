@@ -1,5 +1,5 @@
 // Set by `python build.py --bump`, which also stamps this value on every ?v= in the HTML. Bump on any CSS/JS change.
-const ASSET_VERSION = '20261134';
+const ASSET_VERSION = '20261207';
 const CACHE_NAME = 'panos-' + ASSET_VERSION;
 const OFFLINE_URL = '/offline.html';
 

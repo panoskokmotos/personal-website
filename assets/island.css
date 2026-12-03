@@ -21,7 +21,7 @@
 .isl-story { padding: 12vh 24px 30vh; display: grid; gap: 26vh; }
 .isl-ch { max-width: 52ch; scroll-margin-top: 30vh; }
 .isl-ch .isl-eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--blue-light); }
-.isl-ch h3 { font-size: clamp(28px, 3vw, 40px); line-height: 1.05; margin: 6px 0; color: var(--navy); font-weight: 800; letter-spacing: -.01em; }
+.isl-ch :is(h2,h3) { font-size: clamp(28px, 3vw, 40px); line-height: 1.05; margin: 6px 0; color: var(--navy); font-weight: 800; letter-spacing: -.01em; }
 .isl-ch .isl-role { font-weight: 600; margin: 0 0 4px; color: var(--text); }
 .isl-ch .isl-meta { font-size: 13px; color: var(--text-muted); margin: 0 0 10px; }
 .isl-ch ul { margin: 0 0 12px; padding-left: 18px; display: grid; gap: 6px; color: var(--text); }
