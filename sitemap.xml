@@ -61,13 +61,13 @@
   <!-- Legal -->
   <url>
     <loc>https://panoskokmotos.com/privacy</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://panoskokmotos.com/terms</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -123,6 +123,12 @@
     <loc>https://panoskokmotos.com/blog/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://panoskokmotos.com/speaking</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 </urlset>
