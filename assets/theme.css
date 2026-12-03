@@ -136,7 +136,7 @@ html[data-theme="light"] .logo-item img, html[data-theme="light"] .featured-bar 
 .impact-stats-row { flex-wrap: wrap !important; justify-content: center !important; gap: 28px 44px !important; }
 .impact-divider { display: none !important; }
 /* One headline family everywhere: island chapters and cards use the serif like section headings */
-.isl-ch h3 { font-family: var(--serif) !important; font-weight: 400 !important; font-size: clamp(2.2rem, 3.4vw, 2.9rem) !important; letter-spacing: -0.015em; }
+.isl-ch :is(h2,h3) { font-family: var(--serif) !important; font-weight: 400 !important; font-size: clamp(2.2rem, 3.4vw, 2.9rem) !important; letter-spacing: -0.015em; }
 .isl-ch .isl-eyebrow { color: var(--blue) !important; }
 /* Newsletter box: drop the old gradient border */
 .email-capture, .email-capture-inner { background: var(--card-bg) !important; background-image: none !important; border: 1px solid var(--border) !important; border-radius: var(--radius-lg) !important; box-shadow: var(--shadow-md) !important; }
@@ -157,7 +157,7 @@ html[data-theme="light"] .press-thumb-placeholder .ptp-label, html[data-theme="l
 .wk-offers { padding: 24px 0 64px; }
 .wk-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .wk-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px; display: flex; flex-direction: column; gap: 10px; }
-.wk-card h3 { font-family: var(--serif); font-weight: 400; font-size: 1.9rem; line-height: 1.1; margin: 0; color: var(--navy); }
+.wk-card :is(h2,h3) { font-family: var(--serif); font-weight: 400; font-size: 1.9rem; line-height: 1.1; margin: 0; color: var(--navy); }
 .wk-card p { margin: 0; color: var(--text-light); line-height: 1.6; }
 .wk-num { font-family: var(--mono); font-size: .75rem; color: var(--blue); letter-spacing: .14em; }
 .wk-meta { margin-top: auto !important; font-family: var(--mono); font-size: .74rem; color: var(--text-muted) !important; letter-spacing: .06em; }
@@ -286,6 +286,27 @@ html[data-theme="light"] .nav-links .nav-more-btn { color: var(--text-light); }
 .essay p a { color: var(--blue); }
 .essay-end { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--border); }
 @media (min-width: 900px) { .blog-grid > .blog-card:nth-child(5), .blog-grid > .blog-card:nth-child(6) { grid-column: span 3 !important; } }
+
+/* Accessibility: contrast + link distinction, using the existing --blue-light (#c81f66) on light backgrounds */
+html[data-theme="light"] :is(.isl-ch .isl-eyebrow, .ec-eyebrow, .np-more a, .about-ctas .btn-outline) { color: var(--blue-light) !important; }
+html[data-theme="light"] .ec-btn { background: var(--blue-light); }
+html[data-theme="light"] .ec-btn:hover { background: #a8174f; }
+html[data-theme="light"] .section-sub a, html[data-theme="light"] .essay p a { color: var(--blue-light); text-decoration: underline; text-underline-offset: 2px; }
+html[data-theme="light"] .logo-sub { opacity: 1; }
+html[data-theme="light"] .now-updated { opacity: 1; }
+html[data-theme="light"] .lab-status-live { background: rgba(59,110,248,0.08); }
+html[data-theme="light"] :is(.wk-case p, .for-you-not, .essay p) a:not(.btn) { color: var(--blue-light); text-decoration: underline; text-underline-offset: 2px; }
+html[data-theme="light"] .award-back-link { color: var(--blue-light); }
+html[data-theme="light"] .awards-show-more-btn { color: #a8174f; }
+html[data-theme="light"] .press-swipe-hint { opacity: 1; }
+html[data-theme="light"] :is(.belief-number, .books-category-title) { color: var(--blue-light); }
+html[data-theme="light"] :is(.books-sub a, .container > ol > li a) { color: var(--blue-light) !important; }
+html[data-theme="light"] :is(.now-page-content, .now-page-footer-note, #now-hero p, #open-to p) :is(a, em) { color: var(--blue-light); }
+html[data-theme="light"] :is(.now-page-content, .now-page-footer-note, #now-hero p) a { text-decoration: underline; text-underline-offset: 2px; }
+html[data-theme="light"] :is(.ep-label, .project-label, .btn-outline) { color: var(--blue-light); }
+html[data-theme="light"] .btn-youtube-featured { background: #cc0000; }
+.np-track { margin: 0; list-style: none; }
+html[data-theme="light"] .cookie-link { color: var(--blue-light); }
 
 /* Cookie button: darker pink so white text reads at 4.5:1 */
 :root[data-theme="light"] .cookie-btn-accept, :root:not([data-theme]) .cookie-btn-accept { background: #c81f66; }

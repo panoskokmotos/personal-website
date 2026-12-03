@@ -98,7 +98,7 @@
     // Only About, Work and the homepage are translated; elsewhere the switch goes to the other homepage, so say so.
     const paired = el ? path in toEn : path in toEl;
     a.title = el ? (paired ? 'English' : 'English homepage') : (paired ? 'Ελληνικά' : 'Ελληνική αρχική (αυτή η σελίδα υπάρχει μόνο στα αγγλικά)');
-    a.setAttribute('aria-label', a.title);
+    a.setAttribute('aria-label', a.textContent + ' – ' + a.title);
     navc.insertBefore(a, navc.firstChild);
   }
 
