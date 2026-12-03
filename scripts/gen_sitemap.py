@@ -57,13 +57,27 @@ def live_posts() -> list[dict]:
         if not date or "noindex" in meta(t, r'name="robots" content="([^"]*)"'):
             continue
         title = meta(t, r"<title>([^<]+)</title>").split(" | ")[0]
-        dek = meta(t, r'class="essay-dek">([^<]+)<') or meta(t, r'name="description" content="([^"]*)"')
-        url = meta(t, r'rel="canonical" href="([^"]+)"') or BASE + f.stem
+        dek = re.sub(r"<[^>]+>", "", meta(t, r'class="essay-dek">([\s\S]*?)</p>'))
+        dek = " ".join(dek.split()) or meta(t, r'name="description" content="([^"]*)"')
+        rel = f.relative_to(REPO).with_suffix("").as_posix()
+        url = meta(t, r'rel="canonical" href="([^"]+)"') or BASE + rel
         posts.append({"date": date[:10], "title": title, "dek": dek, "url": url})
     return sorted(posts, key=lambda p: p["date"], reverse=True)
 
 
+def noindex_urls() -> set[str]:
+    out = set()
+    for f in sorted(REPO.glob("*.html")) + sorted(REPO.glob("blog/*.html")):
+        t = f.read_text()
+        if "noindex" in meta(t, r'name="robots" content="([^"]*)"'):
+            out.add(meta(t, r'rel="canonical" href="([^"]+)"') or BASE + f.relative_to(REPO).with_suffix("").as_posix())
+    return out
+
+
 def add_missing_to_sitemap(text: str, posts: list[dict]) -> str:
+    hidden = noindex_urls()
+    text = re.sub(r"  <url>\s*<loc>([^<]+)</loc>[\s\S]*?</url>\n",
+                  lambda m: "" if m.group(1) in hidden else m.group(0), text)
     known = set(re.findall(r"<loc>([^<]+)</loc>", text))
     extra = "".join(
         f"  <url>\n    <loc>{p['url']}</loc>\n    <lastmod>{p['date']}</lastmod>\n"
@@ -107,6 +121,9 @@ def write_blog_list(posts: list[dict]) -> None:
 
 
 def main():
+    import sys
+    if "--check" in sys.argv:
+        sys.exit(check())
     posts = live_posts()
     write_feed(posts)
     write_blog_list(posts)
@@ -130,6 +147,29 @@ def main():
     text = re.sub(r"<url>[\s\S]*?</url>", repl, text)
     SITEMAP.write_text(text)
     print(f"sitemap.xml: refreshed lastmod on {changed} URL(s) from git history")
+
+
+def check() -> int:
+    """Exit 1 if the feed, blog list or sitemap URL list is out of step with the live posts."""
+    paths = [REPO / "blog" / "feed.xml", REPO / "blog" / "index.html", SITEMAP]
+    before = [x.read_text() for x in paths]
+    try:
+        posts = live_posts()
+        write_feed(posts)
+        write_blog_list(posts)
+        SITEMAP.write_text(add_missing_to_sitemap(SITEMAP.read_text(), posts))
+        after = [x.read_text() for x in paths]
+    finally:
+        for x, b in zip(paths, before):
+            x.write_text(b)
+    urls = lambda t: re.findall(r"<loc>([^<]+)</loc>", t)
+    stale = [paths[0].name] * (before[0] != after[0]) + [paths[1].name] * (before[1] != after[1]) \
+        + ["sitemap.xml"] * (urls(before[2]) != urls(after[2]))
+    if stale:
+        print("out of date: " + ", ".join(stale) + " (run python scripts/gen_sitemap.py)")
+        return 1
+    print(f"posts in sync ({len(posts)} live)")
+    return 0
 
 
 if __name__ == "__main__":
