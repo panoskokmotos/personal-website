@@ -1,6 +1,6 @@
 Q142183350	Lel	"Πάνος Κοκμοτός"
 Q142183350	Ael	"Παναγιώτης Κοκμοτός"
-Q142183350	Aen	"Panagiotis "Panos" Kokmotos"
+Q142183350	Aen	"Panagiotis Kokmotos"
 Q142183350	P1449	en:"Panos"	S854	"https://panoskokmotos.com/about"
 Q142183350	P1449	el:"Πάνος"	S854	"https://panoskokmotos.com/about"
 Q142183350	P1559	el:"Παναγιώτης Κοκμοτός"	S854	"https://panoskokmotos.com/about"
