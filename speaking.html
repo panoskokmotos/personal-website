@@ -228,12 +228,20 @@
 
   <section style="padding: 60px 0;">
     <div class="container" style="max-width:760px">
-      <h2 class="section-heading" style="font-size:2rem">Watch a talk</h2>
-      <p style="margin:12px 0 16px;line-height:1.7">Beyond cash gifts: how nonprofits can grow in-kind and financial support. A webinar with Double the Donation.</p>
-      <button type="button" class="talk-clip" data-yt="XUO7hnnFmHY" data-track="talk_clip_played" aria-label="Play: Beyond Cash Gifts, webinar with Double the Donation" style="position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:1px solid var(--border);border-radius:12px;overflow:hidden;cursor:pointer;background:#000">
-        <img src="https://i.ytimg.com/vi/XUO7hnnFmHY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" style="width:100%;height:100%;object-fit:cover;opacity:.85" />
-        <span aria-hidden="true" style="position:absolute;inset:0;margin:auto;width:68px;height:68px;border-radius:50%;background:rgba(0,0,0,.7);color:#fff;font-size:28px;line-height:68px;text-align:center">&#9654;</span>
-      </button>
+      <h2 class="section-heading" style="font-size:2rem">Watch me speak</h2>
+      <style>
+        .talk-clips{list-style:none;padding:0;margin:20px 0 56px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+        .talk-clips li{display:flex;flex-direction:column;gap:4px}
+        .talk-clips span{color:var(--text-muted);font-size:.9rem}
+        .talk-clip,.talk-clips iframe{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:1px solid var(--border);border-radius:12px;overflow:hidden;cursor:pointer;background:#000;margin-bottom:8px}
+        .talk-clip img{width:100%;height:100%;object-fit:cover;opacity:.85}
+        .talk-play{position:absolute;inset:0;margin:auto;width:60px;height:60px;border-radius:50%;background:rgba(0,0,0,.7);color:#fff;font-size:24px;line-height:60px;text-align:center}
+      </style>
+      <!-- To add a talk: copy one <li> line and change the YouTube id, title and subtitle. -->
+      <ul class="talk-clips">
+        <li><button type="button" class="talk-clip" data-yt="XUO7hnnFmHY" data-track="talk_clip_played" data-track-label="Beyond cash gifts: growing in-kind and financial support" aria-label="Play: Beyond cash gifts: growing in-kind and financial support"><img src="https://i.ytimg.com/vi/XUO7hnnFmHY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" /><span class="talk-play" aria-hidden="true">&#9654;</span></button><strong>Beyond cash gifts: growing in-kind and financial support</strong><span>Webinar with Double the Donation</span></li>
+        <li><button type="button" class="talk-clip" data-yt="_7W_15yLrZg" data-track="talk_clip_played" data-track-label="Givelink case study at TechXperience Fest" aria-label="Play: Givelink case study at TechXperience Fest"><img src="https://i.ytimg.com/vi/_7W_15yLrZg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" /><span class="talk-play" aria-hidden="true">&#9654;</span></button><strong>Givelink case study at TechXperience Fest</strong><span>Conference talk, RouteLAB · Greek</span></li>
+      </ul>
       <script>
         document.querySelectorAll('.talk-clip').forEach(function (b) {
           b.addEventListener('click', function () {
@@ -242,7 +250,6 @@
             f.title = b.getAttribute('aria-label').replace('Play: ', '');
             f.allow = 'autoplay; encrypted-media; picture-in-picture';
             f.allowFullscreen = true;
-            f.style.cssText = 'width:100%;aspect-ratio:16/9;border:0;border-radius:12px;display:block';
             b.replaceWith(f);
           });
         });
