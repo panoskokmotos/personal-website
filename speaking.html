@@ -53,13 +53,13 @@
   <!-- DNS prefetch for external domains -->
   <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="stylesheet" href="style.min.css?v=20261208" />
+  <link rel="stylesheet" href="style.min.css?v=20261209" />
 <!-- include:theme -->
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" /></noscript>
-  <link rel="stylesheet" href="/assets/theme.css?v=20261208" />
-  <script src="/assets/theme.js?v=20261208" defer></script>
+  <link rel="stylesheet" href="/assets/theme.css?v=20261209" />
+  <script src="/assets/theme.js?v=20261209" defer></script>
 <!-- /include:theme -->
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="180x180" href="assets/favicon-180.png" />
@@ -101,7 +101,10 @@
     (function(){
       var b=document.getElementById('cookieBanner');
       if(!localStorage.getItem('cookie_consent')){
-        b.style.display='';
+        // Wait for the first scroll or tap (or 8s) so the notice never covers the hero on load.
+        var shown=false,show=function(){if(shown)return;shown=true;b.style.display='';['scroll','pointerdown','keydown'].forEach(function(ev){removeEventListener(ev,show)});};
+        ['scroll','pointerdown','keydown'].forEach(function(ev){addEventListener(ev,show,{passive:true,once:true})});
+        setTimeout(show,8000);
         document.getElementById('cookieAccept').onclick=function(){
           localStorage.setItem('cookie_consent','accepted');
           b.style.display='none';
@@ -136,7 +139,7 @@
   <header>
   <nav id="navbar" aria-label="Main">
     <div class="nav-inner">
-      <a href="/" class="nav-logo">
+      <a href="/" class="nav-logo" aria-label="pk. Panos Kokmotos, home">
         <span class="nav-mark" aria-hidden="true">pk<i>.</i></span>
         <span class="nav-logo-name">Panos Kokmotos</span>
       </a>
@@ -225,7 +228,33 @@
 
   <section style="padding: 60px 0;">
     <div class="container" style="max-width:760px">
-      <h2 class="section-heading" style="font-size:2rem">Where you can hear me</h2>
+      <h2 class="section-heading" style="font-size:2rem">Watch me speak</h2>
+      <style>
+        .talk-clips{list-style:none;padding:0;margin:20px 0 56px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+        .talk-clips li{display:flex;flex-direction:column;gap:4px}
+        .talk-clips span{color:var(--text-muted);font-size:.9rem}
+        .talk-clip,.talk-clips iframe{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:1px solid var(--border);border-radius:12px;overflow:hidden;cursor:pointer;background:#000;margin-bottom:8px}
+        .talk-clip img{width:100%;height:100%;object-fit:cover;opacity:.85}
+        .talk-play{position:absolute;inset:0;margin:auto;width:60px;height:60px;border-radius:50%;background:rgba(0,0,0,.7);color:#fff;font-size:24px;line-height:60px;text-align:center}
+      </style>
+      <!-- To add a talk: copy one <li> line and change the YouTube id, title and subtitle. -->
+      <ul class="talk-clips">
+        <li><button type="button" class="talk-clip" data-yt="XUO7hnnFmHY" data-track="talk_clip_played" data-track-label="Beyond cash gifts: growing in-kind and financial support" aria-label="Play: Beyond cash gifts: growing in-kind and financial support"><img src="https://i.ytimg.com/vi/XUO7hnnFmHY/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" /><span class="talk-play" aria-hidden="true">&#9654;</span></button><strong>Beyond cash gifts: growing in-kind and financial support</strong><span>Webinar with Double the Donation</span></li>
+        <li><button type="button" class="talk-clip" data-yt="_7W_15yLrZg" data-track="talk_clip_played" data-track-label="Givelink case study at TechXperience Fest" aria-label="Play: Givelink case study at TechXperience Fest"><img src="https://i.ytimg.com/vi/_7W_15yLrZg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" /><span class="talk-play" aria-hidden="true">&#9654;</span></button><strong>Givelink case study at TechXperience Fest</strong><span>Conference talk, RouteLAB · Greek</span></li>
+      </ul>
+      <script>
+        document.querySelectorAll('.talk-clip').forEach(function (b) {
+          b.addEventListener('click', function () {
+            var f = document.createElement('iframe');
+            f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?autoplay=1';
+            f.title = b.getAttribute('aria-label').replace('Play: ', '');
+            f.allow = 'autoplay; encrypted-media; picture-in-picture';
+            f.allowFullscreen = true;
+            b.replaceWith(f);
+          });
+        });
+      </script>
+      <h2 class="section-heading" style="font-size:2rem;margin-top:48px">Where you can hear me</h2>
       <ul style="list-style:none;padding:0;margin:20px 0 0">
         <li style="padding:12px 0;border-bottom:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=WV7NpBBhXGQ" target="_blank" rel="noopener">Dragons' Den Greece: Givelink pitch</a> <span style="color:var(--text-muted);font-size:.9rem">· TV</span></li>
         <li style="padding:12px 0;border-bottom:1px solid var(--border)"><a href="https://www.youtube.com/watch?v=Bqod7doUSTc" target="_blank" rel="noopener">Naftemporiki TV: Givelink and social impact</a> <span style="color:var(--text-muted);font-size:.9rem">· TV interview</span></li>
@@ -349,9 +378,9 @@
     </div>
   </div>
 <!-- /include:chat -->
-  <script src="/shared.js?v=20261208"></script>
-  <script src="script.min.js?v=20261208"></script>
-  <script>window.__lazyChat="/chat.min.js?v=20261208";</script>
-  <script src="/assets/page-object.js?v=20261208" defer></script>
+  <script src="/shared.js?v=20261209"></script>
+  <script src="script.min.js?v=20261209"></script>
+  <script>window.__lazyChat="/chat.min.js?v=20261209";</script>
+  <script src="/assets/page-object.js?v=20261209" defer></script>
 </body>
 </html>
