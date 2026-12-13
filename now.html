@@ -53,13 +53,13 @@
   <!-- DNS prefetch for external domains -->
   <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="stylesheet" href="style.min.css?v=20261208" />
+  <link rel="stylesheet" href="style.min.css?v=20261209" />
 <!-- include:theme -->
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" /></noscript>
-  <link rel="stylesheet" href="/assets/theme.css?v=20261208" />
-  <script src="/assets/theme.js?v=20261208" defer></script>
+  <link rel="stylesheet" href="/assets/theme.css?v=20261209" />
+  <script src="/assets/theme.js?v=20261209" defer></script>
 <!-- /include:theme -->
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="180x180" href="assets/favicon-180.png" />
@@ -130,7 +130,10 @@
     (function(){
       var b=document.getElementById('cookieBanner');
       if(!localStorage.getItem('cookie_consent')){
-        b.style.display='';
+        // Wait for the first scroll or tap (or 8s) so the notice never covers the hero on load.
+        var shown=false,show=function(){if(shown)return;shown=true;b.style.display='';['scroll','pointerdown','keydown'].forEach(function(ev){removeEventListener(ev,show)});};
+        ['scroll','pointerdown','keydown'].forEach(function(ev){addEventListener(ev,show,{passive:true,once:true})});
+        setTimeout(show,8000);
         document.getElementById('cookieAccept').onclick=function(){
           localStorage.setItem('cookie_consent','accepted');
           b.style.display='none';
@@ -165,7 +168,7 @@
   <header>
   <nav id="navbar" aria-label="Main">
     <div class="nav-inner">
-      <a href="/" class="nav-logo">
+      <a href="/" class="nav-logo" aria-label="pk. Panos Kokmotos, home">
         <span class="nav-mark" aria-hidden="true">pk<i>.</i></span>
         <span class="nav-logo-name">Panos Kokmotos</span>
       </a>
@@ -433,9 +436,9 @@
     </div>
   </div>
 <!-- /include:chat -->
-  <script src="/shared.js?v=20261208"></script>
-  <script src="script.min.js?v=20261208"></script>
-  <script>window.__lazyChat="/chat.min.js?v=20261208";</script>
-  <script src="/assets/page-object.js?v=20261208" defer></script>
+  <script src="/shared.js?v=20261209"></script>
+  <script src="script.min.js?v=20261209"></script>
+  <script>window.__lazyChat="/chat.min.js?v=20261209";</script>
+  <script src="/assets/page-object.js?v=20261209" defer></script>
 </body>
 </html>

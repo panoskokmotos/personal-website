@@ -82,3 +82,42 @@
     }).catch(function () {});
   };
 })();
+
+// ── Funnel events for PostHog (no-op until cookie consent loads PostHog) ──
+// chat_question: every question sent to the AI chat (length only, not the text).
+// offer_viewed: an offer card on /work scrolled into view (once per card per visit).
+// [data-track]: any element with data-track="event_name" fires that event on click.
+(function () {
+  function track(event, props) {
+    if (window.posthog && typeof window.posthog.capture === 'function') {
+      props = props || {};
+      props.page = location.pathname;
+      window.posthog.capture(event, props);
+    }
+  }
+  function chatAsked() {
+    var input = document.getElementById('chatInput');
+    var len = input ? input.value.trim().length : 0;
+    if (len) track('chat_question', { length: len });
+  }
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('#chatSend')) chatAsked();
+    var t = e.target.closest('[data-track]');
+    if (t) track(t.getAttribute('data-track'), { label: (t.getAttribute('data-track-label') || t.textContent || '').trim().slice(0, 60) });
+  }, true);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && e.target && e.target.id === 'chatInput') chatAsked();
+  }, true);
+  document.addEventListener('DOMContentLoaded', function () {
+    var cards = document.querySelectorAll('[data-offer]');
+    if (!cards.length || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        track('offer_viewed', { offer: en.target.getAttribute('data-offer') });
+        io.unobserve(en.target);
+      });
+    }, { threshold: 0.6 });
+    cards.forEach(function (c) { io.observe(c); });
+  });
+})();

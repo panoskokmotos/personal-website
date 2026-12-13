@@ -53,13 +53,13 @@
   <!-- DNS prefetch for external domains -->
   <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="stylesheet" href="style.min.css?v=20261208" />
+  <link rel="stylesheet" href="style.min.css?v=20261209" />
 <!-- include:theme -->
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" /></noscript>
-  <link rel="stylesheet" href="/assets/theme.css?v=20261208" />
-  <script src="/assets/theme.js?v=20261208" defer></script>
+  <link rel="stylesheet" href="/assets/theme.css?v=20261209" />
+  <script src="/assets/theme.js?v=20261209" defer></script>
 <!-- /include:theme -->
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="180x180" href="assets/favicon-180.png" />
@@ -104,7 +104,10 @@
     (function(){
       var b=document.getElementById('cookieBanner');
       if(!localStorage.getItem('cookie_consent')){
-        b.style.display='';
+        // Wait for the first scroll or tap (or 8s) so the notice never covers the hero on load.
+        var shown=false,show=function(){if(shown)return;shown=true;b.style.display='';['scroll','pointerdown','keydown'].forEach(function(ev){removeEventListener(ev,show)});};
+        ['scroll','pointerdown','keydown'].forEach(function(ev){addEventListener(ev,show,{passive:true,once:true})});
+        setTimeout(show,8000);
         document.getElementById('cookieAccept').onclick=function(){
           localStorage.setItem('cookie_consent','accepted');
           b.style.display='none';
@@ -139,7 +142,7 @@
   <header>
   <nav id="navbar" aria-label="Main">
     <div class="nav-inner">
-      <a href="/" class="nav-logo">
+      <a href="/" class="nav-logo" aria-label="pk. Panos Kokmotos, home">
         <span class="nav-mark" aria-hidden="true">pk<i>.</i></span>
         <span class="nav-logo-name">Panos Kokmotos</span>
       </a>
@@ -214,10 +217,22 @@
   <section class="wk-offers">
     <div class="container">
       <div class="wk-grid">
-        <article class="wk-card"><span class="wk-num">01</span><h2>AI operations setup</h2><p>I map the repeat work in your company, from sales follow-up and reporting to onboarding and invoicing, then build the agents and scheduled automations that take it over. A person approves anything that leaves the company.</p><p class="wk-meta">Usually two to four weeks</p></article>
-        <article class="wk-card"><span class="wk-num">02</span><h2>US go-to-market advising</h2><p>For European startups opening in the US. I launched Givelink in the San Francisco Bay Area in September 2025 and grew it to 104 live US nonprofits. I share what worked in outbound, onboarding and choosing who to sell to first.</p><p class="wk-meta">Advisory sessions</p></article>
-        <article class="wk-card"><span class="wk-num">03</span><h2>Talks and workshops</h2><p>AI-native operations, giving and social impact, and building a company between Greece and the US. I host Entrepreneurship Talks and speak at universities and startup events.</p><p class="wk-meta">In person or online</p></article>
+        <article class="wk-card" data-offer="ai_ops"><span class="wk-num">01</span><h2>AI operations setup</h2><p>I map the repeat work in your company, from sales follow-up and reporting to onboarding and invoicing, then build the agents and scheduled automations that take it over. A person approves anything that leaves the company.</p><p class="wk-meta">Usually two to four weeks</p></article>
+        <article class="wk-card" data-offer="us_gtm"><span class="wk-num">02</span><h2>US go-to-market advising</h2><p>For European startups opening in the US. I launched Givelink in the San Francisco Bay Area in September 2025 and grew it to 104 live US nonprofits. I share what worked in outbound, onboarding and choosing who to sell to first.</p><p class="wk-meta">Advisory sessions</p></article>
+        <article class="wk-card" data-offer="talks"><span class="wk-num">03</span><h2>Talks and workshops</h2><p>AI-native operations, giving and social impact, and building a company between Greece and the US. I host Entrepreneurship Talks and speak at universities and startup events.</p><p class="wk-meta">In person or online</p></article>
       </div>
+    </div>
+  </section>
+
+  <section class="wk-who" id="formats">
+    <div class="container">
+      <p class="section-eyebrow">How we can work together</p>
+      <ul class="wk-who-list">
+        <li data-offer="format_session"><strong>Working session</strong><span>One 90-minute call on a single problem, such as which US segment to sell to first or which operations work to automate first. You leave with a written plan.</span></li>
+        <li data-offer="format_sprint"><strong>Sprint</strong><span>Two to four weeks on one outcome: an automation running inside your company, or a first US outreach list with the emails written. A check-in every week.</span></li>
+        <li data-offer="format_advisor"><strong>Ongoing advisor</strong><span>A monthly call plus help over email or Slack while you build, for teams that want a second pair of eyes through a launch.</span></li>
+      </ul>
+      <p class="wk-lede" style="margin-top:18px">Scope and fee depend on the project. We agree on both after a first call.</p>
     </div>
   </section>
 
@@ -375,10 +390,10 @@
     </div>
   </div>
 <!-- /include:chat -->
-  <script src="/shared.js?v=20261208"></script>
-  <script src="script.min.js?v=20261208"></script>
-  <script>window.__lazyChat="/chat.min.js?v=20261208";</script>
-  <script src="/assets/page-object.js?v=20261208" defer></script>
+  <script src="/shared.js?v=20261209"></script>
+  <script src="script.min.js?v=20261209"></script>
+  <script>window.__lazyChat="/chat.min.js?v=20261209";</script>
+  <script src="/assets/page-object.js?v=20261209" defer></script>
   <script>
     // Testimonials: shown only when assets/quotes.json has entries [{"quote","name","role"}].
     fetch('/assets/quotes.json').then(r => r.ok ? r.json() : []).then(q => {
