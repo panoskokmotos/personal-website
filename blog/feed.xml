@@ -6,7 +6,47 @@
     <atom:link href="https://panoskokmotos.com/blog/feed.xml" rel="self" type="application/rss+xml" />
     <description>Essays by Panos Kokmotos, co-founder and COO of Givelink.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Donate Zcash to a US nonprofit and claim a deduction</title>
+      <link>https://panoskokmotos.com/blog/donate-zcash-us-tax-deduction</link>
+      <guid isPermaLink="true">https://panoskokmotos.com/blog/donate-zcash-us-tax-deduction</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <dc:creator>Panos Kokmotos</dc:creator>
+      <description>The rules for US donors, summarized from the ZecHub pages I wrote in October 2026.</description>
+    </item>
+    <item>
+      <title>How I made my name findable by Google and AI answers</title>
+      <link>https://panoskokmotos.com/blog/findable-by-google-and-ai-answers</link>
+      <guid isPermaLink="true">https://panoskokmotos.com/blog/findable-by-google-and-ai-answers</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <dc:creator>Panos Kokmotos</dc:creator>
+      <description>Five name searches, and my own site was in none of the top results. Here is what I changed.</description>
+    </item>
+    <item>
+      <title>Why my site's chatbot now runs on a free open-source model</title>
+      <link>https://panoskokmotos.com/blog/free-open-source-chatbot</link>
+      <guid isPermaLink="true">https://panoskokmotos.com/blog/free-open-source-chatbot</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <dc:creator>Panos Kokmotos</dc:creator>
+      <description>The credits ran out and the bot started saying sorry. Moving it took one small function.</description>
+    </item>
+    <item>
+      <title>How Givelink shows donors their gift arrived</title>
+      <link>https://panoskokmotos.com/blog/givelink-verified-in-kind-delivery</link>
+      <guid isPermaLink="true">https://panoskokmotos.com/blog/givelink-verified-in-kind-delivery</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <dc:creator>Panos Kokmotos</dc:creator>
+      <description>Donors buy the exact items a nonprofit needs and see a photo when they arrive.</description>
+    </item>
+    <item>
+      <title>Translating a crypto wiki into Greek</title>
+      <link>https://panoskokmotos.com/blog/translating-zechub-into-greek</link>
+      <guid isPermaLink="true">https://panoskokmotos.com/blog/translating-zechub-into-greek</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <dc:creator>Panos Kokmotos</dc:creator>
+      <description>Notes from reviewing the machine translation of the ZecHub wiki, October 2026.</description>
+    </item>
     <item>
       <title>How I run Givelink with AI agents</title>
       <link>https://panoskokmotos.com/ai-agents</link>
