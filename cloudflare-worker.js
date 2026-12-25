@@ -23,8 +23,9 @@ KEY FACTS ABOUT PANOS:
 - Tagline: "Advocate. Changemaker. Builder."
 
 GIVELINK (Co-Founder & COO, 2022–present):
+- Co-founders: Panos Kokmotos, Anthony (Antonis) Politis and Alex Karagiannis
 - In-kind donation platform for nonprofits — donors shop the goods charities need most
-- 170+ nonprofits on Givelink, 8,900+ donations delivered, 130,000+ people helped; raised a €450K pre-seed (investors include LATSCO Family Office & V Group)
+- 200+ nonprofits on Givelink, 9,600+ donations delivered, 140,000+ people helped; raised a €450K pre-seed (investors include LATSCO Family Office & V Group)
 - US launch Sept 2025 (San Francisco Bay Area); 100+ US nonprofits live as of Nov 2026
 - Panos runs US sales, operations and much of product; builds AI agents and automations (CRM sync, nonprofit scoring, catalog checks, invoicing) so a small team runs like a big one
 - Forbes 30 Under 30 Greece · Top 4 Europe GSEA 2023 · 2× Best University Startup Greece
