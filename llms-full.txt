@@ -2,9 +2,11 @@
 
 > Panos Kokmotos (Panagiotis Kokmotos, Greek: Πάνος Κοκμοτός) is a Greek entrepreneur and the co-founder and COO of Givelink, an in-kind donation platform where donors buy items from a nonprofit's own wishlist and see a delivery photo when the nonprofit sends one. He was named to Forbes 30 Under 30 Greece in 2024, is a World Economic Forum Global Shaper in San Francisco, and splits his time between Athens and San Francisco.
 
+He writes about the future of philanthropy in the age of AI and AGI: who gets the basics, who gets a say, who is needed.
+
 Key facts, each stated on this site:
 
-- Role: Co-Founder & COO of Givelink (co-founded July 2022, Athens). Runs US sales, onboarding and operations.
+- Role: Co-Founder & COO of Givelink (co-founded July 2022, Patras). Runs US sales, onboarding and operations.
 - Givelink: in-kind donation platform with step-by-step delivery tracking and delivery photos from nonprofits. Live in Greece and, since September 2025, in the US (Bay Area). 9,600+ donations and 107,000+ products donated, 140,000+ people helped. €450K pre-seed including LATSCO Family Office and V Group.
 - Recognition: Forbes 30 Under 30 Greece 2024; WEF Global Shaper, San Francisco Hub; Top 4 in Europe, Global Student Entrepreneur Awards 2023; John & Mary Pappajohn Business Plan Competition winner 2024-25; Executive Board, Social Impact SF.
 - Education: M.Eng Mechanical Engineering, University of Patras (top 3% of class); Erasmus at UPC Barcelona.
@@ -24,6 +26,7 @@ Key facts, each stated on this site:
 
 ## Writing
 
+- [The future of philanthropy in the age of AI](https://panoskokmotos.com/philanthropy-and-ai): his position in three questions, with sources
 - [Writing](https://panoskokmotos.com/blog/): essays on this site ([RSS](https://panoskokmotos.com/blog/feed.xml))
 - [How I run Givelink with AI agents](https://panoskokmotos.com/ai-agents): 9 automations, the approval rule, three habits (November 2026)
 - [Things I believe](https://panoskokmotos.com/beliefs)
@@ -62,6 +65,10 @@ Panos Kokmotos (Panagiotis Kokmotos) is a Greek entrepreneur and the co-founder 
 ### What is Givelink and how does it work?
 
 Givelink is an in-kind donation platform that lets donors shop the specific goods nonprofits need most — from food to hygiene products — with step-by-step delivery tracking, delivery photos from nonprofits, and real impact stories. Instead of cash donations, you give exactly what's needed, eliminating waste and ensuring 100% impact traceability.
+
+### What does Panos Kokmotos think about AI and philanthropy?
+
+Panos argues that AI and AGI can solve problems end to end, and that the future of philanthropy is making sure everyone gets the basics, has a say and is still needed. He sets out the case, with sources, on the page The future of philanthropy in the age of AI.
 
 ### Who founded Givelink?
 
