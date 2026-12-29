@@ -306,5 +306,12 @@
     "snippet": "Essays by Panos Kokmotos on in-kind giving, running a small team with AI agents, and open source.",
     "url": "/blog/",
     "category": "Writing"
+  },
+  {
+    "id": "worth-keeping",
+    "title": "Worth keeping",
+    "snippet": "A short list of ideas, studies, books and people Panos Kokmotos keeps coming back to, with one line on why each is worth your time.",
+    "url": "/worth-keeping",
+    "category": "Writing"
   }
 ]
