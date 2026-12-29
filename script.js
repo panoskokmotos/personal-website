@@ -71,6 +71,12 @@ document.addEventListener('click', (e) => {
 });
 navMobile.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
 
+// ── Scroll-triggered fade-in ──
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.1, rootMargin: '0px 0px -8% 0px' });
+document.querySelectorAll('[data-animate], .timeline-item, .edu-card, .award-card, .project-card, .book-card, .milestone, .press-card').forEach(el => observer.observe(el));
+
 // ── Animated counters ──
 function animateCounter(el) {
   const target = +el.dataset.target;
@@ -97,6 +103,15 @@ document.querySelectorAll('.impact-num').forEach(el => counterObserver.observe(e
 
 // ── Theme: dark mode locked ──
 document.documentElement.setAttribute('data-theme', 'light'); // bright 'Aegean day' theme (Nov 2026)
+
+// ── Scroll progress bar ──
+const progressBar = document.getElementById('progress-bar');
+window.addEventListener('scroll', () => {
+  const scrollTop = window.scrollY;
+  const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+  progressBar.style.width = pct + '%';
+}, { passive: true });
 
 // ── Confetti on first visit (retired Nov 2026: calmer reveals in assets/theme.js instead) ──
 (function () {

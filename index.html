@@ -65,17 +65,22 @@
   <meta name="geo.position" content="37.7749;-122.4194" />
   <meta name="ICBM" content="37.7749, -122.4194" />
   <!-- DNS prefetch for external domains -->
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
   <link rel="dns-prefetch" href="https://books.google.com" />
   <link rel="dns-prefetch" href="https://www.youtube.com" />
   <link rel="dns-prefetch" href="https://open.spotify.com" />
   <link rel="dns-prefetch" href="https://esm.sh" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://formspree.io" />
-  <link rel="stylesheet" href="style.min.css?v=20261231" />
+  <link rel="stylesheet" href="style.min.css?v=20261232" />
 <!-- include:theme -->
-  <link rel="preload" href="/assets/fonts/commissioner-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/theme.css?v=20261231" />
-  <script src="/assets/theme.js?v=20261231" defer></script>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" /></noscript>
+  <link rel="stylesheet" href="/assets/theme.css?v=20261232" />
+  <script src="/assets/theme.js?v=20261232" defer></script>
 <!-- /include:theme -->
+  <link rel="stylesheet" href="assets/island.css?v=20261232" />
   <link rel="shortcut icon" href="/favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="180x180" href="/assets/favicon-180.png" />
@@ -460,31 +465,43 @@
   </script>
 <!-- /include:cookie-banner -->
 
-<a href="#main" class="skip-to-content">Skip to content</a>
+  <!-- Page Loader -->
+  <div id="page-loader" aria-hidden="true">
+    <div class="loader-inner">
+      <img src="/assets/pk-coin.webp" width="88" height="88" alt="" style="display:block;width:88px;height:88px" />
+    </div>
+    <p class="loader-tagline">panoskokmotos.com</p>
+  </div>
 
-<!-- ── Navbar ── -->
+  <a href="#island" class="skip-to-content">Skip to content</a>
+
+  <!-- Progress Bar -->
+  <div id="progress-bar"></div>
+
+  <!-- ── Navbar ── -->
   <header>
   <nav id="navbar" aria-label="Main">
     <div class="nav-inner">
-      <a href="/" class="nav-logo" aria-label="Panos Kokmotos, home">
+      <a href="#island" class="nav-logo" aria-label="pk. Panos Kokmotos, home">
+        <span class="nav-mark" aria-hidden="true">pk<i>.</i></span>
         <span class="nav-logo-name">Panos Kokmotos</span>
       </a>
       <ul class="nav-links">
-        <li><a href="/blog/" class="nav-link">Writing</a></li>
-        <li><a href="/worth-keeping" class="nav-link">Worth keeping</a></li>
         <li><a href="/about" class="nav-link">About</a></li>
         <li><a href="/work" class="nav-link">Work with me</a></li>
+        <li><a href="/press" class="nav-link">Press</a></li>
         <li class="nav-more"><button type="button" class="nav-more-btn" aria-expanded="false" aria-haspopup="true">More <span aria-hidden="true">▾</span></button>
           <ul class="nav-more-menu">
             <li><a href="/now">Now</a></li>
-            <li><a href="/beliefs">Beliefs</a></li>
+            <li><a href="/worth-keeping">Worth keeping</a></li>
             <li><a href="/books">Books</a></li>
             <li><a href="/watch">Watch</a></li>
-            <li><a href="/press">Press</a></li>
+            <li><a href="/beliefs">Beliefs</a></li>
             <li><a href="https://tools.panoskokmotos.com/compass/#/">AI Tools</a></li>
           </ul>
         </li>
-        <li><a href="/goal" class="nav-cta">Let's talk</a></li>
+
+        <li><a href="/goal" class="nav-cta">Let's Talk →</a></li>
       </ul>
       <div class="nav-controls">
         <button class="nav-search-btn" id="navSearchBtn" aria-label="Search site" title="Search (⌘K)">
@@ -504,176 +521,664 @@
           </button>
         </div>
         <ul class="nav-mobile-links">
-          <li><a href="/blog/">Writing</a></li>
-          <li><a href="/worth-keeping">Worth keeping</a></li>
           <li><a href="/about">About</a></li>
           <li><a href="/work">Work with me</a></li>
+          <li><a href="/press">Press</a></li>
+          <li><a href="/watch">Watch</a></li>
+          <li><a href="/worth-keeping">Worth keeping</a></li>
+          <li><a href="/books">Books</a></li>
           <li><a href="/now">Now</a></li>
           <li><a href="/beliefs">Beliefs</a></li>
-          <li><a href="/books">Books</a></li>
-          <li><a href="/watch">Watch</a></li>
-          <li><a href="/press">Press</a></li>
           <li><a href="https://tools.panoskokmotos.com/compass/#/">AI Tools</a></li>
-          <li><a href="/goal">Let's talk</a></li>
+          <li><a href="/goal">Let's Talk</a></li>
         </ul>
         <div class="nav-mobile-socials">
-          <a href="https://www.linkedin.com/in/panoskokmotos/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
-          <a href="https://x.com/panoskokmotoss" target="_blank" rel="noopener" aria-label="X / Twitter"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
-          <a href="https://www.instagram.com/p.kokmotos/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5z"/><path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4z"/><circle cx="17.25" cy="6.75" r="1.2"/></svg></a>
+          <a href="https://www.linkedin.com/in/panoskokmotos/" target="_blank" rel="noopener me" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+          <a href="https://x.com/panoskokmotoss" target="_blank" rel="noopener me" aria-label="X / Twitter" title="Twitter / X"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="https://www.instagram.com/p.kokmotos/" target="_blank" rel="noopener me" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5z"/><path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4z"/><circle cx="17.25" cy="6.75" r="1.2"/></svg></a>
+          <a href="https://github.com/panoskokmotos" target="_blank" rel="noopener me" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg></a>
+          <a href="mailto:panagiotis.kokmotoss@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M4 4h16v16H4z"/><path d="m4 7 8 6 8-6"/></svg></a>
         </div>
+        <a href="/goal" class="nav-mobile-cta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Let's Talk
+        </a>
       </div>
     </div>
   </nav>
   </header>
 
-  <main id="main" role="main">
+  <main role="main">
 
-  <section class="home-hero">
-    <div class="container">
-      <div>
-        <h1><span class="home-name"><img src="/assets/panos-160.webp" alt="" width="60" height="60" /><span>Panos Kokmotos<small>Co-founder and COO, Givelink</small></span></span>
-          <span class="home-line home-line-soft">AI will do the work.</span>
-          <span class="home-line">Who will <span class="drawn">need you?<svg viewBox="0 0 200 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 7.500C48 2.500 118 1.500 198 4.500"/></svg></span></span></h1>
-        <p class="home-lede">AI can solve problems end to end. I work on what philanthropy is for after that: <a href="/philanthropy-and-ai">who gets the basics, who gets a say, who is needed</a>. I'm co-founder and COO of <a href="https://givelink.app/en" target="_blank" rel="noopener">Givelink</a>, between Athens and San Francisco.</p>
-        <div class="home-actions"><a class="btn btn-primary" href="/philanthropy-and-ai">Read what I think</a><a class="btn btn-secondary" href="#contact">Write to me</a></div>
+  <!-- ── Island tour (3D, built in Blender; assets/island.js) ── -->
+  <section id="island" class="isl" aria-label="My story as an island">
+    <div class="isl-layout">
+      <div class="isl-stage">
+        <canvas class="isl-canvas" aria-hidden="true"></canvas>
+        <div class="isl-pins"></div>
+        <span class="isl-hint">Drag to look around · tap a landmark</span>
       </div>
-      <div class="dusk" role="img" aria-label="A phone screen on a Monday in 2036. AI did your work. Your bills are paid. Grandma: Can you come? I need you.">
-        <p class="dusk-date">Monday<b>2036</b></p>
-        <ul class="notices">
-          <li>AI did your work.</li>
-          <li>Your bills are paid.</li>
-          <li><small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C5 15.4 2 11.9 2 8.1 2 5.2 4.2 3 7 3c2 0 3.8 1 5 2.9C13.200 4 15 3 17 3c2.800 0 5 2.200 5 5.100 0 3.800-3 7.300-10 12.900z"/></svg>Grandma</small>Can you come? I need you.</li>
-        </ul>
+      <div class="isl-story">
+        <div class="isl-ch isl-hero" data-lm="overview">
+          <p class="hero-kicker">Athens · San Francisco · <a href="/el" lang="el" style="color:inherit">Ελληνικά</a></p>
+          <h1 class="hero-title">Panos <em>Kokmotos</em></h1>
+          <p class="hero-lede">AI can solve problems end to end. I work on what philanthropy is for after that: <a href="/philanthropy-and-ai">who gets the basics, who gets a say, who is needed</a>. I'm co-founder and COO of <a href="https://givelink.app/en" target="_blank" rel="noopener">Givelink</a>, between Athens and San Francisco.</p>
+          <p class="hero-creds">Panos Kokmotos is the co-founder and COO of Givelink, an in-kind donation platform for nonprofits. He was named to Forbes 30 Under 30 Greece, is a WEF Global Shaper in San Francisco and co-founded the Entrepreneurship Talks podcast.</p>
+
+          <div class="hc" id="heroChat">
+            <div class="hc-thread" aria-live="polite"></div>
+            <form class="hc-composer" autocomplete="off">
+              <label for="hcInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Ask AI Panos a question</label>
+              <textarea id="hcInput" class="hc-input" rows="1" placeholder="Ask me anything: Givelink, my story, working together…"></textarea>
+              <div class="hc-bar">
+                <span class="hc-note">An AI version of me. It can get things wrong.</span>
+                <span class="hc-actions">
+                  <button type="button" class="hc-reset">New chat</button>
+                  <button type="submit" class="hc-send" aria-label="Send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg></button>
+                </span>
+              </div>
+            </form>
+            <div class="hc-chips"><button type="button">What is Givelink?</button><button type="button">How can my nonprofit join?</button><button type="button">What are you building with AI?</button><button type="button">How do we work together?</button></div>
+          </div>
+
+          <div class="hero-row">
+            <a href="/work" class="btn btn-primary">Work with me</a>
+            <a href="/goal" class="btn btn-secondary">Let's talk</a>
+            <div class="hero-socials">
+        <a href="https://www.linkedin.com/in/panoskokmotos/" target="_blank" rel="noopener me" title="LinkedIn" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://x.com/panoskokmotoss" target="_blank" rel="noopener me" title="Twitter / X" aria-label="Twitter / X">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://github.com/panoskokmotos" target="_blank" rel="noopener me" title="GitHub" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+        </a>
+        <a href="mailto:panagiotis.kokmotoss@gmail.com" title="Email" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/p.kokmotos/" target="_blank" rel="me noopener" title="Instagram" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5z"/><path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4z"/><circle cx="17.25" cy="6.75" r="1.2"/></svg>
+        </a>
+      </div>
+          </div>
+        </div>
+
+        <article class="isl-ch" id="isl-education" data-lm="education">
+          <span class="isl-eyebrow">2019 · Patras</span>
+          <h2>Where it started</h2>
+          <p class="isl-role">M.Eng Mechanical Engineering, University of Patras</p>
+          <ul>
+            <li>Finished school first in my class, with national finals in maths and astronomy.</li>
+            <li>Top 3% of my engineering class, plus an Erasmus year of technology management at UPC Barcelona.</li>
+            <li>In my first university year, during COVID, I decided grades weren't enough. I had to build something.</li>
+          </ul>
+          <a class="isl-more" href="/about">The full story →</a>
+        </article>
+
+        <article class="isl-ch" id="isl-podcast" data-lm="podcast">
+          <span class="isl-eyebrow">2020</span>
+          <h2>Entrepreneurship Talks</h2>
+          <p class="isl-role">Co-Founder &amp; Host</p>
+          <ul>
+            <li>Started a podcast to learn from Greece's founders. It grew to 60+ episodes and 500,000+ views.</li>
+            <li>Built a team of 20+ volunteers along the way.</li>
+          </ul>
+          <a class="isl-more" href="/podcast">The podcast →</a>
+        </article>
+
+        <article class="isl-ch" id="isl-early" data-lm="overview">
+          <span class="isl-eyebrow">2021 to 2023</span>
+          <h2>Early roles</h2>
+          <ul>
+            <li>European Startup Universe: led 9 people in 6 countries and onboarded 1,500+ founders.</li>
+            <li>Atlas Analytics: B2B sales across Greece, Cyprus and the UK.</li>
+            <li>DNV: R&amp;D on decarbonization and machinery projects.</li>
+          </ul>
+          <a class="isl-more" href="/about#experience">Experience →</a>
+        </article>
+
+        <article class="isl-ch" id="isl-givelink" data-lm="givelink">
+          <span class="isl-eyebrow">2022 · Patras</span>
+          <h2>Givelink</h2>
+          <p class="isl-role">Co-Founder &amp; COO</p>
+          <ul>
+            <li>Donors buy items from a nonprofit's own wishlist and see a delivery photo when the nonprofit sends one. The van on the island makes that trip.</li>
+            <li>9,600+ donations and 107,000+ products donated, helping 140,000+ people.</li>
+            <li>Raised a €450K pre-seed, including LATSCO Family Office and V Group.</li>
+          </ul>
+          <a class="isl-more" href="/about#projects">Companies I've built →</a>
+        </article>
+
+        <article class="isl-ch" id="isl-recognition" data-lm="recognition">
+          <span class="isl-eyebrow">2023 to 2025</span>
+          <h2>Recognition</h2>
+          <ul>
+            <li>Top 4 in Europe at the Global Student Entrepreneur Awards 2023; Best University Startup in Greece twice.</li>
+            <li>Forbes 30 Under 30 Greece; winners of the John &amp; Mary Pappajohn Competition 2024-25.</li>
+          </ul>
+          <a class="isl-more" href="/press">All 19 awards →</a>
+        </article>
+
+        <article class="isl-ch" id="isl-sf" data-lm="sf">
+          <span class="isl-eyebrow">2025 · San Francisco</span>
+          <h2>San Francisco</h2>
+          <p class="isl-role">Taking Givelink to the US</p>
+          <ul>
+            <li>Launched in the Bay Area in September 2025. The bridge joins the two islands: Athens to San Francisco.</li>
+            <li><span class="isl-count-us">104</span> US nonprofits are live today, one lantern each on this island.</li>
+            <li>Global Shaper, World Economic Forum, SF hub; Executive Board, Social Impact SF.</li>
+          </ul>
+          <a class="isl-more" href="/about#journey">Key milestones →</a>
+        </article>
+
+        <article class="isl-ch" id="isl-aiops" data-lm="aiops">
+          <span class="isl-eyebrow">2026</span>
+          <h2>An AI-native company</h2>
+          <p class="isl-role">AI agents run the repeat work</p>
+          <ul>
+            <li>Agents spot nonprofits facing an urgent need and draft the outreach. I approve before anything is sent.</li>
+            <li>Scheduled automations sync the CRM, score every nonprofit, check catalog prices and close invoices.</li>
+            <li>A daily revenue view against break-even, so a team of a few people grows like a bigger one.</li>
+          </ul>
+          <a class="isl-more" href="/about#ai-lab">Dev work &amp; AI →</a>
+        </article>
+
+        <article class="isl-ch" id="isl-oss" data-lm="oss">
+          <span class="isl-eyebrow">2025 to now</span>
+          <h2>Open source</h2>
+          <p class="isl-role">ZecHub (Zcash wiki) · Humanitarian OpenStreetMap Team</p>
+          <ul>
+            <li>Greek language lead for zechub.wiki, from the glossary review that put the Greek site live.</li>
+            <li>Merged guides on private donations for US nonprofits; contributor to HOT's mapping tools.</li>
+          </ul>
+          <a class="isl-more" href="https://github.com/panoskokmotos" target="_blank" rel="noopener">GitHub →</a>
+        </article>
+
+        <div class="isl-ch" data-lm="overview"></div>
+      </div>
+    </div>
+  <script>/* Phones: hero text above the 3D stage, done before first paint so nothing jumps. */(function(){if(!matchMedia('(max-width: 860px)').matches)return;var s=document.getElementById('island'),h=s&&s.querySelector('.isl-hero'),l=s&&s.querySelector('.isl-layout');if(h&&l){h.classList.add('isl-hero-top');s.insertBefore(h,l);}})();</script>
+  </section>
+
+
+
+  <!-- ── Impact Bar ── -->
+  <div class="impact-bar" id="impact">
+    <div class="impact-bar-inner">
+      <div class="impact-center-hero">
+        <p class="impact-eyebrow">In numbers</p>
+        <span class="impact-num impact-num-big" data-target="19" data-suffix="">0</span>
+        <span class="impact-label-big">Awards and recognitions, including Forbes 30 Under 30 Greece</span>
+      </div>
+      <div class="impact-stats-row">
+        <div class="impact-stat"><span class="impact-num" data-target="500" data-suffix="K+">0</span><span class="impact-label">Podcast views</span></div>
+        <div class="impact-stat"><span class="impact-num" data-target="130" data-suffix="K+" data-stat="peopleK">0</span><span class="impact-label">People reached through Givelink</span></div>
+        <div class="impact-stat"><span class="impact-static">1,500+</span><span class="impact-label">Founders onboarded at European Startup Universe</span></div>
+        <div class="impact-stat"><span class="impact-num" data-target="60" data-suffix="+">0</span><span class="impact-label">Episodes hosted</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Featured In ── -->
+  <div class="featured-bar">
+    <p class="featured-label">Featured in</p>
+    <div class="logos-strip-wrap">
+      <div class="logos-track">
+        <div class="logos-strip">
+          <div class="logo-item">
+            <img src="logos/forbes.svg" alt="Forbes" class="logo-img logo-img-forbes" width="90" height="28" loading="lazy" />
+            <span class="logo-sub">30 Under 30</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <img src="logos/wef.svg" alt="World Economic Forum" class="logo-img logo-img-wef" width="90" height="36" loading="lazy" />
+            <span class="logo-sub">Global Shaper</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <img src="logos/dragons-den.svg" alt="Dragons' Den Greece" class="logo-img logo-img-dragons" width="90" height="40" loading="lazy" />
+            <span class="logo-sub">Greece</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <img src="logos/mit.svg" alt="MIT" class="logo-img logo-img-mit" width="70" height="32" loading="lazy" />
+            <span class="logo-sub">Startup Smart</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <img src="logos/athens-voice.svg" alt="Athens Voice" class="logo-img logo-img-athens" width="90" height="36" loading="lazy" />
+            <span class="logo-sub">Press Feature</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <img src="logos/eo.svg" alt="Entrepreneurs' Organization" class="logo-img" width="72" height="48" loading="lazy" />
+            <span class="logo-sub">GSEA Top 16</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <img src="logos/junior-achievement.svg" alt="Junior Achievement" class="logo-img" width="110" height="38" loading="lazy" />
+            <span class="logo-sub">National 1st Place</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <svg viewBox="0 0 40 22" fill="currentColor" class="logo-svg logo-wsa" role="img" aria-label="World Summit Awards — Young Innovators Top 15"><text x="0" y="15" font-size="12" font-weight="800" font-family="Arial, sans-serif">WSA</text></svg>
+            <span class="logo-sub">Young Innovators</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <svg viewBox="0 0 90 22" fill="currentColor" class="logo-svg logo-harvard" role="img" aria-label="Speaker, Harvard Business School Alumni Network, Athens"><text x="0" y="15" font-size="11" font-weight="900" letter-spacing="0.5" font-family="Georgia, serif">HARVARD</text></svg>
+            <span class="logo-sub">Speaker, HBS Alumni</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <svg viewBox="0 0 80 22" fill="currentColor" class="logo-svg logo-medc" role="img" aria-label="Mediterranean College Award"><text x="0" y="15" font-size="9" font-weight="800" letter-spacing="0.3" font-family="Arial, sans-serif">MED COLLEGE</text></svg>
+            <span class="logo-sub">Award</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <img src="logos/elevate-greece.svg" alt="Elevate Greece — National Startup Point" class="logo-img" width="110" height="44" loading="lazy" />
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <svg viewBox="0 0 60 22" fill="currentColor" class="logo-svg logo-eucom" role="img" aria-label="European Commission"><text x="0" y="15" font-size="9" font-weight="800" letter-spacing="0.2" font-family="Arial, sans-serif">EU COMMISSION</text></svg>
+            <span class="logo-sub">Brussels</span>
+          </div>
+        </div>
+        <div class="logos-strip" aria-hidden="true">
+          <div class="logo-item">
+            <img src="logos/forbes.svg" alt="" class="logo-img logo-img-forbes" width="90" height="28" loading="lazy" />
+            <span class="logo-sub">30 Under 30</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <img src="logos/wef.svg" alt="" class="logo-img logo-img-wef" width="90" height="36" loading="lazy" />
+            <span class="logo-sub">Global Shaper</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <img src="logos/dragons-den.svg" alt="" class="logo-img logo-img-dragons" width="90" height="40" loading="lazy" />
+            <span class="logo-sub">Greece</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <img src="logos/mit.svg" alt="" class="logo-img logo-img-mit" width="70" height="32" loading="lazy" />
+            <span class="logo-sub">Startup Smart</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <img src="logos/athens-voice.svg" alt="" class="logo-img logo-img-athens" width="90" height="36" loading="lazy" />
+            <span class="logo-sub">Press Feature</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <img src="logos/eo.svg" alt="" class="logo-img" width="72" height="48" loading="lazy" aria-hidden="true" />
+            <span class="logo-sub">GSEA Top 16</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <img src="logos/junior-achievement.svg" alt="" class="logo-img" width="110" height="38" loading="lazy" aria-hidden="true" />
+            <span class="logo-sub">National 1st Place</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <svg viewBox="0 0 40 22" fill="currentColor" class="logo-svg logo-wsa" aria-hidden="true"><text x="0" y="15" font-size="12" font-weight="800" font-family="Arial, sans-serif">WSA</text></svg>
+            <span class="logo-sub">Young Innovators</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <svg viewBox="0 0 90 22" fill="currentColor" class="logo-svg logo-harvard" aria-hidden="true"><text x="0" y="15" font-size="11" font-weight="900" letter-spacing="0.5" font-family="Georgia, serif">HARVARD</text></svg>
+            <span class="logo-sub">Speaker, HBS Alumni</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <svg viewBox="0 0 80 22" fill="currentColor" class="logo-svg logo-medc" aria-hidden="true"><text x="0" y="15" font-size="9" font-weight="800" letter-spacing="0.3" font-family="Arial, sans-serif">MED COLLEGE</text></svg>
+            <span class="logo-sub">Award</span>
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <img src="logos/elevate-greece.svg" alt="" class="logo-img" width="110" height="44" loading="lazy" aria-hidden="true" />
+          </div>
+          <div class="logo-divider"></div>
+          <div class="logo-item">
+            <svg viewBox="0 0 60 22" fill="currentColor" class="logo-svg logo-eucom" aria-hidden="true"><text x="0" y="15" font-size="9" font-weight="800" letter-spacing="0.2" font-family="Arial, sans-serif">EU COMMISSION</text></svg>
+            <span class="logo-sub">Brussels</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- ── Nonprofits on Givelink (logos from the public Givelink feed, top by donations) ── -->
+  <section class="wk-logos np-home">
+    <div class="container">
+      <p class="section-eyebrow">Nonprofits on Givelink</p>
+      <h2 class="section-heading">Nonprofits donors support through Givelink</h2>
+      <div class="np-logos"><ul class="np-track"><li data-name="Helping Mamas Atlanta"><img src="/assets/logos/helping-mamas-atlanta.jpg" alt="Helping Mamas Atlanta" width="104" height="104" loading="lazy" /></li><li data-name="Navajo Evangelical Lutheran Mission"><img src="/assets/logos/nelm.jpg" alt="Navajo Evangelical Lutheran Mission" width="104" height="104" loading="lazy" /></li><li data-name="St Vincent de Paul of Alameda County"><img src="/assets/logos/st-vincent-de-paul.jpg" alt="St Vincent de Paul of Alameda County" width="104" height="104" loading="lazy" /></li><li data-name="Family Giving Tree"><img src="/assets/logos/family-giving-tree.jpg" alt="Family Giving Tree" width="104" height="104" loading="lazy" /></li><li data-name="Ukandu"><img src="/assets/logos/ukandu.jpg" alt="Ukandu" width="104" height="104" loading="lazy" /></li><li data-name="Swords to Plowshares"><img src="/assets/logos/swords-to-plowshares.jpg" alt="Swords to Plowshares" width="104" height="104" loading="lazy" /></li><li data-name="Kesem Berkeley"><img src="/assets/logos/kesem-berkeley.jpg" alt="Kesem Berkeley" width="104" height="104" loading="lazy" /></li><li data-name="Passion for Pitties"><img src="/assets/logos/passion-for-pitties.jpg" alt="Passion for Pitties" width="104" height="104" loading="lazy" /></li><li data-name="Maui Humane Society"><img src="/assets/logos/maui-humane-society.jpg" alt="Maui Humane Society" width="104" height="104" loading="lazy" /></li><li data-name="Inland Valley Humane Society &amp; SPCA"><img src="/assets/logos/inland-valley-humane-society.jpg" alt="Inland Valley Humane Society &amp; SPCA" width="104" height="104" loading="lazy" /></li><li data-name="Volunteers of America - Greater New York"><img src="/assets/logos/volunteers-of-america-ny.jpg" alt="Volunteers of America - Greater New York" width="104" height="104" loading="lazy" /></li><li data-name="Safe Alternatives to Violent Environments"><img src="/assets/logos/save.jpg" alt="Safe Alternatives to Violent Environments" width="104" height="104" loading="lazy" /></li><li data-name="Humanity Greece"><img src="/assets/logos/humanity-greece.jpg" alt="Humanity Greece" width="104" height="104" loading="lazy" /></li><li data-name="Genesis Hellas"><img src="/assets/logos/genesis.jpg" alt="Genesis Hellas" width="104" height="104" loading="lazy" /></li><li data-name="Φροντίζω"><img src="/assets/logos/frontizo.jpg" alt="Φροντίζω" width="104" height="104" loading="lazy" /></li><li data-name="Co2gether"><img src="/assets/logos/co2gether.jpg" alt="Co2gether" width="104" height="104" loading="lazy" /></li><li data-name="ANIMA-Σύλλογος Προστασίας και Περίθαλψης Άγριας Ζωής"><img src="/assets/logos/anima.jpg" alt="ANIMA-Σύλλογος Προστασίας και Περίθαλψης Άγριας Ζωής" width="104" height="104" loading="lazy" /></li><li data-name="Η Αγκαλιά"><img src="/assets/logos/agkalia.jpg" alt="Η Αγκαλιά" width="104" height="104" loading="lazy" /></li><li aria-hidden="true" data-name="Helping Mamas Atlanta"><img src="/assets/logos/helping-mamas-atlanta.jpg" alt="Helping Mamas Atlanta" width="104" height="104" loading="lazy" /></li><li aria-hidden="true" data-name="Navajo Evangelical Lutheran Mission"><img src="/assets/logos/nelm.jpg" alt="Navajo Evangelical Lutheran Mission" width="104" height="104" loading="lazy" /></li><li aria-hidden="true" data-name="St Vincent de Paul of Alameda County"><img src="/assets/logos/st-vincent-de-paul.jpg" alt="St Vincent de Paul of Alameda County" width="104" height="104" loading="lazy" /></li><li aria-hidden="true" data-name="Family Giving Tree"><img src="/assets/logos/family-giving-tree.jpg" alt="Family Giving Tree" width="104" height="104" loading="lazy" /></li><li aria-hidden="true" data-name="Ukandu"><img src="/assets/logos/ukandu.jpg" alt="Ukandu" width="104" height="104" loading="lazy" /></li><li aria-hidden="true" data-name="Swords to Plowshares"><img src="/assets/logos/swords-to-plowshares.jpg" alt="Swords to Plowshares" width="104" height="104" loading="lazy" /></li><li aria-hidden="true" data-name="Kesem Berkeley"><img src="/assets/logos/kesem-berkeley.jpg" alt="Kesem Berkeley" width="104" height="104" loading="lazy" /></li><li aria-hidden="true" data-name="Passion for Pitties"><img src="/assets/logos/passion-for-pitties.jpg" alt="Passion for Pitties" width="104" height="104" loading="lazy" /></li><li aria-hidden="true" data-name="Maui Humane Society"><img src="/assets/logos/maui-humane-society.jpg" alt="Maui Humane Society" width="104" height="104" loading="lazy" /></li><li aria-hidden="true" data-name="Inland Valley Humane Society &amp; SPCA"><img src="/assets/logos/inland-valley-humane-society.jpg" alt="Inland Valley Humane Society &amp; SPCA" width="104" height="104" loading="lazy" /></li><li aria-hidden="true" data-name="Volunteers of America - Greater New York"><img src="/assets/logos/volunteers-of-america-ny.jpg" alt="Volunteers of America - Greater New York" width="104" height="104" loading="lazy" /></li><li aria-hidden="true" data-name="Safe Alternatives to Violent Environments"><img src="/assets/logos/save.jpg" alt="Safe Alternatives to Violent Environments" width="104" height="104" loading="lazy" /></li><li aria-hidden="true" data-name="Humanity Greece"><img src="/assets/logos/humanity-greece.jpg" alt="Humanity Greece" width="104" height="104" loading="lazy" /></li><li aria-hidden="true" data-name="Genesis Hellas"><img src="/assets/logos/genesis.jpg" alt="Genesis Hellas" width="104" height="104" loading="lazy" /></li><li aria-hidden="true" data-name="Φροντίζω"><img src="/assets/logos/frontizo.jpg" alt="Φροντίζω" width="104" height="104" loading="lazy" /></li><li aria-hidden="true" data-name="Co2gether"><img src="/assets/logos/co2gether.jpg" alt="Co2gether" width="104" height="104" loading="lazy" /></li><li aria-hidden="true" data-name="ANIMA-Σύλλογος Προστασίας και Περίθαλψης Άγριας Ζωής"><img src="/assets/logos/anima.jpg" alt="ANIMA-Σύλλογος Προστασίας και Περίθαλψης Άγριας Ζωής" width="104" height="104" loading="lazy" /></li><li aria-hidden="true" data-name="Η Αγκαλιά"><img src="/assets/logos/agkalia.jpg" alt="Η Αγκαλιά" width="104" height="104" loading="lazy" /></li></ul></div>
+      <p class="np-more"><a href="https://givelink.app/en" target="_blank" rel="noopener">See every nonprofit on Givelink →</a></p>
+    </div>
+  </section>
+
+  <!-- ── Book: The Useful Life (shows once data-book-url is set) ── -->
+  <section class="book-sec" id="book" data-book-url="" hidden>
+    <div class="container book-grid">
+      <div class="page-3d" data-3d="books" aria-hidden="true" style="width:260px;height:220px;max-width:100%"></div>
+      <div>
+        <p class="section-eyebrow">My book</p>
+        <h2 class="section-heading">The Useful Life</h2>
+        <p class="book-sub">A field guide to leverage, wisdom and purpose in the age of AI. On Kindle and in paperback.</p>
+        <a class="btn btn-primary book-link" href="#" target="_blank" rel="noopener">Get the book</a>
       </div>
     </div>
   </section>
 
+  <!-- ── Now ── -->
+  <section id="now" class="now-section">
+    <div class="container">
+      <div class="now-header">
+        <div>
+          <p class="section-eyebrow">Right Now</p>
+          <h2 class="section-heading">What I'm working on <em>today</em></h2>
+        </div>
+        <p class="now-updated">Updated December 2026</p>
+      </div>
+      <div class="now-grid">
+        <div class="now-card" data-animate>
+          <div class="now-card-top">
+            <span class="now-tag">Startup</span>
+            <div class="now-icon">🚀</div>
+          </div>
+          <div class="now-body">
+            <h3 class="now-card-title">Growing Givelink in the US</h3>
+            <ul class="now-bullets">
+              <li>150+ US nonprofits live since the September 2025 launch</li>
+              <li>I run US sales, onboarding and operations</li>
+            </ul>
+            <a href="https://givelink.app/en" target="_blank" rel="noopener" class="now-link">Visit Givelink →</a>
+          </div>
+        </div>
+        <div class="now-card" data-animate>
+          <div class="now-card-top">
+            <span class="now-tag">Media</span>
+            <div class="now-icon">🎙️</div>
+          </div>
+          <div class="now-body">
+            <h3 class="now-card-title">Entrepreneurship Talks</h3>
+            <ul class="now-bullets">
+              <li>60+ episodes · 500K+ views</li>
+              <li>5+ live events · 10+ community partners</li>
+              <li>$100K+ grant secured · 20+ volunteers</li>
+              <li>Strategic leadership &amp; hosting</li>
+            </ul>
+            <div class="now-links-row">
+              <a href="https://open.spotify.com/show/3R2F6kjvzVh1QXmTvmUQEu" target="_blank" rel="noopener" class="now-link">Spotify →</a>
+              <a href="https://podcasts.apple.com/gr/podcast/entrepreneurship-talks/id1686587675" target="_blank" rel="noopener" class="now-link">Apple →</a>
+            </div>
+          </div>
+        </div>
+        <div class="now-card" data-animate>
+          <div class="now-card-top">
+            <span class="now-tag">Community</span>
+            <div class="now-icon">🌍</div>
+          </div>
+          <div class="now-body">
+            <h3 class="now-card-title">WEF Global Shaper, SF</h3>
+            <ul class="now-bullets">
+              <li>San Francisco Hub, civic tech and social impact</li>
+              <li>Youth leadership initiatives</li>
+              <li>Executive Board, Social Impact SF</li>
+            </ul>
+          </div>
+        </div>
+        <div class="now-card" data-animate>
+          <div class="now-card-top">
+            <span class="now-tag">Training</span>
+            <div class="now-icon">🏋️</div>
+          </div>
+          <div class="now-body">
+            <h3 class="now-card-title">Training</h3>
+            <ul class="now-bullets">
+              <li>Racing HYROX and triathlons</li>
+              <li>Training at 6am, the one hour the calendar can't touch</li>
+            </ul>
+          </div>
+        </div>
+        <div class="now-card" data-animate>
+          <div class="now-card-top">
+            <span class="now-tag">Learning</span>
+            <div class="now-icon">📚</div>
+          </div>
+          <div class="now-body">
+            <h3 class="now-card-title">40+ books this year</h3>
+            <ul class="now-bullets">
+              <li>Currently: physics, AI & philosophy</li>
+              <li>Books as maps, not checklists</li>
+            </ul>
+            <a href="/books" class="now-link">See my shelf →</a>
+          </div>
+        </div>
+        <div class="now-card" data-animate>
+          <div class="now-card-top">
+            <span class="now-tag">Published</span>
+            <div class="now-icon">📖</div>
+          </div>
+          <div class="now-body">
+            <h3 class="now-card-title">The Useful Life</h3>
+            <ul class="now-bullets">
+              <li>"A Field Guide to Leverage, Wisdom &amp; Purpose in the Age of AI"</li>
+              <li>On Kindle and in paperback</li>
+            </ul>
+          </div>
+        </div>
+        <div class="now-card" data-animate>
+          <div class="now-card-top">
+            <span class="now-tag">Building</span>
+            <div class="now-icon">⚡</div>
+          </div>
+          <div class="now-body">
+            <h3 class="now-card-title">AI at work</h3>
+            <ul class="now-bullets">
+                            <li>Claude Code agents run Givelink's repeat operations work</li>
+              <li>Open source: Greek language lead for the ZecHub (Zcash) wiki</li>
+            </ul>
+          </div>
+        </div>
+        <div class="now-card now-card-podcasts" data-animate>
+          <div class="now-card-top">
+            <span class="now-tag">Listening</span>
+            <div class="now-icon">🎧</div>
+          </div>
+          <div class="now-body">
+            <h3 class="now-card-title">Podcasts I Live By</h3>
+            <div class="podcast-grid">
+              <div class="podcast-item" style="--pod-color:rgba(255,107,53,0.25)">
+                <div class="podcast-art">🚀</div>
+                <div><div class="podcast-name">Moonshots</div><div class="podcast-host">Peter Diamandis</div></div>
+              </div>
+              <div class="podcast-item" style="--pod-color:rgba(99,102,241,0.25)">
+                <div class="podcast-art">🔬</div>
+                <div><div class="podcast-name">Modern Wisdom</div><div class="podcast-host">Chris Williamson</div></div>
+              </div>
+              <div class="podcast-item" style="--pod-color:rgba(16,185,129,0.25)">
+                <div class="podcast-art">⚡</div>
+                <div><div class="podcast-name">Tim Ferriss Show</div><div class="podcast-host">Tim Ferriss</div></div>
+              </div>
+              <div class="podcast-item" style="--pod-color:rgba(139,92,246,0.25)">
+                <div class="podcast-art">🧠</div>
+                <div><div class="podcast-name">Naval</div><div class="podcast-host">Naval Ravikant</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:32px">
+        <a href="/now" class="btn btn-secondary">See what I'm doing right now →</a>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+  <!-- ── Book Notes ── -->
+  <!-- ── Blog / Writing ── -->
   <section id="blog">
     <div class="container">
-      <a class="lead-essay" href="/philanthropy-and-ai">
-        <h2>The future of philanthropy in the age of AI</h2>
-        <div><p>You can send someone money from anywhere. You can't send them the feeling of a person looking up when they walk in and saying "good, you're here." That has to be built, one place at a time.</p><b>Read it, 3 minutes</b></div>
-      </a>
-      <ul class="contents">
-        <li><a href="/ai-agents"><strong>How I run Givelink with AI agents</strong><span class="when">November 2026</span><span class="dek">A small team, a lot of repeat work, and a person approving anything that leaves the company.</span></a></li>
-        <li><a href="https://panoskokmotos.substack.com/p/the-scarcest-thing-in-charity-is" target="_blank" rel="noopener"><strong>The Scarcest Thing in Charity Is Feedback</strong><span class="when">October 2026</span><span class="dek">Ask a donor what happened to the last €50 they gave. Most can’t tell you.</span></a></li>
-        <li><a href="https://panoskokmotos.substack.com/p/every-gift-is-a-guess" target="_blank" rel="noopener"><strong>Every Gift Is a Guess</strong><span class="when">October 2026</span><span class="dek">A shelter got 400 winter coats in July and needed diapers. The donors never found out.</span></a></li>
-        <li><a href="https://panoskokmotos.substack.com/p/ethics-needs-its-telescope" target="_blank" rel="noopener"><strong>Ethics Needs Its Telescope</strong><span class="when">September 2026</span><span class="dek">How does a society get better at ethics on purpose, instead of by accident?</span></a></li>
-        <li><a href="https://panoskokmotos.substack.com/p/utopia-is-the-wrong-dream" target="_blank" rel="noopener"><strong>Utopia Is the Wrong Dream</strong><span class="when">July 2026</span><span class="dek">The best world isn’t the one that runs out of problems, but the one that never runs out of the right ones.</span></a></li>
-      </ul>
-      <p class="after-list"><a href="/blog/">Everything I've written</a>, or <a href="https://panoskokmotos.substack.com/subscribe" target="_blank" rel="noopener">get new essays by email</a>. I write when I have something worth saying.</p>
-    </div>
-  </section>
-
-  <section id="worth-keeping">
-    <div class="container keep">
-      <div>
-        <h2 class="section-heading">Worth keeping</h2>
-        <p>The internet has enough content. This is the part I would send to a friend.</p>
-        <div class="label" aria-hidden="true"><small>Deliver to</small>Idaho<hr><small>Contents</small>Potatoes</div>
+      <p class="section-eyebrow">Writing</p>
+      <h2 class="section-heading">Writing</h2>
+      <p class="section-sub">Essays on giving, AI and what I learn building Givelink. New ones go out on Substack first.</p>
+      <div class="blog-grid">
+        <a href="/philanthropy-and-ai" class="blog-card">
+          <div class="blog-card-top"><span class="blog-tag">What I work on</span><span class="blog-read">3 min</span></div>
+          <h3>The future of philanthropy in the age of AI</h3>
+          <p>Who gets the basics, who gets a say, and who is still needed once AI does most of the work.</p>
+          <span class="blog-link">Read the page →</span>
+        </a>
+        <a href="/ai-agents" class="blog-card">
+          <div class="blog-card-top"><span class="blog-tag">AI at work</span><span class="blog-read">Nov 2026 · 4 min</span></div>
+          <h3>How I run Givelink with AI agents</h3>
+          <p>A small team, a lot of repeat work, and the 9 automations that now do most of it, with a person approving anything that leaves the company.</p>
+          <span class="blog-cta">Read the essay →</span>
+        </a>
+        <a href="https://panoskokmotos.substack.com/p/ethics-needs-its-telescope" target="_blank" rel="noopener" class="blog-card" data-animate>
+          <div class="blog-card-top">
+            <span class="blog-tag">💭 Philosophy</span>
+            <span class="blog-read">Sep 2026</span>
+          </div>
+          <h3>Ethics Needs Its Telescope</h3>
+          <p>How does a society get better at ethics on purpose, instead of by accident? Ethics as experiment, not opinion. We haven't built the instruments yet.</p>
+          <span class="blog-cta">Read on Substack →</span>
+        </a>
+        <a href="https://panoskokmotos.substack.com/p/utopia-is-the-wrong-dream" target="_blank" rel="noopener" class="blog-card" data-animate>
+          <div class="blog-card-top">
+            <span class="blog-tag">💭 Philosophy</span>
+            <span class="blog-read">Jul 2026</span>
+          </div>
+          <h3>Utopia Is the Wrong Dream</h3>
+          <p>Why the best world isn't the one that runs out of problems, but the one that never runs out of the right ones. Meaning comes from having the right problems, not solving them away.</p>
+          <span class="blog-cta">Read on Substack →</span>
+        </a>
+        <a href="https://panoskokmotos.substack.com/p/i-pledged-to-give-away-part-of-my" target="_blank" rel="noopener" class="blog-card" data-animate>
+          <div class="blog-card-top">
+            <span class="blog-tag">🌱 Effective Giving</span>
+            <span class="blog-read">May 2026</span>
+          </div>
+          <h3>I Pledged to Give Away Part of My Income This Week. Here's Why.</h3>
+          <p>On a book that broke something open, the EA community, a Deutsch game built for fun, and the 3-tool stack that booked a Stanford speaker session and 3 podcasts almost automatically.</p>
+          <span class="blog-cta">Read on Substack →</span>
+        </a>
+        <a href="https://panoskokmotos.substack.com/p/the-two-worlds-of-san-francisco" target="_blank" rel="noopener" class="blog-card" data-animate>
+          <div class="blog-card-top">
+            <span class="blog-tag">🌉 San Francisco</span>
+            <span class="blog-read">Apr 2026</span>
+          </div>
+          <h3>The Two Worlds of San Francisco</h3>
+          <p>How living between investors and charities led me to rethink philanthropy. Two worlds, living side by side, every single day.</p>
+          <span class="blog-cta">Read on Substack →</span>
+        </a>
+        <a href="https://www.investinginkindnessproject.com/blog/panos-kokmotos-bridging-ancient-wisdom-and-modern-kindness" target="_blank" rel="noopener" class="blog-card" data-animate>
+          <div class="blog-card-top">
+            <span class="blog-tag">❤️ Impact</span>
+            <span class="blog-read">4 min read</span>
+          </div>
+          <h3>Bridging Ancient Wisdom and Modern Kindness</h3>
+          <p>A guest piece for the Investing in Kindness Project on how timeless philosophical principles apply to building Givelink and the future of social impact.</p>
+          <span class="blog-cta">Read article →</span>
+        </a>
       </div>
-      <div>
-        <ul class="keep-list">
-          <li><a href="https://worksinprogress.co/issue/how-market-design-can-feed-the-poor/" target="_blank" rel="noopener">Fixing food banks</a> <span class="by">Works in Progress</span><br>Food banks in Idaho kept getting sent potatoes. They had potatoes. Nobody was cruel. Somebody was counting pounds.</li>
-          <li><a href="https://www.povertyactionlab.org/print/pdf/node/7802559" target="_blank" rel="noopener">Work and cash in the Rohingya camps</a> <span class="by">J-PAL</span><br>One group got a small job, another got the same money and no job. The job eased depression. The money alone changed little.</li>
-          <li><a href="/books">The Beginning of Infinity</a> <span class="by">David Deutsch</span><br>Good explanations are hard to vary. I liked it enough to build a small game about it.</li>
-        </ul>
-        <p class="after-list"><a href="/worth-keeping">The whole list</a></p>
+      <div style="text-align:center;margin-top:36px">
+        <a href="https://panoskokmotos.substack.com" target="_blank" rel="noopener" class="btn btn-primary btn-lg">
+          ✉️ &nbsp; Subscribe on Substack (free)
+        </a>
       </div>
-    </div>
-  </section>
 
-  <section class="band" id="givelink">
-    <div class="container">
-      <div class="band-grid">
-        <div>
-          <h2 class="section-heading">"Making a difference" is not a need</h2>
-          <p>"200 packs of size 4 diapers by Friday" is. On Givelink a nonprofit lists what it needs, and a donor buys exactly that, then sees a photo when the nonprofit sends one.</p>
-          <p>I co-founded it in Patras in 2022 and run operations and the US side today. <strong><span class="np-count">216</span> nonprofits</strong> in the US and Greece use it, among them Helping Mamas Atlanta, St Vincent de Paul of Alameda County and Family Giving Tree.</p>
-          <p><a href="https://givelink.app/en" target="_blank" rel="noopener">See what they need today</a></p>
+      <!-- X / Twitter posts -->
+      <!-- Email capture -->
+      <div class="email-capture" data-animate>
+        <div class="email-capture-inner">
+          <div class="email-capture-text">
+            <span class="ec-eyebrow">📬 Newsletter</span>
+            <h3>New essays by email</h3>
+            <p>I write when I have something worth saying. Subscribe on Substack to get new essays straight to your inbox.</p>
+          </div>
+          <div class="email-capture-form">
+            <a href="https://panoskokmotos.substack.com/subscribe" target="_blank" rel="noopener" class="ec-btn" style="display:flex;align-items:center;justify-content:center;text-decoration:none;">Subscribe on Substack →</a>
+            <p class="ec-disclaimer">No spam ever. Unsubscribe anytime.</p>
+          </div>
         </div>
-        <figure>
-          <img src="/assets/photos/nelm.jpg" alt="Navajo Evangelical Lutheran Mission buildings at dusk under a pink sky" width="512" height="384" loading="lazy" />
-          <div class="note" aria-hidden="true">200 packs of size 4 diapers, by Friday</div>
-          <figcaption>Navajo Evangelical Lutheran Mission, one of the nonprofits donors support through Givelink.</figcaption>
-        </figure>
       </div>
-      <dl class="tally">
-        <div><dt>people helped</dt><dd data-total="people">142,300+</dd></div>
-        <div><dt>donations</dt><dd data-total="donations">9,700+</dd></div>
-        <div><dt>products donated</dt><dd data-total="products">108,800+</dd></div>
-      </dl>
     </div>
   </section>
 
-  <section id="about">
-    <div class="container">
-      <div class="who">
-        <img src="/assets/portrait-stage.webp" alt="Panos Kokmotos speaking on stage at a graduation awards ceremony" width="1400" height="933" loading="lazy" />
-        <div>
-          <h2 class="section-heading">How I got here</h2>
-          <p>In my first year of university in Patras, during COVID, I was first in my class and watching my family struggle to put the basics on the table. Grades weren't going to change that. I had to build something.</p>
-          <dl class="years">
-            <div><dt>2020</dt><dd>Co-founded <a href="/podcast">Entrepreneurship Talks</a>, a podcast with Greek founders. 60+ episodes and 500,000+ views.</dd></div>
-            <div><dt>2022</dt><dd>Co-founded Givelink, an in-kind donation platform for nonprofits.</dd></div>
-            <div><dt>2024</dt><dd>Forbes 30 Under 30 Greece.</dd></div>
-            <div><dt>2025</dt><dd>Took Givelink to the US and joined the World Economic Forum's Global Shapers in San Francisco.</dd></div>
-            <div><dt>2026</dt><dd>Published <em>The Useful Life</em>, a field guide to leverage, wisdom and purpose in the age of AI. Gave most of our repeat work <a href="/ai-agents">to AI agents</a>.</dd></div>
-          </dl>
-          <p><a href="/about">The longer story</a>, or <a href="/now">what I'm doing now</a></p>
+  <!-- ── Open To ── -->
+  <section id="open-to" class="section-alt">
+    <div class="container" style="text-align:center">
+      <p class="section-eyebrow">Opportunities</p>
+      <h2 class="section-heading">Working together</h2>
+      <p class="section-sub" style="max-width:600px;margin-left:auto;margin-right:auto">For AI operations or a US launch, see <a href="/work">Work with me</a>. For partnerships, talks, investing or a podcast guest slot, the Let's Talk page has the details.</p>
+      <div style="margin-top:28px">
+        <a href="/goal" class="btn btn-primary">Let's Talk →</a>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ── Contact ── -->
+  <section id="contact" class="section-dark">
+    <div class="container contact-wrap">
+      <p class="section-eyebrow light">Get in Touch</p>
+      <h2 class="section-heading light">Build something <em>useful</em> with me</h2>
+      <p class="contact-sub">Write to me about a partnership, a talk, an investment or something you're building. I read every message.</p>
+      <div class="contact-cards">
+        <div class="contact-card contact-card-email">
+          <a href="mailto:panagiotis.kokmotoss@gmail.com" class="contact-card-inner-link"><span class="cc-icon">✉️</span><div><strong>Email</strong><p>panagiotis.kokmotoss@gmail.com</p></div></a>
+          <button class="copy-email-btn" data-copy="panagiotis.kokmotoss@gmail.com" aria-label="Copy email address" title="Copy to clipboard">
+            <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="16" height="16" style="display:none"><polyline points="20 6 9 17 4 12"/></svg>
+          </button>
         </div>
-      </div>
-      <ul class="seen">
-        <li><a href="/press" style="color:inherit">In the press</a></li>
-        <li><img src="logos/forbes.svg" alt="Forbes" width="90" height="28" loading="lazy" /></li>
-        <li><img src="logos/wef.svg" alt="World Economic Forum" width="90" height="36" loading="lazy" /></li>
-        <li><img src="logos/dragons-den.svg" alt="Dragons' Den Greece" width="90" height="40" loading="lazy" /></li>
-        <li><img src="logos/mit.svg" alt="MIT" width="70" height="32" loading="lazy" /></li>
-        <li><img src="logos/athens-voice.svg" alt="Athens Voice" width="90" height="36" loading="lazy" /></li>
-        <li><img src="logos/elevate-greece.svg" alt="Elevate Greece" width="110" height="44" loading="lazy" /></li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="container write">
-      <div>
-        <h2 class="section-heading">Write to me</h2>
-        <p>If you decide where AI money goes, think about what happens after the work is done, or have had to say "no, not that" to a donation, I'd like to hear from you. I read every message.</p>
-        <ul class="reach">
-          <li><a href="mailto:panagiotis.kokmotoss@gmail.com">panagiotis.kokmotoss@gmail.com</a></li>
-          <li><a href="https://tidycal.com/givelink/panos" target="_blank" rel="noopener">Book a call</a></li>
-          <li><a href="https://x.com/panoskokmotoss" target="_blank" rel="noopener">X</a> and <a href="https://www.linkedin.com/in/panoskokmotos/" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="/work">Work with me</a> or <a href="/speaking">invite me to speak</a></li>
-        </ul>
+        <a href="https://www.linkedin.com/in/panoskokmotos/" target="_blank" rel="noopener" class="contact-card"><span class="cc-icon cc-icon-linkedin"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span><div><strong>LinkedIn</strong><p>/in/panoskokmotos</p></div></a>
+        <a href="https://x.com/panoskokmotoss" target="_blank" rel="noopener" class="contact-card"><span class="cc-icon">𝕏</span><div><strong>Twitter / X</strong><p>@panoskokmotoss</p></div></a>
+        <a href="https://www.instagram.com/p.kokmotos/" target="_blank" rel="noopener" class="contact-card"><span class="cc-icon"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5z"/><path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4z"/><circle cx="17.25" cy="6.75" r="1.2"/></svg></span><div><strong>Instagram</strong><p>@p.kokmotos</p></div></a>
+        <a href="https://tidycal.com/givelink/panos" target="_blank" rel="noopener" class="contact-card contact-card-cta"><span class="cc-icon">📅</span><div><strong>Book a Call</strong><p>Schedule time with me</p></div></a>
       </div>
       <form action="https://formspree.io/f/mdawlrqa" method="POST" class="contact-form" id="contactForm">
         <div class="form-row">
           <div class="form-field">
             <label for="contact-name">Name</label>
-            <input id="contact-name" type="text" name="name" autocomplete="name" required />
+            <input id="contact-name" type="text" name="name" placeholder="Your name" autocomplete="name" required />
           </div>
           <div class="form-field">
             <label for="contact-email">Email</label>
-            <input id="contact-email" type="email" name="email" autocomplete="email" required />
+            <input id="contact-email" type="email" name="email" placeholder="your@email.com" autocomplete="email" required />
           </div>
         </div>
         <div class="form-field">
           <label for="contact-subject">Subject</label>
-          <input id="contact-subject" type="text" name="subject" />
+          <input id="contact-subject" type="text" name="subject" placeholder="What's this about?" />
         </div>
         <div class="form-field" style="margin-bottom:24px">
           <label for="contact-message">Message</label>
-          <textarea id="contact-message" name="message" rows="5" required></textarea>
+          <textarea id="contact-message" name="message" rows="5" placeholder="Tell me what's on your mind…" required></textarea>
         </div>
         <!-- Honeypot for spam bots -->
         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
-        <button type="submit" class="btn btn-primary">Send
+        <button type="submit" class="btn btn-primary">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+          Send Message
         </button>
         <div class="form-error" id="formError" role="alert"></div>
         <div class="form-success" id="formSuccess" role="status" aria-live="polite">
           <span class="form-success-icon">✓</span>
-          Sent. I'll get back to you soon.
+          Message sent! I'll get back to you soon.
         </div>
       </form>
     </div>
@@ -707,9 +1212,11 @@
 <!-- include:chat -->
   <!-- ── AI Chat Widget ── -->
   <div class="chat-widget" id="chatWidget">
+    <div class="chat-nudge" id="chatNudge">Ask me anything! ✦</div>
     <button class="chat-toggle" id="chatToggle" aria-label="Chat with Panos AI">
       <svg class="chat-icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
       <svg class="chat-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      <span class="chat-badge">AI</span>
     </button>
     <div class="chat-panel" id="chatPanel">
       <div class="chat-header">
@@ -735,24 +1242,28 @@
       </div>
       <div class="chat-messages" id="chatMessages">
         <div class="chat-msg bot">
-          <p>Hi. I'm Panos's AI assistant. Ask me anything about his work, Givelink, the podcast, or how to reach the real one.</p>
+          <p>👋 Hi! I'm Panos's AI assistant. Ask me anything about his work, Givelink, the podcast, or how to get in touch!</p>
         </div>
       </div>
       <div class="chat-starters" id="chatStarters">
         <p class="chat-starters-label">Ask me anything</p>
         <button class="chat-starter-chip" onclick="useChatStarter(this)">
+          <span class="csc-icon">🚀</span>
           <span class="csc-text">How does Givelink work?</span>
           <svg class="csc-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </button>
         <button class="chat-starter-chip" onclick="useChatStarter(this)">
+          <span class="csc-icon">🤝</span>
           <span class="csc-text">Can I partner or invest?</span>
           <svg class="csc-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </button>
         <button class="chat-starter-chip" onclick="useChatStarter(this)">
+          <span class="csc-icon">🎙️</span>
           <span class="csc-text">Tell me about the podcast</span>
           <svg class="csc-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </button>
         <button class="chat-starter-chip" onclick="useChatStarter(this)">
+          <span class="csc-icon">📅</span>
           <span class="csc-text">How can I book a call?</span>
           <svg class="csc-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </button>
@@ -776,6 +1287,12 @@
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="20" height="20"><polyline points="18 15 12 9 6 15"/></svg>
   </button>
 
+  <!-- ── Sticky Mobile CTA ── -->
+  <div class="sticky-cta" id="stickyCta" aria-hidden="true">
+    <a href="https://tidycal.com/givelink/panos" target="_blank" rel="noopener" class="sticky-cta-btn">
+      📅 Book a Call with Panos
+    </a>
+  </div>
 
   <!-- ── Site Search Modal ── -->
   <div class="ss-overlay" id="siteSearchOverlay" role="dialog" aria-modal="true" aria-label="Site search">
@@ -789,10 +1306,12 @@
     </div>
   </div>
 
-  <script src="/shared.js?v=20261231"></script>
-  <script src="script.min.js?v=20261231"></script>
-  <script>window.__lazyChat="/chat.min.js?v=20261231";</script>
-  <script src="search.min.js?v=20261231"></script>
+  <script src="/shared.js?v=20261232"></script>
+  <script src="script.min.js?v=20261232"></script>
+  <script>window.__lazyChat="/chat.min.js?v=20261232";</script>
+  <script src="search.min.js?v=20261232"></script>
+  <script src="assets/island.js?v=20261232" defer></script>
+  <script src="assets/hero-chat.js?v=20261232" defer></script>
   <!-- Service Worker registration -->
   <script>
     if ('serviceWorker' in navigator) {
@@ -801,5 +1320,6 @@
       });
     }
   </script>
+  <script src="/assets/page-object.js?v=20261232" defer></script>
 </body>
 </html>
