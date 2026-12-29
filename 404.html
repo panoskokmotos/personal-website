@@ -33,60 +33,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Page Not Found · Panos Kokmotos</title>
   <meta name="robots" content="noindex, follow" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="stylesheet" href="/style.min.css?v=20261229" />
+  <link rel="stylesheet" href="/style.min.css?v=20261230" />
 <!-- include:theme -->
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'" />
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" /></noscript>
-  <link rel="stylesheet" href="/assets/theme.css?v=20261229" />
-  <script src="/assets/theme.js?v=20261229" defer></script>
+  <link rel="preload" href="/assets/fonts/commissioner-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/theme.css?v=20261230" />
+  <script src="/assets/theme.js?v=20261230" defer></script>
 <!-- /include:theme -->
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png" />
   <style>
-    .notfound-wrap {
-      min-height: 100vh;
-      display: flex; flex-direction: column;
-      align-items: center; justify-content: center;
-      text-align: center; padding: 40px 20px;
-    }
-    .notfound-code {
-      font-size: clamp(5rem, 18vw, 9rem);
-      font-weight: 900;
-      background: linear-gradient(135deg, #3b6ef8, #7c3aed);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      line-height: 1;
-      margin-bottom: 16px;
-    }
-    .notfound-emoji { font-size: 3rem; margin-bottom: 16px; display: block; }
-    .notfound-wrap h1 {
-      font-size: clamp(1.4rem, 4vw, 2rem);
-      font-weight: 800; color: var(--navy); margin-bottom: 12px;
-    }
-    .notfound-wrap p {
-      font-size: 1rem; color: var(--text-muted);
-      max-width: 460px; margin: 0 auto 32px;
-      line-height: 1.7;
-    }
-    .notfound-actions {
-      display: flex; gap: 14px; flex-wrap: wrap; justify-content: center;
-    }
+    .notfound-wrap { min-height: 100vh; display: grid; align-content: center; justify-items: start; gap: 34px; max-width: 1080px; margin: 0 auto; padding: 48px 28px; }
+    .notfound-wrap h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); line-height: 1.06; margin: 0 0 14px; color: var(--navy); }
+    .notfound-wrap p { font-size: 1.15rem; line-height: 1.6; max-width: 30em; margin: 0; color: var(--text); }
+    .notfound-actions { display: flex; gap: 8px 22px; flex-wrap: wrap; }
   </style>
 </head>
 <body>
-  <div class="notfound-wrap">
-    <div class="notfound-code">404</div>
-    <div id="lost-sky" aria-hidden="true" style="width:min(560px,100%);height:240px;margin:0 auto 12px"></div>
-    <h1>This page flew off the map</h1>
-    <p>The little plane from my island has been circling the clouds looking for it. Let's fly you home instead.</p>
-    <div class="notfound-actions">
-      <a href="/" id="flyHome" class="btn btn-primary">Fly home ✈</a>
-      <a href="mailto:panagiotis.kokmotoss@gmail.com" class="btn btn-ghost">Contact Panos</a>
+  <main class="notfound-wrap">
+    <div class="label" aria-hidden="true"><small>Deliver to</small>No such page<hr><small>Contents</small>404</div>
+    <div>
+      <h1>Return to sender</h1>
+      <p>There is nothing at this address. It may have moved, or the link had a typo.</p>
     </div>
-  </div>
-  <script src="/assets/lost-plane.js?v=20261229" defer></script>
+    <div class="notfound-actions">
+      <a href="/" class="btn btn-primary">Go to the homepage</a>
+      <a href="mailto:panagiotis.kokmotoss@gmail.com" class="btn btn-ghost">Tell me what broke</a>
+    </div>
+  </main>
 </body>
 </html>
