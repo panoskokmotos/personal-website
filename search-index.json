@@ -23,7 +23,7 @@
   {
     "id": "podcast",
     "title": "Entrepreneurship Talks — Podcast",
-    "snippet": "Entrepreneurship Talks is a podcast co-founded by Panos in 2020. 60+ episodes, 350,000+ views, 5+ live events, $100K+ grant secured. Available on Spotify, Apple Podcasts and YouTube. Long-form conversations with founders, investors, and changemakers.",
+    "snippet": "Entrepreneurship Talks is a podcast co-founded by Panos in 2020. 60+ episodes, 500,000+ views, 5+ live events, $100K+ grant secured. Available on Spotify, Apple Podcasts and YouTube. Long-form conversations with founders, investors, and changemakers.",
     "url": "/about#projects",
     "category": "Podcast"
   },
@@ -240,7 +240,7 @@
   {
     "id": "watch",
     "title": "Watch — Entrepreneurship Talks Videos",
-    "snippet": "Watch Entrepreneurship Talks episodes on YouTube. Long-form conversations with founders, investors, and changemakers. 350K+ views, 60+ episodes.",
+    "snippet": "Watch Entrepreneurship Talks episodes on YouTube. Long-form conversations with founders, investors, and changemakers. 500K+ views, 60+ episodes.",
     "url": "/watch",
     "category": "Watch"
   },
@@ -289,7 +289,7 @@
   {
     "id": "faq-podcast",
     "title": "FAQ: What is Entrepreneurship Talks?",
-    "snippet": "Entrepreneurship Talks is a long-form podcast and community Panos co-founded in 2020. 60+ episodes, 350K+ views, 5+ live events, $100K+ grant secured. Listen on Spotify or YouTube.",
+    "snippet": "Entrepreneurship Talks is a long-form podcast and community Panos co-founded in 2020. 60+ episodes, 500K+ views, 5+ live events, $100K+ grant secured. Listen on Spotify or YouTube.",
     "url": "/faq",
     "category": "FAQ"
   },
