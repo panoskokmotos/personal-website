@@ -193,7 +193,7 @@ function useChatStarter(btn) {
 function clearChat() {
   messages = [];
   localStorage.removeItem(STORAGE_KEY);
-  chatMessages.innerHTML = '<div class="chat-msg bot"><p>👋 Hi! I\'m Panos\'s AI assistant. Ask me anything about his work, Givelink, the podcast, or how to get in touch!</p></div>';
+  chatMessages.innerHTML = '<div class="chat-msg bot"><p>Hi. I\'m Panos\'s AI assistant. Ask me anything about his work, Givelink, the podcast, or how to reach the real one.</p></div>';
   const starters = document.getElementById('chatStarters');
   if (starters) {
     starters.innerHTML = `<p class="chat-starters-label">Suggested questions</p>

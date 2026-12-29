@@ -51,15 +51,11 @@
   <meta name="twitter:image" content="https://panoskokmotos.com/assets/og/press.jpg" />
   <meta name="twitter:creator" content="@panoskokmotoss" />
   <!-- DNS prefetch for external domains -->
-  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="stylesheet" href="style.min.css?v=20261229" />
+  <link rel="stylesheet" href="style.min.css?v=20261230" />
 <!-- include:theme -->
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'" />
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" /></noscript>
-  <link rel="stylesheet" href="/assets/theme.css?v=20261229" />
-  <script src="/assets/theme.js?v=20261229" defer></script>
+  <link rel="preload" href="/assets/fonts/commissioner-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/theme.css?v=20261230" />
+  <script src="/assets/theme.js?v=20261230" defer></script>
 <!-- /include:theme -->
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="180x180" href="assets/favicon-180.png" />
@@ -121,44 +117,32 @@
   </script>
 <!-- /include:cookie-banner -->
 
-  <!-- Page Loader -->
-  <div id="page-loader" aria-hidden="true">
-    <div class="loader-inner">
-      <img src="/assets/pk-coin.webp" width="88" height="88" alt="" style="display:block;width:88px;height:88px" />
-    </div>
-    <p class="loader-tagline">panoskokmotos.com</p>
-  </div>
-
-  <a href="#main" class="skip-to-content">Skip to content</a>
-
-  <!-- Progress Bar -->
-  <div id="progress-bar"></div>
+<a href="#main" class="skip-to-content">Skip to content</a>
 
 <!-- include:nav -->
   <!-- ── Navbar ── -->
   <header>
   <nav id="navbar" aria-label="Main">
     <div class="nav-inner">
-      <a href="/" class="nav-logo" aria-label="pk. Panos Kokmotos, home">
-        <span class="nav-mark" aria-hidden="true">pk<i>.</i></span>
+      <a href="/" class="nav-logo" aria-label="Panos Kokmotos, home">
         <span class="nav-logo-name">Panos Kokmotos</span>
       </a>
       <ul class="nav-links">
+        <li><a href="/blog/" class="nav-link">Writing</a></li>
+        <li><a href="/worth-keeping" class="nav-link">Worth keeping</a></li>
         <li><a href="/about" class="nav-link">About</a></li>
         <li><a href="/work" class="nav-link">Work with me</a></li>
-        <li><a href="/press" class="nav-link">Press</a></li>
-        <li><a href="/blog/" class="nav-link">Writing</a></li>
         <li class="nav-more"><button type="button" class="nav-more-btn" aria-expanded="false" aria-haspopup="true">More <span aria-hidden="true">▾</span></button>
           <ul class="nav-more-menu">
             <li><a href="/now">Now</a></li>
-            <li><a href="/worth-keeping">Worth keeping</a></li>
+            <li><a href="/beliefs">Beliefs</a></li>
             <li><a href="/books">Books</a></li>
             <li><a href="/watch">Watch</a></li>
-            <li><a href="/beliefs">Beliefs</a></li>
+            <li><a href="/press">Press</a></li>
             <li><a href="https://tools.panoskokmotos.com/compass/#/">AI Tools</a></li>
           </ul>
         </li>
-        <li><a href="/goal" class="nav-cta">Let's Talk →</a></li>
+        <li><a href="/goal" class="nav-cta">Let's talk</a></li>
       </ul>
       <div class="nav-controls">
         <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -173,24 +157,23 @@
           </button>
         </div>
         <ul class="nav-mobile-links">
+          <li><a href="/blog/">Writing</a></li>
+          <li><a href="/worth-keeping">Worth keeping</a></li>
           <li><a href="/about">About</a></li>
           <li><a href="/work">Work with me</a></li>
-          <li><a href="/press">Press</a></li>
-          <li><a href="/blog/">Writing</a></li>
-          <li><a href="/watch">Watch</a></li>
-          <li><a href="/worth-keeping">Worth keeping</a></li>
-          <li><a href="/books">Books</a></li>
           <li><a href="/now">Now</a></li>
           <li><a href="/beliefs">Beliefs</a></li>
+          <li><a href="/books">Books</a></li>
+          <li><a href="/watch">Watch</a></li>
+          <li><a href="/press">Press</a></li>
           <li><a href="https://tools.panoskokmotos.com/compass/#/">AI Tools</a></li>
-          <li><a href="/goal">Let's Talk</a></li>
+          <li><a href="/goal">Let's talk</a></li>
         </ul>
         <div class="nav-mobile-socials">
           <a href="https://www.linkedin.com/in/panoskokmotos/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
           <a href="https://x.com/panoskokmotoss" target="_blank" rel="noopener" aria-label="X / Twitter"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
           <a href="https://www.instagram.com/p.kokmotos/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5z"/><path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4z"/><circle cx="17.25" cy="6.75" r="1.2"/></svg></a>
         </div>
-        <a href="/goal" class="nav-mobile-cta">📅 Let's Talk</a>
       </div>
     </div>
   </nav>
@@ -200,12 +183,11 @@
   <main id="main" role="main">
 
   <!-- ── Page Hero ── -->
-  <section id="press-hero" style="padding: 120px 0 40px; text-align: center;">
+  <section id="press-hero">
     <div class="container">
-      <div class="page-3d" data-3d="trophy" aria-hidden="true" style="width:220px;height:190px;margin:0 auto 6px;max-width:100%"></div>
       <p class="section-eyebrow">Press</p>
       <h1 class="section-heading">Press &amp; Recognition</h1>
-      <p class="books-sub" style="max-width:640px;margin:0 auto;">Awards, coverage and what I share on LinkedIn and X.</p>
+      <p class="books-sub">Awards, coverage and what I share on LinkedIn and X.</p>
     </div>
   </section>
 
@@ -216,119 +198,119 @@
       <h2 class="section-heading light">Recognition &amp; Coverage</h2>
       <div class="awards-grid">
         <!-- Top 3 most impactful — always visible -->
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">🏆</span><p>Forbes 30 Under 30 Greece</p></div>
-            <div class="award-back"><p>Listed among the 30 most promising Greek entrepreneurs under 30 in 2024 by Forbes Greece.</p><a href="https://www.forbesgreece.gr/listes-forbes/3754171/i-lista-30-under-30-greece-2024" target="_blank" rel="noopener" class="award-back-link">Read more →</a></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>Forbes 30 Under 30 Greece</p></div>
+            <div class="award-back"><p>Listed among the 30 most promising Greek entrepreneurs under 30 in 2024 by Forbes Greece.</p><a href="https://www.forbesgreece.gr/listes-forbes/3754171/i-lista-30-under-30-greece-2024" target="_blank" rel="noopener" class="award-back-link">Read more<span class="vh"> about Forbes 30 Under 30 Greece</span></a></div>
           </div>
         </div>
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">🌐</span><p>WEF Global Shaper, San Francisco</p></div>
-            <div class="award-back"><p>Member of the World Economic Forum's Global Shapers Community, SF Hub — working to make a positive impact in the world. Dec 2025–present.</p><a href="https://www.globalshapers.org/hubs/san-francisco-hub" target="_blank" rel="noopener" class="award-back-link">Read more →</a></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>WEF Global Shaper, San Francisco</p></div>
+            <div class="award-back"><p>Member of the World Economic Forum's Global Shapers Community, SF Hub, working to make a positive impact in the world. Dec 2025–present.</p><a href="https://www.globalshapers.org/hubs/san-francisco-hub" target="_blank" rel="noopener" class="award-back-link">Read more<span class="vh"> about WEF Global Shaper, San Francisco</span></a></div>
           </div>
         </div>
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">🌍</span><p>Top 16 Student Entrepreneurs Worldwide — GSEA</p></div>
-            <div class="award-back"><p>One of 16 student entrepreneurs selected globally by Entrepreneurs' Organization at GSEA (Mar 2024). A documentary feature was filmed.</p><a href="https://www.youtube.com/watch?v=oEg3tER4IGM" target="_blank" rel="noopener" class="award-back-link">Watch feature →</a></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>Top 16 Student Entrepreneurs Worldwide, GSEA</p></div>
+            <div class="award-back"><p>One of 16 student entrepreneurs selected globally by Entrepreneurs' Organization at GSEA (Mar 2024). A documentary feature was filmed.</p><a href="https://www.youtube.com/watch?v=oEg3tER4IGM" target="_blank" rel="noopener" class="award-back-link">Watch feature</a></div>
           </div>
         </div>
         <div class="awards-hidden-extra" id="awardsExtra">
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">🏅</span><p>Social Impact Startup of the Year 2026</p></div>
-            <div class="award-back"><p>Recognized as Social Impact Startup of the Year 2026 for Givelink's mission — delivering essential goods to nonprofits with full traceability.</p></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>Social Impact Startup of the Year 2026</p></div>
+            <div class="award-back"><p>Recognized as Social Impact Startup of the Year 2026 for Givelink's mission, delivering essential goods to nonprofits with full traceability.</p></div>
           </div>
         </div>
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">🥇</span><p>1st Place National — JA Startup Greece</p></div>
-            <div class="award-back"><p>1st Place National Winner at Junior Achievement Startup Greece, qualifying to represent Greece at JA Europe GEN-E (Jun 2023).</p><a href="https://www.ertnews.gr/eidiseis/ellada/ja-greece-taksideyoun-stin-tourkia-gia-diakriseis-oi-start-ups-isometricks-kai-carexchange-gia-to-ja-europe-gen-e-2023/" target="_blank" rel="noopener" class="award-back-link">Read more →</a></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>1st Place National, JA Startup Greece</p></div>
+            <div class="award-back"><p>1st Place National Winner at Junior Achievement Startup Greece, qualifying to represent Greece at JA Europe GEN-E (Jun 2023).</p><a href="https://www.ertnews.gr/eidiseis/ellada/ja-greece-taksideyoun-stin-tourkia-gia-diakriseis-oi-start-ups-isometricks-kai-carexchange-gia-to-ja-europe-gen-e-2023/" target="_blank" rel="noopener" class="award-back-link">Read more<span class="vh"> about 1st Place National, JA Startup Greece</span></a></div>
           </div>
         </div>
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">💡</span><p>European Young Innovators Top 15 (U26)</p></div>
-            <div class="award-back"><p>Selected among the Top 15 young innovators in Europe (under 26) by the World Summit Awards (WSA) Global.</p><a href="https://wsa-global.org/winner/carexchange/" target="_blank" rel="noopener" class="award-back-link">Read more →</a></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>European Young Innovators Top 15 (U26)</p></div>
+            <div class="award-back"><p>Selected among the Top 15 young innovators in Europe (under 26) by the World Summit Awards (WSA) Global.</p><a href="https://wsa-global.org/winner/carexchange/" target="_blank" rel="noopener" class="award-back-link">Read more<span class="vh"> about European Young Innovators Top 15 (U26)</span></a></div>
           </div>
         </div>
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">🎓</span><p>Pappajohn Business Plan Competition</p></div>
-            <div class="award-back"><p>1st Place at the John &amp; Mary Pappajohn Competition, awarded by The American College of Thessaloniki (Jul 2024).</p><a href="https://www.voria.gr/article/nikitria-i-kainotomia-ston-diagonismo-epiheirimatikon-ideon-john-and-mary-pappajohn" target="_blank" rel="noopener" class="award-back-link">Read more →</a></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>Pappajohn Business Plan Competition</p></div>
+            <div class="award-back"><p>1st Place at the John &amp; Mary Pappajohn Competition, awarded by The American College of Thessaloniki (Jul 2024).</p><a href="https://www.voria.gr/article/nikitria-i-kainotomia-ston-diagonismo-epiheirimatikon-ideon-john-and-mary-pappajohn" target="_blank" rel="noopener" class="award-back-link">Read more<span class="vh"> about Pappajohn Business Plan Competition</span></a></div>
           </div>
         </div>
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">📈</span><p>Top Greek Startups 2024</p></div>
-            <div class="award-back"><p>Named among Greece's Top Startups of 2024 by Startupper.gr — the national startup and entrepreneurship media platform.</p><a href="https://startupper.gr/top-startups-2024/" target="_blank" rel="noopener" class="award-back-link">Read more →</a></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>Top Greek Startups 2024</p></div>
+            <div class="award-back"><p>Named among Greece's Top Startups of 2024 by Startupper.gr, the national startup and entrepreneurship media platform.</p><a href="https://startupper.gr/top-startups-2024/" target="_blank" rel="noopener" class="award-back-link">Read more<span class="vh"> about Top Greek Startups 2024</span></a></div>
           </div>
         </div>
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">🚀</span><p>2× Best University Startup Greece</p></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>2× Best University Startup Greece</p></div>
             <div class="award-back"><p>Recognized twice as one of Greece's best university startups at national-level innovation competitions.</p></div>
           </div>
         </div>
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">⭕</span><p>Circle Future Leaders Fellow</p></div>
-            <div class="award-back"><p>Invited as a Future Leaders Fellow by Circle — a curated network of high-impact young professionals across Europe.</p></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>Circle Future Leaders Fellow</p></div>
+            <div class="award-back"><p>Invited as a Future Leaders Fellow by Circle, a curated network of high-impact young professionals across Europe.</p></div>
           </div>
         </div>
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">👼</span><p>Pegasus Angel Accelerator Fellow</p></div>
-            <div class="award-back"><p>Selected for Pegasus Angel Accelerator — a pre-seed program for Greece's most promising early-stage startups.</p></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>Pegasus Angel Accelerator Fellow</p></div>
+            <div class="award-back"><p>Selected for Pegasus Angel Accelerator, a pre-seed program for Greece's most promising early-stage startups.</p></div>
           </div>
         </div>
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">🧠</span><p>Mensa Member · 132+ IQ</p></div>
-            <div class="award-back"><p>Invited member of Mensa International — the high-IQ society — with a score in the global top 2%.</p><a href="https://www.mensa.org/" target="_blank" rel="noopener" class="award-back-link">Read more →</a></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>Mensa Member · 132+ IQ</p></div>
+            <div class="award-back"><p>Invited member of Mensa International, the high-IQ society, with a score in the global top 2%.</p><a href="https://www.mensa.org/" target="_blank" rel="noopener" class="award-back-link">Read more<span class="vh"> about Mensa Member · 132+ IQ</span></a></div>
           </div>
         </div>
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">🛰️</span><p>2nd Place Greece — CASSINI Hackathon</p></div>
-            <div class="award-back"><p>2nd place among 150+ participants at the CASSINI Hackathon (ESA BIC Greece &amp; Corallia, Jun 2021). Co-founded Citathlon using space data, also won a Microsoft for Startups grant.</p><a href="https://www.epixeiro.gr/events/article/324672/anaptiksi-efarmoghwn-me-khrisi-diastimikwn-dedomenon-sto-1o-cassini-hackathon" target="_blank" rel="noopener" class="award-back-link">Read more →</a></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>2nd Place Greece, CASSINI Hackathon</p></div>
+            <div class="award-back"><p>2nd place among 150+ participants at the CASSINI Hackathon (ESA BIC Greece &amp; Corallia, Jun 2021). Co-founded Citathlon using space data, also won a Microsoft for Startups grant.</p><a href="https://www.epixeiro.gr/events/article/324672/anaptiksi-efarmoghwn-me-khrisi-diastimikwn-dedomenon-sto-1o-cassini-hackathon" target="_blank" rel="noopener" class="award-back-link">Read more<span class="vh"> about 2nd Place Greece, CASSINI Hackathon</span></a></div>
           </div>
         </div>
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">📜</span><p>E.F.G Eurobank Prize — National Exam Excellence</p></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>E.F.G Eurobank Prize, National Exam Excellence</p></div>
             <div class="award-back"><p>Awarded by Eurobank (Sep 2019) for the highest Panhellenic exam score at the 3rd High School of Patras, Greece.</p></div>
           </div>
         </div>
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">🔭</span><p>National Science &amp; Maths Contest Awards</p></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>National Science &amp; Maths Contest Awards</p></div>
             <div class="award-back"><p>Top 10 Greece in Astronomy · 1st Patras ×2 in Chemistry · 2nd Patras &amp; Top 50 Greece ×2 in Physics · Honours in Programming &amp; Biology.</p></div>
           </div>
         </div>
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">📐</span><p>Archimedes Excellence — National Maths</p></div>
-            <div class="award-back"><p>"Archimedes" excellence (top 20 Greece) from the Hellenic Mathematical Society · 1st place in Patras for 3 consecutive years.</p><a href="https://www.hms.gr/" target="_blank" rel="noopener" class="award-back-link">Read more →</a></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>Archimedes Excellence, National Maths</p></div>
+            <div class="award-back"><p>"Archimedes" excellence (top 20 Greece) from the Hellenic Mathematical Society · 1st place in Patras for 3 consecutive years.</p><a href="https://www.hms.gr/" target="_blank" rel="noopener" class="award-back-link">Read more<span class="vh"> about Archimedes Excellence, National Maths</span></a></div>
           </div>
         </div>
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">🥉</span><p>3rd Place Greece — Panhellenic Contest Lysias</p></div>
-            <div class="award-back"><p>Bronze medal by Marianna Vardinogianni among 500+ participants — a broad-knowledge competition by Doukas School (Oct 2019).</p></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>3rd Place Greece, Panhellenic Contest Lysias</p></div>
+            <div class="award-back"><p>Bronze medal by Marianna Vardinogianni among 500+ participants, a broad-knowledge competition by Doukas School (Oct 2019).</p></div>
           </div>
         </div>
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">🎗️</span><p>Social Impact Award — Mediterranean College</p></div>
-            <div class="award-back"><p>Awarded to Givelink for its philanthropy platform's impact in Greece — 100,000+ lives improved and clear gains in donor transparency and repeat giving.</p><a href="https://www.linkedin.com/posts/panoskokmotos_with-deep-gratitude-we-received-the-social-activity-7434221903533412352-_K6w" target="_blank" rel="noopener" class="award-back-link">Read more →</a></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>Social Impact Award, Mediterranean College</p></div>
+            <div class="award-back"><p>Awarded to Givelink for its philanthropy platform's impact in Greece, 100,000+ lives improved and clear gains in donor transparency and repeat giving.</p><a href="https://www.linkedin.com/posts/panoskokmotos_with-deep-gratitude-we-received-the-social-activity-7434221903533412352-_K6w" target="_blank" rel="noopener" class="award-back-link">Read more<span class="vh"> about Social Impact Award, Mediterranean College</span></a></div>
           </div>
         </div>
-        <div class="award-flip" data-animate>
-          <div class="award-flip-inner">
-            <div class="award-front"><span class="award-emoji">🌍</span><p>Effective Altruism Fellowship</p></div>
-            <div class="award-back"><p>Selected for the SF cohort (Jun 2026) — an 8-week program on cause prioritization, expected-value reasoning, and where marginal effort does the most good. Sharpened how we think about Givelink's own impact: which need to serve first, and how to measure good delivered per dollar rather than dollars raised.</p></div>
+        <div class="award-row">
+          <div class="award-inner">
+            <div class="award-front"><p>Effective Altruism Fellowship</p></div>
+            <div class="award-back"><p>Selected for the SF cohort (Jun 2026), an 8-week program on cause prioritization, expected-value reasoning, and where marginal effort does the most good. Sharpened how we think about Givelink's own impact: which need to serve first, and how to measure good delivered per dollar rather than dollars raised.</p></div>
           </div>
         </div>
         </div>
@@ -348,187 +330,109 @@
         <span class="press-kit-note">Headshot · Bio · Givelink logo · Key facts</span>
       </div>
       <div class="press-grid">
-        <a href="https://www.thenationalherald.com/panos-kokmotos-givelink-co-founder-on-connecting-people-vetted-nonprofits/" target="_blank" rel="noopener" class="press-card" data-animate>
-          <div class="press-thumb-placeholder">
-            <span class="ptp-label">The National Herald</span>
-          </div>
+        <a href="https://www.thenationalherald.com/panos-kokmotos-givelink-co-founder-on-connecting-people-vetted-nonprofits/" target="_blank" rel="noopener" class="press-card">
           <div class="press-outlet">The National Herald · <time>Sep 2026</time></div>
           <p class="press-headline">Panos Kokmotos, Givelink Co-Founder, on Connecting People &amp; Vetted Nonprofits</p>
-          <span class="press-arrow">→</span>
         </a>
-        <a href="https://theintrinsicgroup.libsyn.com/small-gutsy-features-givelink-giving-directly-to-nonprofits" target="_blank" rel="noopener" class="press-card" data-animate>
-          <div class="press-thumb-placeholder">
-            <span class="ptp-label">Small &amp; Gutsy podcast</span>
-          </div>
+        <a href="https://theintrinsicgroup.libsyn.com/small-gutsy-features-givelink-giving-directly-to-nonprofits" target="_blank" rel="noopener" class="press-card">
           <div class="press-outlet">Small &amp; Gutsy podcast · <time>Feb 2026</time></div>
           <p class="press-headline">Givelink: Giving Directly to Nonprofits</p>
-          <span class="press-arrow">→</span>
         </a>
-        <a href="https://www.powergame.gr/start-ups-digital/660879/ti-eide-i-erietta-kourkoulou-latsi-sti-startup-givelink/" target="_blank" rel="noopener" class="press-card" data-animate>
-          <div class="press-thumb-placeholder">
-            <span class="ptp-label">Power Game</span>
-          </div>
+        <a href="https://www.powergame.gr/start-ups-digital/660879/ti-eide-i-erietta-kourkoulou-latsi-sti-startup-givelink/" target="_blank" rel="noopener" class="press-card">
           <div class="press-outlet">Power Game · <time>May 2024</time></div>
           <p class="press-headline">What Erietta Kourkoulou Latsi Saw in Givelink</p>
-          <span class="press-arrow">→</span>
         </a>
-        <a href="https://solve.mit.edu/solutions/66625" target="_blank" rel="noopener" class="press-card" data-animate>
-          <div class="press-thumb-placeholder">
-            <span class="ptp-label">MIT Solve</span>
-          </div>
+        <a href="https://solve.mit.edu/solutions/66625" target="_blank" rel="noopener" class="press-card">
           <div class="press-outlet">MIT Solve · <time>Feb 2023</time></div>
           <p class="press-headline">Carexchange: team profile</p>
-          <span class="press-arrow">→</span>
         </a>
-        <a href="https://www.forbesgreece.gr/forbes-elliniki-ekdosi/3925981" target="_blank" rel="noopener" class="press-card" data-animate>
-          <div class="press-thumb-placeholder press-thumb-forbes">
-            <span class="ptp-icon">🏆</span>
-            <span class="ptp-label">Forbes Greece</span>
-          </div>
+        <a href="https://www.forbesgreece.gr/forbes-elliniki-ekdosi/3925981" target="_blank" rel="noopener" class="press-card">
           <div class="press-outlet">Forbes Greece</div>
           <p class="press-headline">Feature on Givelink &amp; Social Innovation</p>
-          <span class="press-arrow">→</span>
         </a>
-        <a href="https://www.athensvoice.gr/epikairotita/ellada/856803/givelink-tesseris-neoi-filodoxoun-na-allaxoun-tin-filanthropia-stin-ellada/" target="_blank" rel="noopener" class="press-card" data-animate>
-          <div class="press-thumb-placeholder press-thumb-athensvoice">
-            <span class="ptp-icon">📰</span>
-            <span class="ptp-label">Athens Voice</span>
-          </div>
+        <a href="https://www.athensvoice.gr/epikairotita/ellada/856803/givelink-tesseris-neoi-filodoxoun-na-allaxoun-tin-filanthropia-stin-ellada/" target="_blank" rel="noopener" class="press-card">
           <div class="press-outlet">Athens Voice</div>
           <p class="press-headline">Four Young Founders Looking to Change Philanthropy in Greece</p>
-          <span class="press-arrow">→</span>
         </a>
-        <a href="https://startupper.gr/top-startups-2024/" target="_blank" rel="noopener" class="press-card" data-animate>
-          <div class="press-thumb-placeholder press-thumb-startupper">
-            <span class="ptp-icon">🚀</span>
-            <span class="ptp-label">Startupper.gr</span>
-          </div>
+        <a href="https://startupper.gr/top-startups-2024/" target="_blank" rel="noopener" class="press-card">
           <div class="press-outlet">Startupper.gr</div>
           <p class="press-headline">Top Greek Startups 2024</p>
-          <span class="press-arrow">→</span>
         </a>
-        <a href="https://www.epixeiro.gr/article/278586" target="_blank" rel="noopener" class="press-card" data-animate>
-          <div class="press-thumb-placeholder press-thumb-epixeiro">
-            <span class="ptp-icon">💡</span>
-            <span class="ptp-label">Epixeiro.gr</span>
-          </div>
+        <a href="https://www.epixeiro.gr/article/278586" target="_blank" rel="noopener" class="press-card">
           <div class="press-outlet">Epixeiro.gr</div>
           <p class="press-headline">CASSINI Hackathon 2021: the Citathlon team</p>
-          <span class="press-arrow">→</span>
         </a>
-        <a href="http://patrasevents.gr/article/405865-o-17-xronos-patrinos-aristouxos-pou-egine-dektos-se-tessera-panepistimia-tis-megalis-bretanias" target="_blank" rel="noopener" class="press-card" data-animate>
-          <div class="press-thumb-placeholder press-thumb-patras">
-            <span class="ptp-icon">🎓</span>
-            <span class="ptp-label">Patras Events</span>
-          </div>
+        <a href="http://patrasevents.gr/article/405865-o-17-xronos-patrinos-aristouxos-pou-egine-dektos-se-tessera-panepistimia-tis-megalis-bretanias" target="_blank" rel="noopener" class="press-card">
           <div class="press-outlet">Patras Events</div>
           <p class="press-headline">17-Year-Old Accepted to 4 UK Universities</p>
-          <span class="press-arrow">→</span>
         </a>
-        <a href="https://www.youtube.com/watch?v=Bqod7doUSTc" target="_blank" rel="noopener" class="press-card" data-animate>
-          <div class="press-thumb-placeholder press-thumb-naftemporiki">
-            <span class="ptp-icon">📺</span>
-            <span class="ptp-label">Naftemporiki TV</span>
-          </div>
+        <a href="https://www.youtube.com/watch?v=Bqod7doUSTc" target="_blank" rel="noopener" class="press-card">
           <div class="press-outlet">Naftemporiki TV</div>
           <p class="press-headline">Interview on Givelink and social impact entrepreneurship</p>
-          <span class="press-arrow">→</span>
         </a>
-        <a href="https://open.spotify.com/episode/7gZqF0GvTeqCEkvVagGbDf" target="_blank" rel="noopener" class="press-card" data-animate>
-          <div class="press-thumb-placeholder press-thumb-podcast">
-            <span class="ptp-icon">🎙️</span>
-            <span class="ptp-label">Podtales</span>
-          </div>
+        <a href="https://open.spotify.com/episode/7gZqF0GvTeqCEkvVagGbDf" target="_blank" rel="noopener" class="press-card">
           <div class="press-outlet">Podtales Podcast</div>
           <p class="press-headline">Long-form interview on innovation and impact</p>
-          <span class="press-arrow">→</span>
         </a>
-        <a href="https://open.spotify.com/episode/7FQeYsRuotwZKmYfw6Uw3Q" target="_blank" rel="noopener" class="press-card" data-animate>
-          <div class="press-thumb-placeholder press-thumb-podcast">
-            <span class="ptp-icon">🎙️</span>
-            <span class="ptp-label">Small &amp; Gutsy</span>
-          </div>
+        <a href="https://open.spotify.com/episode/7FQeYsRuotwZKmYfw6Uw3Q" target="_blank" rel="noopener" class="press-card">
           <div class="press-outlet">Small &amp; Gutsy Podcast</div>
           <p class="press-headline">Building Givelink: Bold bets on in-kind giving</p>
-          <span class="press-arrow">→</span>
         </a>
-        <a href="https://www.capital.gr/epixeiriseis/3809115/apo-koinou-ependusi-tou-family-office-tis-eriettas-kourkoulou-latsi-kai-tou-omilou-b-basileiadi-stin-givelink/" target="_blank" rel="noopener" class="press-card" data-animate>
-          <div class="press-thumb-placeholder press-thumb-epixeiro">
-            <span class="ptp-icon">💼</span>
-            <span class="ptp-label">Capital.gr</span>
-          </div>
+        <a href="https://www.capital.gr/epixeiriseis/3809115/apo-koinou-ependusi-tou-family-office-tis-eriettas-kourkoulou-latsi-kai-tou-omilou-b-basileiadi-stin-givelink/" target="_blank" rel="noopener" class="press-card">
           <div class="press-outlet">Capital.gr</div>
           <p class="press-headline">Joint Investment in Givelink by Kourkoulou-Latsi Family Office &amp; Vassiliadis Group</p>
-          <span class="press-arrow">→</span>
         </a>
-        <a href="https://www.youtube.com/watch?v=p0-PQpb5Zd0" target="_blank" rel="noopener" class="press-card" data-animate>
-          <div class="press-thumb-placeholder press-thumb-podcast">
-            <span class="ptp-icon">🎙️</span>
-            <span class="ptp-label">Nonprofit Leadership</span>
-          </div>
+        <a href="https://www.youtube.com/watch?v=p0-PQpb5Zd0" target="_blank" rel="noopener" class="press-card">
           <div class="press-outlet">Nonprofit Leadership Podcast</div>
-          <p class="press-headline">How Transparency Can Improve Donor Retention — with Antonis Politis, on a 60% lift in annual giving</p>
-          <span class="press-arrow">→</span>
+          <p class="press-headline">How Transparency Can Improve Donor Retention, with Antonis Politis, on a 60% lift in annual giving</p>
         </a>
-        <a href="https://www.youtube.com/watch?v=XUO7hnnFmHY" target="_blank" rel="noopener" class="press-card" data-animate>
-          <div class="press-thumb-placeholder press-thumb-podcast">
-            <span class="ptp-icon">🎙️</span>
-            <span class="ptp-label">Double the Donation</span>
-          </div>
+        <a href="https://www.youtube.com/watch?v=XUO7hnnFmHY" target="_blank" rel="noopener" class="press-card">
           <div class="press-outlet">Double the Donation</div>
           <p class="press-headline">Beyond Cash Gifts: How to Grow In-Kind and Financial Support</p>
-          <span class="press-arrow">→</span>
         </a>
       </div>
-      <p class="press-swipe-hint">← Swipe to see more coverage →</p>
 
       <h3 class="press-sub-heading">Leadership &amp; Community</h3>
       <div class="leadership-cards">
-        <div class="leadership-card" data-animate>
-          <div class="lc-icon">🌐</div>
+        <div class="leadership-card">
           <div class="lc-body">
             <strong>Global Shaper</strong>
             <span>World Economic Forum · San Francisco Hub</span>
             <p class="lc-date">Dec 2025 – Present</p>
           </div>
         </div>
-        <div class="leadership-card" data-animate>
-          <div class="lc-icon">⚡</div>
+        <div class="leadership-card">
           <div class="lc-body">
             <strong>Executive Board Member</strong>
             <span>Social Impact SF</span>
             <p class="lc-date">Jan 2026 – Present</p>
           </div>
         </div>
-        <div class="leadership-card" data-animate>
-          <div class="lc-icon">🎓</div>
+        <div class="leadership-card">
           <div class="lc-body">
             <strong>Mentor &amp; International Team</strong>
             <span>EESTEC · 6 countries</span>
             <p class="lc-date">2021 – 2023</p>
           </div>
         </div>
-        <div class="leadership-card" data-animate>
-          <div class="lc-icon">🧠</div>
+        <div class="leadership-card">
           <div class="lc-body">
             <strong>Mensa Member</strong>
             <span>Top 2% IQ globally</span>
             <p class="lc-date">132+ IQ requirement</p>
           </div>
         </div>
-        <div class="leadership-card" data-animate>
-          <div class="lc-icon">🎓</div>
+        <div class="leadership-card">
           <div class="lc-body">
             <strong>MBA Mentor</strong>
-            <span>University of the Aegean — Youngest mentor in the programme</span>
-            <p class="lc-date"><a href="https://mba.aegean.gr/mentores/" target="_blank" rel="noopener" style="color:var(--blue);">View profile →</a></p>
+            <span>University of the Aegean, Youngest mentor in the programme</span>
+            <p class="lc-date"><a href="https://mba.aegean.gr/mentores/" target="_blank" rel="noopener" style="color:var(--blue);">View profile</a></p>
           </div>
         </div>
-        <div class="leadership-card" data-animate>
-          <div class="lc-icon">🤖</div>
+        <div class="leadership-card">
           <div class="lc-body">
             <strong>Member</strong>
-            <span>AICatalyst — Responsible &amp; Ethical AI in Greece</span>
+            <span>AICatalyst, Responsible &amp; Ethical AI in Greece</span>
             <p class="lc-date">Oct 2025 – Present</p>
           </div>
         </div>
@@ -536,16 +440,16 @@
 
       <h3 class="press-sub-heading">Programs &amp; Memberships</h3>
       <div class="programs-grid-new">
-        <div class="prog-card">🏛️ <span>MIT Startup Smart</span></div>
-        <div class="prog-card">💼 <span>Genesis Ventures Founders Club</span></div>
-        <div class="prog-card">🇪🇺 <span>Erasmus for Young Entrepreneurs</span></div>
-        <div class="prog-card">🤖 <span>AI Catalyst</span></div>
-        <div class="prog-card">🍊 <span>Orange Grove Accelerator</span></div>
-        <div class="prog-card">🌱 <span>Impact Accelerator</span></div>
-        <div class="prog-card">🏆 <span>Forbes 30U30 Greece Club</span></div>
-        <div class="prog-card">🇧🇪 <span>European Commission Brussels</span></div>
-        <div class="prog-card">🎖️ <span>Mediterranean College Award</span></div>
-        <div class="prog-card">❤️ <span>Startups Voluntary Action Award</span></div>
+        <div class="prog-card"><span>MIT Startup Smart</span></div>
+        <div class="prog-card"><span>Genesis Ventures Founders Club</span></div>
+        <div class="prog-card"><span>Erasmus for Young Entrepreneurs</span></div>
+        <div class="prog-card"><span>AI Catalyst</span></div>
+        <div class="prog-card"><span>Orange Grove Accelerator</span></div>
+        <div class="prog-card"><span>Impact Accelerator</span></div>
+        <div class="prog-card"><span>Forbes 30U30 Greece Club</span></div>
+        <div class="prog-card"><span>European Commission Brussels</span></div>
+        <div class="prog-card"><span>Mediterranean College Award</span></div>
+        <div class="prog-card"><span>Startups Voluntary Action Award</span></div>
       </div>
     </div>
   </section>
@@ -560,7 +464,7 @@
       <p class="social-platform-label"><svg viewBox="0 0 24 24" fill="#0A66C2" width="16" height="16"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg> LinkedIn</p>
       <div class="li-posts-grid">
 
-        <a href="https://www.linkedin.com/posts/panoskokmotos_%CF%80%CE%AE%CF%81%CE%B1-%CF%80%CF%84%CF%85%CF%87%CE%AF%CE%BF-%CE%B1%CE%BB%CE%BB%CE%AC-%CE%B4%CE%B5%CE%BD-%CE%B5%CE%AF%CE%BD%CE%B1%CE%B9-%CE%B1%CF%85%CF%84%CF%8C-%CF%80%CE%BF%CF%85-activity-7370778732346818560-Tswl" target="_blank" rel="noopener" class="li-card" data-animate>
+        <a href="https://www.linkedin.com/posts/panoskokmotos_%CF%80%CE%AE%CF%81%CE%B1-%CF%80%CF%84%CF%85%CF%87%CE%AF%CE%BF-%CE%B1%CE%BB%CE%BB%CE%AC-%CE%B4%CE%B5%CE%BD-%CE%B5%CE%AF%CE%BD%CE%B1%CE%B9-%CE%B1%CF%85%CF%84%CF%8C-%CF%80%CE%BF%CF%85-activity-7370778732346818560-Tswl" target="_blank" rel="noopener" class="li-card">
           <div class="li-card-header">
             <picture>
               <img src="/assets/avatar.jpg" alt="Panos Kokmotos" class="li-avatar" loading="lazy" />
@@ -568,15 +472,14 @@
             <div class="li-author">
               <strong>Panos Kokmotos</strong>
               <span>Co-Founder &amp; COO at Givelink</span>
-              <span class="li-date">Graduation Reflection 🎓</span>
+              <span class="li-date">Graduation Reflection </span>
             </div>
             <svg class="li-icon" viewBox="0 0 24 24" fill="#0A66C2" width="22" height="22"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
           </div>
-          <p class="li-text">"I got the degree — but that's not the point."<br><br>A personal post about growth beyond titles, consistency through uncertainty, and why character matters more than credentials in the long run.</p>
-          <span class="li-cta">View Post →</span>
+          <p class="li-text">"I got the degree, but that's not the point."<br><br>A personal post about growth beyond titles, consistency through uncertainty, and why character matters more than credentials in the long run.</p>
         </a>
 
-        <a href="https://www.linkedin.com/posts/panoskokmotos_%CF%80%CE%AE%CE%B3%CE%B1%CE%BC%CE%B5-%CF%83%CF%84%CE%BF-dragons-den-%CE%B3%CE%B9%CE%B1-%CE%BA%CE%AC%CF%84%CE%B9-%CF%80%CE%B9%CE%BF-activity-7325845789828689920-4-Kk" target="_blank" rel="noopener" class="li-card" data-animate>
+        <a href="https://www.linkedin.com/posts/panoskokmotos_%CF%80%CE%AE%CE%B3%CE%B1%CE%BC%CE%B5-%CF%83%CF%84%CE%BF-dragons-den-%CE%B3%CE%B9%CE%B1-%CE%BA%CE%AC%CF%84%CE%B9-%CF%80%CE%B9%CE%BF-activity-7325845789828689920-4-Kk" target="_blank" rel="noopener" class="li-card">
           <div class="li-card-header">
             <picture>
               <img src="/assets/avatar.jpg" alt="Panos Kokmotos" class="li-avatar" loading="lazy" />
@@ -584,15 +487,14 @@
             <div class="li-author">
               <strong>Panos Kokmotos</strong>
               <span>Co-Founder &amp; COO at Givelink</span>
-              <span class="li-date">Dragons' Den Story 🐉</span>
+              <span class="li-date">Dragons' Den Story </span>
             </div>
             <svg class="li-icon" viewBox="0 0 24 24" fill="#0A66C2" width="22" height="22"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
           </div>
-          <p class="li-text">A behind-the-scenes look at our Dragons' Den journey — showing up prepared, staying true to mission, and turning a TV moment into long-term momentum for Givelink.</p>
-          <span class="li-cta">View Post →</span>
+          <p class="li-text">A behind-the-scenes look at our Dragons' Den journey, showing up prepared, staying true to mission, and turning a TV moment into long-term momentum for Givelink.</p>
         </a>
 
-        <a href="https://www.linkedin.com/posts/panoskokmotos_forbes-forbes30under30-startups-activity-7127621791245582336-RT6X" target="_blank" rel="noopener" class="li-card" data-animate>
+        <a href="https://www.linkedin.com/posts/panoskokmotos_forbes-forbes30under30-startups-activity-7127621791245582336-RT6X" target="_blank" rel="noopener" class="li-card">
           <div class="li-card-header">
             <picture>
               <img src="/assets/avatar.jpg" alt="Panos Kokmotos" class="li-avatar" loading="lazy" />
@@ -600,16 +502,15 @@
             <div class="li-author">
               <strong>Panos Kokmotos</strong>
               <span>Co-Founder &amp; COO at Givelink</span>
-              <span class="li-date">Forbes 30 Under 30 🏆</span>
+              <span class="li-date">Forbes 30 Under 30 </span>
             </div>
             <svg class="li-icon" viewBox="0 0 24 24" fill="#0A66C2" width="22" height="22"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
           </div>
           <p class="li-text">A milestone post on being recognized by Forbes 30 Under 30 and what it means for the Givelink mission: scaling impact, earning trust, and building with purpose.</p>
-          <span class="li-cta">View Post →</span>
         </a>
 
       </div>
-      <div style="text-align:center;margin-top:32px">
+      <div style="margin-top:32px">
         <a href="https://www.linkedin.com/in/panoskokmotos/" target="_blank" rel="noopener" class="btn btn-linkedin-follow"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg> Follow on LinkedIn</a>
       </div>
 
@@ -618,7 +519,7 @@
   <!-- ── Posts on X ── -->
   <section id="x-posts" class="section-alt">
     <div class="container">
-      <div class="tweets-section" data-animate>
+      <div class="tweets-section">
         <p class="section-eyebrow" style="margin-bottom:16px">On 𝕏 / Twitter</p>
         <div class="tweets-grid">
           <blockquote class="twitter-tweet" data-theme="dark">
@@ -631,7 +532,7 @@
             <a href="https://x.com/panoskokmotoss/status/1951736148931559831" aria-label="Post by Panos Kokmotos on X"></a>
           </blockquote>
         </div>
-        <p style="text-align:center;margin-top:16px"><a href="https://x.com/panoskokmotoss" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Follow @panoskokmotoss →</a></p>
+        <p style="margin-top:16px"><a href="https://x.com/panoskokmotoss" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Follow @panoskokmotoss</a></p>
       </div>
       <!-- X/Twitter timeline: load widgets.js lazily so it never blocks initial paint -->
       <script>
@@ -686,11 +587,9 @@
 <!-- include:chat -->
   <!-- ── AI Chat Widget ── -->
   <div class="chat-widget" id="chatWidget">
-    <div class="chat-nudge" id="chatNudge">Ask me anything! ✦</div>
     <button class="chat-toggle" id="chatToggle" aria-label="Chat with Panos AI">
       <svg class="chat-icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
       <svg class="chat-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-      <span class="chat-badge">AI</span>
     </button>
     <div class="chat-panel" id="chatPanel">
       <div class="chat-header">
@@ -716,28 +615,24 @@
       </div>
       <div class="chat-messages" id="chatMessages">
         <div class="chat-msg bot">
-          <p>👋 Hi! I'm Panos's AI assistant. Ask me anything about his work, Givelink, the podcast, or how to get in touch!</p>
+          <p>Hi. I'm Panos's AI assistant. Ask me anything about his work, Givelink, the podcast, or how to reach the real one.</p>
         </div>
       </div>
       <div class="chat-starters" id="chatStarters">
         <p class="chat-starters-label">Ask me anything</p>
         <button class="chat-starter-chip" onclick="useChatStarter(this)">
-          <span class="csc-icon">🚀</span>
           <span class="csc-text">How does Givelink work?</span>
           <svg class="csc-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </button>
         <button class="chat-starter-chip" onclick="useChatStarter(this)">
-          <span class="csc-icon">🤝</span>
           <span class="csc-text">Can I partner or invest?</span>
           <svg class="csc-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </button>
         <button class="chat-starter-chip" onclick="useChatStarter(this)">
-          <span class="csc-icon">🎙️</span>
           <span class="csc-text">Tell me about the podcast</span>
           <svg class="csc-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </button>
         <button class="chat-starter-chip" onclick="useChatStarter(this)">
-          <span class="csc-icon">📅</span>
           <span class="csc-text">How can I book a call?</span>
           <svg class="csc-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </button>
@@ -755,9 +650,8 @@
     </div>
   </div>
 <!-- /include:chat -->
-  <script src="/shared.js?v=20261229"></script>
-  <script src="script.min.js?v=20261229"></script>
-  <script>window.__lazyChat="/chat.min.js?v=20261229";</script>
-  <script src="/assets/page-object.js?v=20261229" defer></script>
+  <script src="/shared.js?v=20261230"></script>
+  <script src="script.min.js?v=20261230"></script>
+  <script>window.__lazyChat="/chat.min.js?v=20261230";</script>
 </body>
 </html>
