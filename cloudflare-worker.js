@@ -33,7 +33,7 @@ GIVELINK (Co-Founder & COO, 2022–present):
 - Links: givelink.app, App Store, Play Store
 
 ENTREPRENEURSHIP TALKS (Co-Founder & Host, 2020–present):
-- Podcast on Spotify, Apple Podcasts & YouTube · 350,000+ views · 60+ episodes · 2,500+ subscribers
+- Podcast on Spotify, Apple Podcasts & YouTube · 500,000+ views · 60+ episodes · 2,500+ subscribers
 - Spotify: open.spotify.com/show/3R2F6kjvzVh1QXmTvmUQEu
 - Apple Podcasts: podcasts.apple.com/gr/podcast/entrepreneurship-talks/id1686587675
 
