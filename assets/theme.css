@@ -409,7 +409,7 @@ a.lab-card:hover > h3 { color: var(--heart) !important; }
 .bnr-label, .books-category-title { font: 700 1.6rem/1.2 var(--font) !important; letter-spacing: -.015em !important; text-transform: none !important; color: var(--navy) !important; margin: 0 0 22px !important; }
 .books-now-reading, .books-category { background: none !important; border: 0 !important; padding: 0 !important; margin: 0 0 72px !important; }
 .books-grid { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)) !important; gap: 44px 32px !important; }
-.book-card { overflow: visible !important; } .bnr-card { padding: 0 !important; gap: 26px !important; }
+.book-card { overflow: visible !important; padding: 0 !important; } .bnr-card { padding: 0 !important; gap: 26px !important; }
 .book-cover-wrap, .bnr-cover-wrap { background: none !important; border: 0 !important; padding: 0 !important; border-radius: 0 !important; box-shadow: none !important; height: 250px !important; width: auto !important; aspect-ratio: auto !important; display: flex !important; align-items: flex-end; justify-content: flex-start !important; overflow: visible !important; }
 .bnr-cover-wrap { height: 210px !important; flex: 0 0 auto !important; }
 .book-cover-img, .bnr-cover-img { height: 100% !important; width: auto !important; max-width: 100% !important; object-fit: contain !important; object-position: left bottom; border-radius: 2px !important; box-shadow: 0 1px 2px rgba(23,32,63,.3), 0 10px 22px rgba(23,32,63,.18) !important; transform: none !important; }
@@ -448,7 +448,7 @@ a.lab-card:hover > h3 { color: var(--heart) !important; }
   :is(.now-page-content, .open-to-card, .award-inner, .lc-body, .lab-card) > * { grid-column: 1 !important; grid-row: auto !important; }
   .milestone { grid-template-columns: 56px minmax(0, 1fr) !important; gap: 4px 12px !important; }
   .about-grid, .projects-grid { grid-template-columns: minmax(0, 1fr) !important; gap: 36px !important; }
-  .books-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 36px 20px !important; } .book-cover-wrap { height: 210px !important; }
+  .books-grid, .books-category .books-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 36px 20px !important; } .book-cover-wrap { height: 210px !important; }
   .podcast-stats-strip { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
