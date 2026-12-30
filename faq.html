@@ -51,11 +51,15 @@
   <meta name="twitter:image" content="https://panoskokmotos.com/og-image.png" />
   <meta name="twitter:creator" content="@panoskokmotoss" />
   <!-- DNS prefetch for external domains -->
-  <link rel="stylesheet" href="style.min.css?v=20261231" />
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="style.min.css?v=20261232" />
 <!-- include:theme -->
-  <link rel="preload" href="/assets/fonts/commissioner-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/assets/theme.css?v=20261231" />
-  <script src="/assets/theme.js?v=20261231" defer></script>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" /></noscript>
+  <link rel="stylesheet" href="/assets/theme.css?v=20261232" />
+  <script src="/assets/theme.js?v=20261232" defer></script>
 <!-- /include:theme -->
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="180x180" href="assets/favicon-180.png" />
@@ -89,7 +93,7 @@
    "name": "What is Givelink and how does it work?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Givelink is an in-kind donation platform that lets donors shop the specific goods nonprofits need most, from food to hygiene products, with step-by-step delivery tracking, delivery photos from nonprofits, and real impact stories. Instead of cash donations, you give exactly what's needed."
+    "text": "Givelink is an in-kind donation platform that lets donors shop the specific goods nonprofits need most — from food to hygiene products — with step-by-step delivery tracking, delivery photos from nonprofits, and real impact stories. Instead of cash donations, you give exactly what's needed."
    }
   },
   {
@@ -177,7 +181,7 @@
    "name": "Is Panos available for speaking engagements?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Yes. Panos speaks on entrepreneurship, social impact, in-kind giving, AI, and the future of philanthropy. He has spoken at university events, startup competitions, and community forums across Europe and the US. Reach out via email or book a call to discuss your event."
+    "text": "Yes — Panos speaks on entrepreneurship, social impact, in-kind giving, AI, and the future of philanthropy. He has spoken at university events, startup competitions, and community forums across Europe and the US. Reach out via email or book a call to discuss your event."
    }
   },
   {
@@ -193,7 +197,7 @@
    "name": "How can I invest in or partner with Givelink?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Givelink is actively expanding in the US market and is open to conversations with aligned investors and strategic partners, especially nonprofits, foundations, and corporate CSR teams. If you believe in the future of in-kind giving, book a call or email panagiotis.kokmotoss@gmail.com to start a conversation."
+    "text": "Givelink is actively expanding in the US market and is open to conversations with aligned investors and strategic partners — especially nonprofits, foundations, and corporate CSR teams. If you believe in the future of in-kind giving, book a call or email panagiotis.kokmotoss@gmail.com to start a conversation."
    }
   }
  ]
@@ -250,32 +254,44 @@
   </script>
 <!-- /include:cookie-banner -->
 
-<a href="#main" class="skip-to-content">Skip to content</a>
+  <!-- Page Loader -->
+  <div id="page-loader" aria-hidden="true">
+    <div class="loader-inner">
+      <img src="/assets/pk-coin.webp" width="88" height="88" alt="" style="display:block;width:88px;height:88px" />
+    </div>
+    <p class="loader-tagline">panoskokmotos.com</p>
+  </div>
+
+  <a href="#main" class="skip-to-content">Skip to content</a>
+
+  <!-- Progress Bar -->
+  <div id="progress-bar"></div>
 
 <!-- include:nav -->
   <!-- ── Navbar ── -->
   <header>
   <nav id="navbar" aria-label="Main">
     <div class="nav-inner">
-      <a href="/" class="nav-logo" aria-label="Panos Kokmotos, home">
+      <a href="/" class="nav-logo" aria-label="pk. Panos Kokmotos, home">
+        <span class="nav-mark" aria-hidden="true">pk<i>.</i></span>
         <span class="nav-logo-name">Panos Kokmotos</span>
       </a>
       <ul class="nav-links">
-        <li><a href="/blog/" class="nav-link">Writing</a></li>
-        <li><a href="/worth-keeping" class="nav-link">Worth keeping</a></li>
         <li><a href="/about" class="nav-link">About</a></li>
         <li><a href="/work" class="nav-link">Work with me</a></li>
+        <li><a href="/press" class="nav-link">Press</a></li>
+        <li><a href="/blog/" class="nav-link">Writing</a></li>
         <li class="nav-more"><button type="button" class="nav-more-btn" aria-expanded="false" aria-haspopup="true">More <span aria-hidden="true">▾</span></button>
           <ul class="nav-more-menu">
             <li><a href="/now">Now</a></li>
-            <li><a href="/beliefs">Beliefs</a></li>
+            <li><a href="/worth-keeping">Worth keeping</a></li>
             <li><a href="/books">Books</a></li>
             <li><a href="/watch">Watch</a></li>
-            <li><a href="/press">Press</a></li>
+            <li><a href="/beliefs">Beliefs</a></li>
             <li><a href="https://tools.panoskokmotos.com/compass/#/">AI Tools</a></li>
           </ul>
         </li>
-        <li><a href="/goal" class="nav-cta">Let's talk</a></li>
+        <li><a href="/goal" class="nav-cta">Let's Talk →</a></li>
       </ul>
       <div class="nav-controls">
         <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -290,23 +306,24 @@
           </button>
         </div>
         <ul class="nav-mobile-links">
-          <li><a href="/blog/">Writing</a></li>
-          <li><a href="/worth-keeping">Worth keeping</a></li>
           <li><a href="/about">About</a></li>
           <li><a href="/work">Work with me</a></li>
+          <li><a href="/press">Press</a></li>
+          <li><a href="/blog/">Writing</a></li>
+          <li><a href="/watch">Watch</a></li>
+          <li><a href="/worth-keeping">Worth keeping</a></li>
+          <li><a href="/books">Books</a></li>
           <li><a href="/now">Now</a></li>
           <li><a href="/beliefs">Beliefs</a></li>
-          <li><a href="/books">Books</a></li>
-          <li><a href="/watch">Watch</a></li>
-          <li><a href="/press">Press</a></li>
           <li><a href="https://tools.panoskokmotos.com/compass/#/">AI Tools</a></li>
-          <li><a href="/goal">Let's talk</a></li>
+          <li><a href="/goal">Let's Talk</a></li>
         </ul>
         <div class="nav-mobile-socials">
           <a href="https://www.linkedin.com/in/panoskokmotos/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
           <a href="https://x.com/panoskokmotoss" target="_blank" rel="noopener" aria-label="X / Twitter"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
           <a href="https://www.instagram.com/p.kokmotos/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5z"/><path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4z"/><circle cx="17.25" cy="6.75" r="1.2"/></svg></a>
         </div>
+        <a href="/goal" class="nav-mobile-cta">📅 Let's Talk</a>
       </div>
     </div>
   </nav>
@@ -316,12 +333,12 @@
   <main id="main" role="main">
 
   <!-- ── Page Hero ── -->
-  <section id="faq-hero">
+  <section id="faq-hero" style="padding: 120px 0 40px; text-align: center;">
     <div class="container">
       <p class="section-eyebrow">FAQ</p>
       <h1 class="section-heading">Questions people ask me</h1>
-      <p class="books-sub">Who this site is for, and answers to the most common questions.</p>
-      <p class="books-sub">By Panos Kokmotos · Last updated <time datetime="2026-12-03">December 2026</time></p>
+      <p class="books-sub" style="max-width:640px;margin:0 auto;">Who this site is for, and answers to the most common questions.</p>
+      <p class="books-sub" style="max-width:640px;margin:12px auto 0;font-size:.9rem;">By Panos Kokmotos · Last updated <time datetime="2026-12-03">December 2026</time></p>
     </div>
   </section>
 
@@ -338,9 +355,9 @@
         <div class="for-you-item">You're a founder navigating a hard moment and need to talk to someone who gets it</div>
         <div class="for-you-item">You Googled me before a meeting and wanted to understand what actually drives me</div>
         <div class="for-you-item">You're Greek (or from Southern Europe) and building something ambitious outside your comfort zone</div>
-        <div class="for-you-item">You've been told your idea is too idealistic, and you kept building it anyway</div>
+        <div class="for-you-item">You've been told your idea is too idealistic — and you kept building it anyway</div>
       </div>
-      <p class="for-you-not">It's probably <em>not</em> for you if you want a polished pitch deck: that's <a href="https://givelink.app" target="_blank" rel="noopener">Givelink.app</a>.</p>
+      <p class="for-you-not">It's probably <em>not</em> for you if you want a polished pitch deck — that's <a href="https://givelink.app" target="_blank" rel="noopener">Givelink.app</a>.</p>
     </div>
   </section>
 
@@ -350,95 +367,95 @@
       <p class="section-eyebrow">FAQ</p>
       <h2 class="section-heading">Frequently Asked Questions</h2>
       <div class="faq-list" id="faqList">
-        <div class="faq-item">
+        <div class="faq-item" data-animate>
           <h3 class="faq-h" style="margin:0;font:inherit;letter-spacing:inherit">
           <button class="faq-q" aria-expanded="false">Who is Panos Kokmotos?<span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="10" height="10"><polyline points="3 5 8 11 13 5"/></svg></span></button>
           </h3>
           <div class="faq-a"><p>Panos Kokmotos (Panagiotis Kokmotos) is a Greek entrepreneur and the co-founder and COO of <a href="https://givelink.app/en" target="_blank" rel="noopener">Givelink</a>, an in-kind donation platform where donors buy items from a nonprofit's own wishlist and see a delivery photo when the nonprofit sends one. He was named to Forbes 30 Under 30 Greece in 2024, is a WEF Global Shaper in San Francisco, and splits his time between Athens and San Francisco. He co-founded the Entrepreneurship Talks podcast and led the Greek translation of the <a href="https://zechub.wiki/el" target="_blank" rel="noopener">ZecHub</a> Zcash wiki.</p><button class="faq-followup-btn" onclick="faqOpenChat('Who is Panos Kokmotos?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item" data-animate>
           <h3 class="faq-h" style="margin:0;font:inherit;letter-spacing:inherit">
           <button class="faq-q" aria-expanded="false">What is Givelink and how does it work?<span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="10" height="10"><polyline points="3 5 8 11 13 5"/></svg></span></button>
           </h3>
-          <div class="faq-a"><p>Givelink is an in-kind donation platform that lets donors shop the specific goods nonprofits need most, from food to hygiene products, with step-by-step delivery tracking, delivery photos from nonprofits, and real impact stories. Instead of cash donations, you give exactly what's needed. <a href="https://givelink.app/en" target="_blank" rel="noopener">Visit givelink.app</a></p><button class="faq-followup-btn" onclick="faqOpenChat('What makes Givelink different from other donation platforms?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
+          <div class="faq-a"><p>Givelink is an in-kind donation platform that lets donors shop the specific goods nonprofits need most — from food to hygiene products — with step-by-step delivery tracking, delivery photos from nonprofits, and real impact stories. Instead of cash donations, you give exactly what's needed. <a href="https://givelink.app/en" target="_blank" rel="noopener">Visit givelink.app →</a></p><button class="faq-followup-btn" onclick="faqOpenChat('What makes Givelink different from other donation platforms?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item" data-animate>
           <h3 class="faq-h" style="margin:0;font:inherit;letter-spacing:inherit">
           <button class="faq-q" aria-expanded="false">What does Panos Kokmotos think about AI and philanthropy?<span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="10" height="10"><polyline points="3 5 8 11 13 5"/></svg></span></button>
           </h3>
           <div class="faq-a"><p>Panos argues that AI and AGI can solve problems end to end, and that the future of philanthropy is making sure everyone gets the basics, has a say and is still needed. He sets out the case, with sources, on the page <a href="/philanthropy-and-ai">The future of philanthropy in the age of AI</a>.</p><button class="faq-followup-btn" onclick="faqOpenChat('What does Panos Kokmotos think about AI and philanthropy?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item" data-animate>
           <h3 class="faq-h" style="margin:0;font:inherit;letter-spacing:inherit">
           <button class="faq-q" aria-expanded="false">Who founded Givelink?<span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="10" height="10"><polyline points="3 5 8 11 13 5"/></svg></span></button>
           </h3>
           <div class="faq-a"><p>Givelink was co-founded by Panos Kokmotos, Anthony (Antonis) Politis and Alex Karagiannis in July 2022 in Patras, Greece. Panos serves as Co-Founder and COO. The platform has raised a €450K pre-seed round including LATSCO Family Office and V Group, and has helped 140,000+ people across Greece and the US.</p><button class="faq-followup-btn" onclick="faqOpenChat('Who founded Givelink?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item" data-animate>
           <h3 class="faq-h" style="margin:0;font:inherit;letter-spacing:inherit">
           <button class="faq-q" aria-expanded="false">How did Givelink start?<span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="10" height="10"><polyline points="3 5 8 11 13 5"/></svg></span></button>
           </h3>
-          <div class="faq-a"><p>Givelink started in 2022, when Panos was a university student in Patras, Greece. He co-founded the platform to let donors shop the exact goods nonprofits need, rather than donating cash. Givelink launched in the US, in the Bay Area, in September 2025. <a href="/about">Read the full story</a></p><button class="faq-followup-btn" onclick="faqOpenChat('How did Givelink start?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
+          <div class="faq-a"><p>Givelink started in 2022, when Panos was a university student in Patras, Greece. He co-founded the platform to let donors shop the exact goods nonprofits need, rather than donating cash. Givelink launched in the US, in the Bay Area, in September 2025. <a href="/about">Read the full story →</a></p><button class="faq-followup-btn" onclick="faqOpenChat('How did Givelink start?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item" data-animate>
           <h3 class="faq-h" style="margin:0;font:inherit;letter-spacing:inherit">
           <button class="faq-q" aria-expanded="false">What is in-kind donation?<span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="10" height="10"><polyline points="3 5 8 11 13 5"/></svg></span></button>
           </h3>
           <div class="faq-a"><p>An in-kind donation is a gift of goods or services instead of cash. The donor gives products from the nonprofit's own list, such as food, clothing or hygiene supplies. Givelink lets donors make in-kind gifts online and see a photo when the items arrive.</p><button class="faq-followup-btn" onclick="faqOpenChat('What is in-kind donation?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item" data-animate>
           <h3 class="faq-h" style="margin:0;font:inherit;letter-spacing:inherit">
           <button class="faq-q" aria-expanded="false">What awards and recognition has Panos received?<span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="10" height="10"><polyline points="3 5 8 11 13 5"/></svg></span></button>
           </h3>
           <div class="faq-a"><p>Panos has been named to <strong>Forbes 30 Under 30 Greece 2024</strong>, recognized as a <strong>WEF Global Shaper</strong> (San Francisco Hub), reached <strong>Top 4 in Europe at GSEA 2023</strong>, won the <strong>Pappajohn Business Plan Competition</strong>, and was selected among Europe's <strong>Top 15 Young Innovators</strong> by World Summit Awards Global, among other recognitions.</p><button class="faq-followup-btn" onclick="faqOpenChat('Which award meant the most to Panos and why?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item" data-animate>
           <h3 class="faq-h" style="margin:0;font:inherit;letter-spacing:inherit">
           <button class="faq-q" aria-expanded="false">What has Panos Kokmotos been featured in?<span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="10" height="10"><polyline points="3 5 8 11 13 5"/></svg></span></button>
           </h3>
           <div class="faq-a"><p>Panos has been featured in Forbes (30 Under 30 Greece), Athens Voice and Dragons' Den Greece, and recognised by the World Economic Forum as a Global Shaper. See <a href="/press">Press</a> and <a href="/watch">Watch</a>.</p><button class="faq-followup-btn" onclick="faqOpenChat('What has Panos Kokmotos been featured in?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item" data-animate>
           <h3 class="faq-h" style="margin:0;font:inherit;letter-spacing:inherit">
           <button class="faq-q" aria-expanded="false">Where is Panos based?<span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="10" height="10"><polyline points="3 5 8 11 13 5"/></svg></span></button>
           </h3>
           <div class="faq-a"><p>Panos splits his time between <strong>San Francisco, USA</strong> (where he's scaling Givelink and active in the WEF Global Shapers SF Hub) and <strong>Athens/Patras, Greece</strong> (where Entrepreneurship Talks and key partnerships are based). He's available for remote conversations globally and in-person meetings in both locations.</p><button class="faq-followup-btn" onclick="faqOpenChat('What is Panos focused on right now in San Francisco?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item" data-animate>
           <h3 class="faq-h" style="margin:0;font:inherit;letter-spacing:inherit">
           <button class="faq-q" aria-expanded="false">Where did Panos Kokmotos study?<span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="10" height="10"><polyline points="3 5 8 11 13 5"/></svg></span></button>
           </h3>
           <div class="faq-a"><p>Panos studied Mechanical Engineering (M.Eng) at the University of Patras, Greece, finishing in the top 3% of his class. He also spent an Erasmus semester at UPC Barcelona studying Technology and Engineering Management.</p><button class="faq-followup-btn" onclick="faqOpenChat('Where did Panos Kokmotos study?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item" data-animate>
           <h3 class="faq-h" style="margin:0;font:inherit;letter-spacing:inherit">
           <button class="faq-q" aria-expanded="false">What is Entrepreneurship Talks?<span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="10" height="10"><polyline points="3 5 8 11 13 5"/></svg></span></button>
           </h3>
           <div class="faq-a"><p>Entrepreneurship Talks is a long-form podcast and community Panos co-founded in 2020, featuring conversations with founders, investors, and changemakers. With 60+ episodes, 500K+ views, 5+ live events, and a $100K+ grant secured, it has become one of Greece's leading entrepreneurship media platforms. Listen on <a href="https://open.spotify.com/show/3R2F6kjvzVh1QXmTvmUQEu" target="_blank" rel="noopener">Spotify</a> or <a href="https://www.youtube.com/@Entrepreneurship_Talks" target="_blank" rel="noopener">YouTube</a>.</p><button class="faq-followup-btn" onclick="faqOpenChat('Who are the most memorable guests on Entrepreneurship Talks?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item" data-animate>
           <h3 class="faq-h" style="margin:0;font:inherit;letter-spacing:inherit">
           <button class="faq-q" aria-expanded="false">Does Panos Kokmotos write?<span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="10" height="10"><polyline points="3 5 8 11 13 5"/></svg></span></button>
           </h3>
           <div class="faq-a"><p>Yes. He publishes essays on this site under <a href="/blog/">Writing</a>, such as <a href="/ai-agents">How I run Givelink with AI agents</a>, and longer pieces on <a href="https://panoskokmotos.substack.com" target="_blank" rel="noopener">Substack</a>.</p><button class="faq-followup-btn" onclick="faqOpenChat('Does Panos Kokmotos write?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item" data-animate>
           <h3 class="faq-h" style="margin:0;font:inherit;letter-spacing:inherit">
           <button class="faq-q" aria-expanded="false">Is Panos available for speaking engagements?<span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="10" height="10"><polyline points="3 5 8 11 13 5"/></svg></span></button>
           </h3>
-          <div class="faq-a"><p>Yes. Panos speaks on entrepreneurship, social impact, in-kind giving, AI, and the future of philanthropy. He has spoken at university events, startup competitions, and community forums across Europe and the US. Reach out via <a href="mailto:panagiotis.kokmotoss@gmail.com">email</a> or <a href="https://tidycal.com/givelink/panos" target="_blank" rel="noopener">book a call</a> to discuss your event.</p><button class="faq-followup-btn" onclick="faqOpenChat('What speaking topics is Panos most passionate about?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
+          <div class="faq-a"><p>Yes — Panos speaks on entrepreneurship, social impact, in-kind giving, AI, and the future of philanthropy. He has spoken at university events, startup competitions, and community forums across Europe and the US. Reach out via <a href="mailto:panagiotis.kokmotoss@gmail.com">email</a> or <a href="https://tidycal.com/givelink/panos" target="_blank" rel="noopener">book a call</a> to discuss your event.</p><button class="faq-followup-btn" onclick="faqOpenChat('What speaking topics is Panos most passionate about?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item" data-animate>
           <h3 class="faq-h" style="margin:0;font:inherit;letter-spacing:inherit">
           <button class="faq-q" aria-expanded="false">How can I book a call or meeting with Panos?<span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="10" height="10"><polyline points="3 5 8 11 13 5"/></svg></span></button>
           </h3>
           <div class="faq-a"><p>You can book a 30-minute call directly at <a href="https://tidycal.com/givelink/panos" target="_blank" rel="noopener">tidycal.com/givelink/panos</a>. Panos is open to conversations about Givelink partnerships, speaking invitations, podcast appearances, and connecting with founders working on hard problems.</p><button class="faq-followup-btn" onclick="faqOpenChat('What topics is Panos most excited to talk about on a call?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
         </div>
-        <div class="faq-item">
+        <div class="faq-item" data-animate>
           <h3 class="faq-h" style="margin:0;font:inherit;letter-spacing:inherit">
           <button class="faq-q" aria-expanded="false">How can I invest in or partner with Givelink?<span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="10" height="10"><polyline points="3 5 8 11 13 5"/></svg></span></button>
           </h3>
-          <div class="faq-a"><p>Givelink is actively expanding in the US market and is open to conversations with aligned investors and strategic partners, especially nonprofits, foundations, and corporate CSR teams. If you believe in the future of in-kind giving, <a href="https://tidycal.com/givelink/panos" target="_blank" rel="noopener">book a call</a> or email <a href="mailto:panagiotis.kokmotoss@gmail.com">panagiotis.kokmotoss@gmail.com</a> to start a conversation.</p><button class="faq-followup-btn" onclick="faqOpenChat('What stage is Givelink at and what is the investment opportunity?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
+          <div class="faq-a"><p>Givelink is actively expanding in the US market and is open to conversations with aligned investors and strategic partners — especially nonprofits, foundations, and corporate CSR teams. If you believe in the future of in-kind giving, <a href="https://tidycal.com/givelink/panos" target="_blank" rel="noopener">book a call</a> or email <a href="mailto:panagiotis.kokmotoss@gmail.com">panagiotis.kokmotoss@gmail.com</a> to start a conversation.</p><button class="faq-followup-btn" onclick="faqOpenChat('What stage is Givelink at and what is the investment opportunity?')">Ask a follow-up <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></div>
         </div>
       </div>
     </div>
@@ -476,9 +493,11 @@
 <!-- include:chat -->
   <!-- ── AI Chat Widget ── -->
   <div class="chat-widget" id="chatWidget">
+    <div class="chat-nudge" id="chatNudge">Ask me anything! ✦</div>
     <button class="chat-toggle" id="chatToggle" aria-label="Chat with Panos AI">
       <svg class="chat-icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
       <svg class="chat-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      <span class="chat-badge">AI</span>
     </button>
     <div class="chat-panel" id="chatPanel">
       <div class="chat-header">
@@ -504,24 +523,28 @@
       </div>
       <div class="chat-messages" id="chatMessages">
         <div class="chat-msg bot">
-          <p>Hi. I'm Panos's AI assistant. Ask me anything about his work, Givelink, the podcast, or how to reach the real one.</p>
+          <p>👋 Hi! I'm Panos's AI assistant. Ask me anything about his work, Givelink, the podcast, or how to get in touch!</p>
         </div>
       </div>
       <div class="chat-starters" id="chatStarters">
         <p class="chat-starters-label">Ask me anything</p>
         <button class="chat-starter-chip" onclick="useChatStarter(this)">
+          <span class="csc-icon">🚀</span>
           <span class="csc-text">How does Givelink work?</span>
           <svg class="csc-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </button>
         <button class="chat-starter-chip" onclick="useChatStarter(this)">
+          <span class="csc-icon">🤝</span>
           <span class="csc-text">Can I partner or invest?</span>
           <svg class="csc-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </button>
         <button class="chat-starter-chip" onclick="useChatStarter(this)">
+          <span class="csc-icon">🎙️</span>
           <span class="csc-text">Tell me about the podcast</span>
           <svg class="csc-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </button>
         <button class="chat-starter-chip" onclick="useChatStarter(this)">
+          <span class="csc-icon">📅</span>
           <span class="csc-text">How can I book a call?</span>
           <svg class="csc-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
         </button>
@@ -539,9 +562,9 @@
     </div>
   </div>
 <!-- /include:chat -->
-  <script src="/shared.js?v=20261231"></script>
-  <script src="script.min.js?v=20261231"></script>
-  <script>window.__lazyChat="/chat.min.js?v=20261231";</script>
+  <script src="/shared.js?v=20261232"></script>
+  <script src="script.min.js?v=20261232"></script>
+  <script>window.__lazyChat="/chat.min.js?v=20261232";</script>
   <!-- FAQ accordion + follow-up chat launcher -->
   <script>
     document.querySelectorAll('.faq-q').forEach(btn => {
